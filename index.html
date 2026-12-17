@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0f3d2e" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1a14" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Umrah">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Umrah &amp; Madinah companion</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <button type="button" id="back-btn" class="icon-btn" aria-label="Back" hidden>‹ Back</button>
+    <p id="title" class="topbar-title">Umrah &amp; Madinah</p>
+    <a class="icon-btn" id="home-link" href="#/home" aria-label="Home">Home</a>
+  </header>
+  <div id="save-warning" class="banner banner-error" role="alert" hidden></div>
+  <div id="load-warning" class="banner banner-warn" role="status" hidden></div>
+  <div id="update-banner" class="banner banner-info" hidden>
+    <span id="update-banner-text">Update available.</span> <button type="button" id="update-banner-btn" class="link-btn">Details</button>
+  </div>
+  <main id="main" tabindex="-1">
+    <noscript><p>This app needs JavaScript.</p></noscript>
+    <p class="loading">Loading…</p>
+  </main>
+  <dialog id="dialog"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
