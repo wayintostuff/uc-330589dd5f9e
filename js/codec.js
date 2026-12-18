@@ -87,7 +87,8 @@ export function summarise(category, data) {
     const lists = Object.entries(data.lists).filter(([, e]) => e.length);
     const n = lists.reduce((a, [, e]) => a + e.length, 0);
     const notes = Object.values(data.notes).reduce((a, x) => a + x.filter(Boolean).length, 0);
-    return `${n} entr${n === 1 ? 'y' : 'ies'} in ${lists.length} list(s)${notes ? `, ${notes} note(s)` : ''}`;
+    const q = Array.isArray(data.quran) ? data.quran.length : 0;
+    return `${n} entr${n === 1 ? 'y' : 'ies'} in ${lists.length} list(s)${notes ? `, ${notes} note(s)` : ''}${q ? `, ${q} saved Quranic dua(s)` : ''}`;
   }
   if (category === 'itinerary') return `${data.bookings.length} booking(s), ${data.days.length} day(s)`;
   if (category === 'settings') return `${data.gender === 'f' ? 'Female' : 'Male'}, Arabic size ${Math.round(data.arabicScale * 100)}%, theme ${data.theme}, ${data.lang === 'ar' ? 'العربية' : 'English'}`;

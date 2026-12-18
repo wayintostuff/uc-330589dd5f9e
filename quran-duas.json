@@ -1,0 +1,3911 @@
+{
+ "schema": "umrah-companion/quran-duas-v1",
+ "document": "Duas from the Quran, version 4 (reviewed 19 December 2026)",
+ "sources": {
+  "ar": {
+   "name": "Tanzil Quran Text (Uthmani, Version 1.1)",
+   "url": "https://tanzil.net",
+   "notice": "PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n====================================================================\n\n Tanzil Quran Text (Uthmani, Version 1.1)\n Copyright (C) 2007-2026 Tanzil Project\n License: Creative Commons Attribution 3.0\n\n This copy of the Quran text is carefully produced, highly \n verified and continuously monitored by a group of specialists \n at Tanzil Project.\n\n TERMS OF USE:\n\n - Permission is granted to copy and distribute verbatim copies \n   of this text, but CHANGING IT IS NOT ALLOWED.\n\n - This Quran text can be used in any website or application, \n   provided that its source (Tanzil Project) is clearly indicated, \n   and a link is made to tanzil.net to enable users to keep\n   track of changes.\n\n - This copyright notice shall be included in all verbatim copies \n   of the text, and shall be reproduced appropriately in all files \n   derived from or containing substantial portion of this text.\n\n Please check updates at: http://tanzil.net/updates/\n\n====================================================================",
+   "sha256": "6933e133dd56db778c801bf738848454e43648105a151e8d84d86a7cae39ec5f"
+  },
+  "en": {
+   "name": "Saheeh International, as distributed by Tanzil (en.sahih), for non-commercial use",
+   "url": "https://tanzil.net/trans/",
+   "notice": "--------------------------------------------------------------------\n\n Quran Translation\n Name: Saheeh International\n Translator: Saheeh International\n Language: English\n ID: en.sahih\n Last Update: April 24, 2011\n Source: Tanzil.net\n\n--------------------------------------------------------------------",
+   "sha256": "a1778a1a56695d9b59ae910809ec46d9f4a55f05961de51cd56e6ebcf9040883"
+  }
+ },
+ "basmalaEn": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+ "groups": [
+  {
+   "id": "forgiveness",
+   "name": "Forgiveness and repentance",
+   "cards": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "D8",
+    "D9",
+    "D10",
+    "D11",
+    "D70"
+   ]
+  },
+  {
+   "id": "acceptance",
+   "name": "Acceptance of worship",
+   "cards": [
+    "D12",
+    "D13",
+    "D14"
+   ]
+  },
+  {
+   "id": "family",
+   "name": "Spouses, children and family",
+   "cards": [
+    "D15",
+    "D16",
+    "D17",
+    "D18",
+    "D19",
+    "D20",
+    "D21",
+    "D22",
+    "D23",
+    "D73"
+   ]
+  },
+  {
+   "id": "parents",
+   "name": "Parents",
+   "cards": [
+    "D24",
+    "D25",
+    "D26"
+   ]
+  },
+  {
+   "id": "guidance",
+   "name": "Guidance, knowledge and a firm heart",
+   "cards": [
+    "D27",
+    "D28",
+    "D29",
+    "D30",
+    "D31",
+    "D32",
+    "D33",
+    "D34",
+    "D71",
+    "D72"
+   ]
+  },
+  {
+   "id": "patience",
+   "name": "Patience, hardship and rescue",
+   "cards": [
+    "D35",
+    "D36",
+    "D37",
+    "D38",
+    "D39",
+    "D40",
+    "D41",
+    "D42",
+    "D43",
+    "D44",
+    "D45"
+   ]
+  },
+  {
+   "id": "trust",
+   "name": "Trust in Allah",
+   "cards": [
+    "D46",
+    "D47",
+    "D48",
+    "D75"
+   ]
+  },
+  {
+   "id": "provision",
+   "name": "Good in this life and the next, and provision",
+   "cards": [
+    "D49",
+    "D50",
+    "D51",
+    "D52"
+   ]
+  },
+  {
+   "id": "gratitude",
+   "name": "Gratitude",
+   "cards": [
+    "D53"
+   ]
+  },
+  {
+   "id": "travel",
+   "name": "Travel and arriving",
+   "cards": [
+    "D54",
+    "D55",
+    "D74"
+   ]
+  },
+  {
+   "id": "protection",
+   "name": "Protection from evil",
+   "cards": [
+    "D56",
+    "D57",
+    "D67",
+    "D68",
+    "D69"
+   ]
+  },
+  {
+   "id": "hereafter",
+   "name": "Protection from the Fire, a good ending and the Hereafter",
+   "cards": [
+    "D58",
+    "D59",
+    "D60",
+    "D61",
+    "D62"
+   ]
+  },
+  {
+   "id": "historical",
+   "name": "Historical prayers",
+   "cards": [
+    "D63",
+    "D64",
+    "D65",
+    "D66"
+   ]
+  }
+ ],
+ "speakers": [
+  {
+   "id": "adam-and-his-wife",
+   "name": "Adam and his wife",
+   "cards": [
+    "D1"
+   ]
+  },
+  {
+   "id": "nuh",
+   "name": "Nuh",
+   "cards": [
+    "D25",
+    "D39",
+    "D55",
+    "D57",
+    "D74"
+   ]
+  },
+  {
+   "id": "ibrahim",
+   "name": "Ibrahim",
+   "cards": [
+    "D14",
+    "D19",
+    "D20",
+    "D21",
+    "D26",
+    "D33",
+    "D51",
+    "D61"
+   ]
+  },
+  {
+   "id": "ibrahim-and-isma-il",
+   "name": "Ibrahim and Isma’il",
+   "cards": [
+    "D12",
+    "D13"
+   ]
+  },
+  {
+   "id": "ibrahim-and-those-with-him",
+   "name": "Ibrahim and those with him",
+   "cards": [
+    "D44"
+   ]
+  },
+  {
+   "id": "lut",
+   "name": "Lut",
+   "cards": [
+    "D41",
+    "D42"
+   ]
+  },
+  {
+   "id": "ya-qub-a-reflection-not-a-request",
+   "name": "Ya’qub (a reflection, not a request)",
+   "cards": [
+    "D38"
+   ]
+  },
+  {
+   "id": "yusuf",
+   "name": "Yusuf",
+   "cards": [
+    "D60",
+    "D66"
+   ]
+  },
+  {
+   "id": "ayyub",
+   "name": "Ayyub",
+   "cards": [
+    "D37"
+   ]
+  },
+  {
+   "id": "shu-ayb",
+   "name": "Shu’ayb",
+   "cards": [
+    "D65"
+   ]
+  },
+  {
+   "id": "musa",
+   "name": "Musa",
+   "cards": [
+    "D3",
+    "D4",
+    "D29",
+    "D40",
+    "D50",
+    "D52"
+   ]
+  },
+  {
+   "id": "sulayman",
+   "name": "Sulayman",
+   "cards": [
+    "D53",
+    "D64"
+   ]
+  },
+  {
+   "id": "yunus",
+   "name": "Yunus",
+   "cards": [
+    "D2"
+   ]
+  },
+  {
+   "id": "zakariyya",
+   "name": "Zakariyya",
+   "cards": [
+    "D17",
+    "D18",
+    "D73"
+   ]
+  },
+  {
+   "id": "isa",
+   "name": "‘Isa",
+   "cards": [
+    "D63"
+   ]
+  },
+  {
+   "id": "the-prophet-muhammad-taught-to-say",
+   "name": "The Prophet Muhammad ﷺ (taught to say)",
+   "cards": [
+    "D8",
+    "D30",
+    "D34",
+    "D47",
+    "D56",
+    "D67",
+    "D68",
+    "D69",
+    "D72",
+    "D75"
+   ]
+  },
+  {
+   "id": "the-prophet-and-the-believers-with-him",
+   "name": "The Prophet ﷺ and the believers with him",
+   "cards": [
+    "D46"
+   ]
+  },
+  {
+   "id": "the-messenger-and-the-believers-end-of-al-baqarah",
+   "name": "The Messenger and the believers (end of Al-Baqarah)",
+   "cards": [
+    "D11",
+    "D70"
+   ]
+  },
+  {
+   "id": "the-god-fearing-believers",
+   "name": "The God-fearing believers",
+   "cards": [
+    "D5"
+   ]
+  },
+  {
+   "id": "believers-who-fought-alongside-prophets",
+   "name": "Believers who fought alongside prophets",
+   "cards": [
+    "D6"
+   ]
+  },
+  {
+   "id": "a-party-of-allah-s-servants",
+   "name": "A party of Allah’s servants",
+   "cards": [
+    "D7"
+   ]
+  },
+  {
+   "id": "those-who-came-after-the-muhajirun-and-ansar",
+   "name": "Those who came after the Muhajirun and Ansar",
+   "cards": [
+    "D9"
+   ]
+  },
+  {
+   "id": "the-believers-on-the-day-of-judgement",
+   "name": "The believers on the Day of Judgement",
+   "cards": [
+    "D10"
+   ]
+  },
+  {
+   "id": "the-servants-of-the-most-merciful",
+   "name": "The servants of the Most Merciful",
+   "cards": [
+    "D15",
+    "D59"
+   ]
+  },
+  {
+   "id": "the-angels-who-carry-the-throne-and-those-around-it",
+   "name": "The angels who carry the Throne and those around it",
+   "cards": [
+    "D16"
+   ]
+  },
+  {
+   "id": "the-believer-who-reaches-forty",
+   "name": "The believer who reaches forty",
+   "cards": [
+    "D22"
+   ]
+  },
+  {
+   "id": "the-wife-of-imran-mother-of-maryam",
+   "name": "The wife of ‘Imran (mother of Maryam)",
+   "cards": [
+    "D23"
+   ]
+  },
+  {
+   "id": "taught-to-the-believers",
+   "name": "Taught to the believers",
+   "cards": [
+    "D24",
+    "D49",
+    "D54"
+   ]
+  },
+  {
+   "id": "the-believer-in-every-prayer",
+   "name": "The believer in every prayer",
+   "cards": [
+    "D27"
+   ]
+  },
+  {
+   "id": "those-firm-in-knowledge",
+   "name": "Those firm in knowledge",
+   "cards": [
+    "D28"
+   ]
+  },
+  {
+   "id": "the-young-men-of-the-cave",
+   "name": "The young men of the cave",
+   "cards": [
+    "D31"
+   ]
+  },
+  {
+   "id": "the-disciples-of-isa",
+   "name": "The disciples of ‘Isa",
+   "cards": [
+    "D32"
+   ]
+  },
+  {
+   "id": "the-believers-with-talut",
+   "name": "The believers with Talut",
+   "cards": [
+    "D35"
+   ]
+  },
+  {
+   "id": "pharaoh-s-magicians",
+   "name": "Pharaoh’s magicians",
+   "cards": [
+    "D36"
+   ]
+  },
+  {
+   "id": "the-believers-who-answered-musa",
+   "name": "The believers who answered Musa",
+   "cards": [
+    "D43"
+   ]
+  },
+  {
+   "id": "the-wife-of-pharaoh-named-asiya-in-hadith",
+   "name": "The wife of Pharaoh (named Asiya in hadith)",
+   "cards": [
+    "D45"
+   ]
+  },
+  {
+   "id": "the-believer-of-pharaoh-s-family",
+   "name": "The believer of Pharaoh’s family",
+   "cards": [
+    "D48"
+   ]
+  },
+  {
+   "id": "people-of-understanding",
+   "name": "People of understanding",
+   "cards": [
+    "D58"
+   ]
+  },
+  {
+   "id": "the-people-of-the-heights-al-a-raf",
+   "name": "The people of the heights (al-A’raf)",
+   "cards": [
+    "D62"
+   ]
+  },
+  {
+   "id": "those-who-wept-on-hearing-the-quran",
+   "name": "Those who wept on hearing the Quran",
+   "cards": [
+    "D71"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "D1",
+   "n": 1,
+   "group": "forgiveness",
+   "speaker": "Adam and his wife",
+   "title": "Adam and his wife",
+   "surah": "Al-A’raf",
+   "ref": "7:23",
+   "verses": [
+    {
+     "k": "7:23",
+     "ar": "قَالَا رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَـٰسِرِينَ",
+     "en": "They said, \"Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "7:23",
+      "start": 7,
+      "end": 111,
+      "text": "رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَـٰسِرِينَ"
+     }
+    ],
+    "en": [
+     "Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Adam and his wife, after they ate from the tree they had been forbidden. They admitted their wrong and asked for forgiveness and mercy. (Context: 7:19–25.)"
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "n": 2,
+   "group": "forgiveness",
+   "speaker": "Yunus",
+   "title": "Yunus",
+   "surah": "Al-Anbiya’",
+   "ref": "21:87",
+   "verses": [
+    {
+     "k": "21:87",
+     "ar": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَـٰضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَـٰتِ أَن لَّآ إِلَـٰهَ إِلَّآ أَنتَ سُبْحَـٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّـٰلِمِينَ",
+     "en": "And [mention] the man of the fish, when he went off in anger and thought that We would not decree [anything] upon him. And he called out within the darknesses, \"There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "21:87",
+      "start": 107,
+      "end": 181,
+      "text": "لَّآ إِلَـٰهَ إِلَّآ أَنتَ سُبْحَـٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّـٰلِمِينَ"
+     }
+    ],
+    "en": [
+     "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Yunus, in the darkness after he had been swallowed by the fish. The next verse says Allah answered him and saved him from distress, “And thus do We save the believers.” (Context: 21:87–88; 37:139–148.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “There is no deity except You” to the end."
+    }
+   ]
+  },
+  {
+   "id": "D3",
+   "n": 3,
+   "group": "forgiveness",
+   "speaker": "Musa",
+   "title": "Musa",
+   "surah": "Al-Qasas",
+   "ref": "28:16",
+   "verses": [
+    {
+     "k": "28:16",
+     "ar": "قَالَ رَبِّ إِنِّى ظَلَمْتُ نَفْسِى فَٱغْفِرْ لِى فَغَفَرَ لَهُۥٓ ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+     "en": "He said, \"My Lord, indeed I have wronged myself, so forgive me,\" and He forgave him. Indeed, He is the Forgiving, the Merciful."
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "28:16",
+      "start": 6,
+      "end": 49,
+      "text": "رَبِّ إِنِّى ظَلَمْتُ نَفْسِى فَٱغْفِرْ لِى"
+     }
+    ],
+    "en": [
+     "My Lord, indeed I have wronged myself, so forgive me"
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Musa. He stepped into a fight between a man of his own people and an enemy of theirs, struck the enemy, and the man died; Saheeh International’s translation of 28:15 adds “[unintentionally]”, showing he did not mean to kill him. He admitted wronging himself and asked forgiveness, and Allah forgave him. (Context: 28:15–17.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “My Lord” to “so forgive me”. What follows, “and He forgave him”, is Allah’s action, not Musa’s words."
+    }
+   ]
+  },
+  {
+   "id": "D4",
+   "n": 4,
+   "group": "forgiveness",
+   "speaker": "Musa",
+   "title": "Musa",
+   "surah": "Al-A’raf",
+   "ref": "7:151",
+   "verses": [
+    {
+     "k": "7:151",
+     "ar": "قَالَ رَبِّ ٱغْفِرْ لِى وَلِأَخِى وَأَدْخِلْنَا فِى رَحْمَتِكَ ۖ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+     "en": "[Moses] said, \"My Lord, forgive me and my brother and admit us into Your mercy, for You are the most merciful of the merciful.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "7:151",
+      "start": 6,
+      "end": 95,
+      "text": "رَبِّ ٱغْفِرْ لِى وَلِأَخِى وَأَدْخِلْنَا فِى رَحْمَتِكَ ۖ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ"
+     }
+    ],
+    "en": [
+     "My Lord, forgive me and my brother and admit us into Your mercy, for You are the most merciful of the merciful."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Musa, on returning to find his people worshipping the calf, after his anger with his brother Harun. He prays for himself and his brother. (Context: 7:148–151.)"
+    }
+   ]
+  },
+  {
+   "id": "D5",
+   "n": 5,
+   "group": "forgiveness",
+   "speaker": "The God-fearing believers",
+   "title": "The God-fearing believers",
+   "surah": "Aal ‘Imran",
+   "ref": "3:16",
+   "verses": [
+    {
+     "k": "3:16",
+     "ar": "ٱلَّذِينَ يَقُولُونَ رَبَّنَآ إِنَّنَآ ءَامَنَّا فَٱغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ ٱلنَّارِ",
+     "en": "Those who say, \"Our Lord, indeed we have believed, so forgive us our sins and protect us from the punishment of the Fire,\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "3:16",
+      "start": 21,
+      "end": 102,
+      "text": "رَبَّنَآ إِنَّنَآ ءَامَنَّا فَٱغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ ٱلنَّارِ"
+     }
+    ],
+    "en": [
+     "Our Lord, indeed we have believed, so forgive us our sins and protect us from the punishment of the Fire"
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Those who fear Allah, described as saying this, among the qualities of those promised gardens. (Context: 3:15–17.)"
+    }
+   ]
+  },
+  {
+   "id": "D6",
+   "n": 6,
+   "group": "forgiveness",
+   "speaker": "Believers who fought alongside prophets",
+   "title": "Believers who fought alongside prophets",
+   "surah": "Aal ‘Imran",
+   "ref": "3:147",
+   "verses": [
+    {
+     "k": "3:147",
+     "ar": "وَمَا كَانَ قَوْلَهُمْ إِلَّآ أَن قَالُوا۟ رَبَّنَا ٱغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِىٓ أَمْرِنَا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+     "en": "And their words were not but that they said, \"Our Lord, forgive us our sins and the excess [committed] in our affairs and plant firmly our feet and give us victory over the disbelieving people.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "3:147",
+      "start": 44,
+      "end": 173,
+      "text": "رَبَّنَا ٱغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِىٓ أَمْرِنَا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ"
+     }
+    ],
+    "en": [
+     "Our Lord, forgive us our sins and the excess [committed] in our affairs and plant firmly our feet and give us victory over the disbelieving people."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Believers who fought alongside many prophets; in hardship these were their only words. The next verse says Allah gave them the reward of this world and the Hereafter. (Context: 3:146–148.)"
+    }
+   ]
+  },
+  {
+   "id": "D7",
+   "n": 7,
+   "group": "forgiveness",
+   "speaker": "A party of Allah’s servants",
+   "title": "A party of Allah’s servants",
+   "surah": "Al-Mu’minun",
+   "ref": "23:109",
+   "verses": [
+    {
+     "k": "23:109",
+     "ar": "إِنَّهُۥ كَانَ فَرِيقٌ مِّنْ عِبَادِى يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱغْفِرْ لَنَا وَٱرْحَمْنَا وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ",
+     "en": "Indeed, there was a party of My servants who said, 'Our Lord, we have believed, so forgive us and have mercy upon us, and You are the best of the merciful.'"
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "23:109",
+      "start": 49,
+      "end": 126,
+      "text": "رَبَّنَآ ءَامَنَّا فَٱغْفِرْ لَنَا وَٱرْحَمْنَا وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ"
+     }
+    ],
+    "en": [
+     "Our Lord, we have believed, so forgive us and have mercy upon us, and You are the best of the merciful."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Allah reminds the people of the Fire that a party of His servants used to say this, and that they mocked them. (Context: 23:108–111.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “Our Lord, we have believed” to the end."
+    }
+   ]
+  },
+  {
+   "id": "D8",
+   "n": 8,
+   "group": "forgiveness",
+   "speaker": "The Prophet Muhammad ﷺ (taught to say)",
+   "title": "The Prophet Muhammad ﷺ (taught to say)",
+   "surah": "Al-Mu’minun",
+   "ref": "23:118",
+   "verses": [
+    {
+     "k": "23:118",
+     "ar": "وَقُل رَّبِّ ٱغْفِرْ وَٱرْحَمْ وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ",
+     "en": "And, [O Muhammad], say, \"My Lord, forgive and have mercy, and You are the best of the merciful.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "23:118",
+      "start": 6,
+      "end": 59,
+      "text": "رَّبِّ ٱغْفِرْ وَٱرْحَمْ وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ"
+     }
+    ],
+    "en": [
+     "My Lord, forgive and have mercy, and You are the best of the merciful."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The Prophet ﷺ is told to say this; it is the last verse of the surah. (Context: 23:117–118.)"
+    }
+   ]
+  },
+  {
+   "id": "D9",
+   "n": 9,
+   "group": "forgiveness",
+   "speaker": "Those who came after the Muhajirun and Ansar",
+   "title": "Those who came after the Muhajirun and Ansar",
+   "surah": "Al-Hashr",
+   "ref": "59:10",
+   "verses": [
+    {
+     "k": "59:10",
+     "ar": "وَٱلَّذِينَ جَآءُو مِنۢ بَعْدِهِمْ يَقُولُونَ رَبَّنَا ٱغْفِرْ لَنَا وَلِإِخْوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلْإِيمَـٰنِ وَلَا تَجْعَلْ فِى قُلُوبِنَا غِلًّا لِّلَّذِينَ ءَامَنُوا۟ رَبَّنَآ إِنَّكَ رَءُوفٌ رَّحِيمٌ",
+     "en": "And [there is a share for] those who came after them, saying, \"Our Lord, forgive us and our brothers who preceded us in faith and put not in our hearts [any] resentment toward those who have believed. Our Lord, indeed You are Kind and Merciful.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "59:10",
+      "start": 47,
+      "end": 217,
+      "text": "رَبَّنَا ٱغْفِرْ لَنَا وَلِإِخْوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلْإِيمَـٰنِ وَلَا تَجْعَلْ فِى قُلُوبِنَا غِلًّا لِّلَّذِينَ ءَامَنُوا۟ رَبَّنَآ إِنَّكَ رَءُوفٌ رَّحِيمٌ"
+     }
+    ],
+    "en": [
+     "Our Lord, forgive us and our brothers who preceded us in faith and put not in our hearts [any] resentment toward those who have believed. Our Lord, indeed You are Kind and Merciful."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Those who came after the Muhajirun and Ansar, praying for forgiveness for the believers before them and for no resentment in their hearts. (Context: 59:8–10.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “Our Lord, forgive us” to the end."
+    }
+   ]
+  },
+  {
+   "id": "D10",
+   "n": 10,
+   "group": "forgiveness",
+   "speaker": "The believers on the Day of Judgement",
+   "title": "The believers on the Day of Judgement",
+   "surah": "At-Tahrim",
+   "ref": "66:8",
+   "verses": [
+    {
+     "k": "66:8",
+     "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ تُوبُوٓا۟ إِلَى ٱللَّهِ تَوْبَةً نَّصُوحًا عَسَىٰ رَبُّكُمْ أَن يُكَفِّرَ عَنكُمْ سَيِّـَٔاتِكُمْ وَيُدْخِلَكُمْ جَنَّـٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ يَوْمَ لَا يُخْزِى ٱللَّهُ ٱلنَّبِىَّ وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ ۖ نُورُهُمْ يَسْعَىٰ بَيْنَ أَيْدِيهِمْ وَبِأَيْمَـٰنِهِمْ يَقُولُونَ رَبَّنَآ أَتْمِمْ لَنَا نُورَنَا وَٱغْفِرْ لَنَآ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+     "en": "O you who have believed, repent to Allah with sincere repentance. Perhaps your Lord will remove from you your misdeeds and admit you into gardens beneath which rivers flow [on] the Day when Allah will not disgrace the Prophet and those who believed with him. Their light will proceed before them and on their right; they will say, \"Our Lord, perfect for us our light and forgive us. Indeed, You are over all things competent.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "66:8",
+      "start": 333,
+      "end": 421,
+      "text": "رَبَّنَآ أَتْمِمْ لَنَا نُورَنَا وَٱغْفِرْ لَنَآ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ"
+     }
+    ],
+    "en": [
+     "Our Lord, perfect for us our light and forgive us. Indeed, You are over all things competent."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The believers on the Day of Judgement, while their light runs ahead of them and on their right. (Context: 66:8.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “Our Lord, perfect for us our light” to the end."
+    }
+   ]
+  },
+  {
+   "id": "D11",
+   "n": 11,
+   "group": "forgiveness",
+   "speaker": "The Messenger and the believers (end of Al-Baqarah)",
+   "title": "The Messenger and the believers (end of Al-Baqarah)",
+   "surah": "Al-Baqarah",
+   "ref": "2:286",
+   "verses": [
+    {
+     "k": "2:286",
+     "ar": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+     "en": "Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. \"Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "2:286",
+      "start": 98,
+      "end": 417,
+      "text": "رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ"
+     }
+    ],
+    "en": [
+     "Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The closing verse of Al-Baqarah, taught to the believers. Verse 2:285 before it also contains “[We seek] Your forgiveness, our Lord, and to You is the [final] destination.” (Context: 2:285–286.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “Our Lord, do not impose blame upon us” to the end."
+    }
+   ]
+  },
+  {
+   "id": "D12",
+   "n": 12,
+   "group": "acceptance",
+   "speaker": "Ibrahim and Isma’il",
+   "title": "Ibrahim and Isma’il",
+   "surah": "Al-Baqarah",
+   "ref": "2:127",
+   "verses": [
+    {
+     "k": "2:127",
+     "ar": "وَإِذْ يَرْفَعُ إِبْرَٰهِـۧمُ ٱلْقَوَاعِدَ مِنَ ٱلْبَيْتِ وَإِسْمَـٰعِيلُ رَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+     "en": "And [mention] when Abraham was raising the foundations of the House and [with him] Ishmael, [saying], \"Our Lord, accept [this] from us. Indeed You are the Hearing, the Knowing."
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "2:127",
+      "start": 74,
+      "end": 138,
+      "text": "رَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ"
+     }
+    ],
+    "en": [
+     "Our Lord, accept [this] from us. Indeed You are the Hearing, the Knowing."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Ibrahim and Isma’il, while raising the foundations of the House, the Ka’bah. (Context: 2:125–129.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “Our Lord, accept [this] from us” to the end."
+    }
+   ]
+  },
+  {
+   "id": "D13",
+   "n": 13,
+   "group": "acceptance",
+   "speaker": "Ibrahim and Isma’il",
+   "title": "Ibrahim and Isma’il",
+   "surah": "Al-Baqarah",
+   "ref": "2:128",
+   "verses": [
+    {
+     "k": "2:128",
+     "ar": "رَبَّنَا وَٱجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَآ ۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+     "en": "Our Lord, and make us Muslims [in submission] to You and from our descendants a Muslim nation [in submission] to You. And show us our rites and accept our repentance. Indeed, You are the Accepting of repentance, the Merciful."
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "2:128",
+      "start": 0,
+      "end": 166,
+      "text": "رَبَّنَا وَٱجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَآ ۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ"
+     }
+    ],
+    "en": [
+     "Our Lord, and make us Muslims [in submission] to You and from our descendants a Muslim nation [in submission] to You. And show us our rites and accept our repentance. Indeed, You are the Accepting of repentance, the Merciful."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Ibrahim and Isma’il at the Ka’bah: to be Muslims, for their descendants, to be shown their rites of worship (manasik), and to be accepted in repentance. (Context: 2:125–129.)"
+    },
+    {
+     "label": "Note for personal use",
+     "text": "In the Arabic, “Muslims” is dual: the two of them, Ibrahim and Isma’il. Said by a couple, it can mean the two of them. The Quranic wording stays unchanged."
+    }
+   ]
+  },
+  {
+   "id": "D14",
+   "n": 14,
+   "group": "acceptance",
+   "speaker": "Ibrahim",
+   "title": "Ibrahim",
+   "surah": "Ibrahim",
+   "ref": "14:40",
+   "verses": [
+    {
+     "k": "14:40",
+     "ar": "رَبِّ ٱجْعَلْنِى مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِى ۚ رَبَّنَا وَتَقَبَّلْ دُعَآءِ",
+     "en": "My Lord, make me an establisher of prayer, and [many] from my descendants. Our Lord, and accept my supplication."
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "14:40",
+      "start": 0,
+      "end": 86,
+      "text": "رَبِّ ٱجْعَلْنِى مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِى ۚ رَبَّنَا وَتَقَبَّلْ دُعَآءِ"
+     }
+    ],
+    "en": [
+     "My Lord, make me an establisher of prayer, and [many] from my descendants. Our Lord, and accept my supplication."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Ibrahim, in the longer dua he made for Makkah and his family. (Context: 14:35–41.)"
+    }
+   ]
+  },
+  {
+   "id": "D15",
+   "n": 15,
+   "group": "family",
+   "speaker": "The servants of the Most Merciful",
+   "title": "The servants of the Most Merciful",
+   "surah": "Al-Furqan",
+   "ref": "25:74",
+   "verses": [
+    {
+     "k": "25:74",
+     "ar": "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا هَبْ لَنَا مِنْ أَزْوَٰجِنَا وَذُرِّيَّـٰتِنَا قُرَّةَ أَعْيُنٍ وَٱجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+     "en": "And those who say, \"Our Lord, grant us from among our wives and offspring comfort to our eyes and make us an example for the righteous.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "25:74",
+      "start": 23,
+      "end": 132,
+      "text": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَٰجِنَا وَذُرِّيَّـٰتِنَا قُرَّةَ أَعْيُنٍ وَٱجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا"
+     }
+    ],
+    "en": [
+     "Our Lord, grant us from among our wives and offspring comfort to our eyes and make us an example for the righteous."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The “servants of the Most Merciful” (‘Ibad ar-Rahman), whose qualities are listed at the end of Al-Furqan. (Context: 25:63–76.)"
+    }
+   ]
+  },
+  {
+   "id": "D16",
+   "n": 16,
+   "group": "family",
+   "speaker": "The angels who carry the Throne and those around it",
+   "title": "The angels who carry the Throne and those around it",
+   "surah": "Ghafir",
+   "ref": "40:7–9",
+   "verses": [
+    {
+     "k": "40:7",
+     "ar": "ٱلَّذِينَ يَحْمِلُونَ ٱلْعَرْشَ وَمَنْ حَوْلَهُۥ يُسَبِّحُونَ بِحَمْدِ رَبِّهِمْ وَيُؤْمِنُونَ بِهِۦ وَيَسْتَغْفِرُونَ لِلَّذِينَ ءَامَنُوا۟ رَبَّنَا وَسِعْتَ كُلَّ شَىْءٍ رَّحْمَةً وَعِلْمًا فَٱغْفِرْ لِلَّذِينَ تَابُوا۟ وَٱتَّبَعُوا۟ سَبِيلَكَ وَقِهِمْ عَذَابَ ٱلْجَحِيمِ",
+     "en": "Those [angels] who carry the Throne and those around it exalt [Allah] with praise of their Lord and believe in Him and ask forgiveness for those who have believed, [saying], \"Our Lord, You have encompassed all things in mercy and knowledge, so forgive those who have repented and followed Your way and protect them from the punishment of Hellfire."
+    },
+    {
+     "k": "40:8",
+     "ar": "رَبَّنَا وَأَدْخِلْهُمْ جَنَّـٰتِ عَدْنٍ ٱلَّتِى وَعَدتَّهُمْ وَمَن صَلَحَ مِنْ ءَابَآئِهِمْ وَأَزْوَٰجِهِمْ وَذُرِّيَّـٰتِهِمْ ۚ إِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+     "en": "Our Lord, and admit them to gardens of perpetual residence which You have promised them and whoever was righteous among their fathers, their spouses and their offspring. Indeed, it is You who is the Exalted in Might, the Wise."
+    },
+    {
+     "k": "40:9",
+     "ar": "وَقِهِمُ ٱلسَّيِّـَٔاتِ ۚ وَمَن تَقِ ٱلسَّيِّـَٔاتِ يَوْمَئِذٍ فَقَدْ رَحِمْتَهُۥ ۚ وَذَٰلِكَ هُوَ ٱلْفَوْزُ ٱلْعَظِيمُ",
+     "en": "And protect them from the evil consequences [of their deeds]. And he whom You protect from evil consequences that Day - You will have given him mercy. And that is the great attainment.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "40:7",
+      "start": 141,
+      "end": 273,
+      "text": "رَبَّنَا وَسِعْتَ كُلَّ شَىْءٍ رَّحْمَةً وَعِلْمًا فَٱغْفِرْ لِلَّذِينَ تَابُوا۟ وَٱتَّبَعُوا۟ سَبِيلَكَ وَقِهِمْ عَذَابَ ٱلْجَحِيمِ"
+     },
+     {
+      "k": "40:8",
+      "start": 0,
+      "end": 166,
+      "text": "رَبَّنَا وَأَدْخِلْهُمْ جَنَّـٰتِ عَدْنٍ ٱلَّتِى وَعَدتَّهُمْ وَمَن صَلَحَ مِنْ ءَابَآئِهِمْ وَأَزْوَٰجِهِمْ وَذُرِّيَّـٰتِهِمْ ۚ إِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْحَكِيمُ"
+     },
+     {
+      "k": "40:9",
+      "start": 0,
+      "end": 119,
+      "text": "وَقِهِمُ ٱلسَّيِّـَٔاتِ ۚ وَمَن تَقِ ٱلسَّيِّـَٔاتِ يَوْمَئِذٍ فَقَدْ رَحِمْتَهُۥ ۚ وَذَٰلِكَ هُوَ ٱلْفَوْزُ ٱلْعَظِيمُ"
+     }
+    ],
+    "en": [
+     "Our Lord, You have encompassed all things in mercy and knowledge, so forgive those who have repented and followed Your way and protect them from the punishment of Hellfire.",
+     "Our Lord, and admit them to gardens of perpetual residence which You have promised them and whoever was righteous among their fathers, their spouses and their offspring. Indeed, it is You who is the Exalted in Might, the Wise.",
+     "And protect them from the evil consequences [of their deeds]. And he whom You protect from evil consequences that Day - You will have given him mercy. And that is the great attainment."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The angels who carry the Throne and those around it, asking forgiveness for the believers: that those who repent and follow Allah’s way, with the righteous among their parents, spouses and children, are admitted to Paradise and protected from evil. (Context: 40:7–9.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "In 40:7, from “Our Lord, You have encompassed all things”; then all of 40:8–9."
+    },
+    {
+     "label": "Note",
+     "text": "The dua begins in 40:7, at “Our Lord”. The angels pray for believers who repent and follow Allah’s way, and for their righteous families. You can join in this prayer for believers, including your family; the words stay as the angels said them."
+    }
+   ]
+  },
+  {
+   "id": "D17",
+   "n": 17,
+   "group": "family",
+   "speaker": "Zakariyya",
+   "title": "Zakariyya",
+   "surah": "Aal ‘Imran",
+   "ref": "3:38",
+   "verses": [
+    {
+     "k": "3:38",
+     "ar": "هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥ ۖ قَالَ رَبِّ هَبْ لِى مِن لَّدُنكَ ذُرِّيَّةً طَيِّبَةً ۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ",
+     "en": "At that, Zechariah called upon his Lord, saying, \"My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "3:38",
+      "start": 44,
+      "end": 122,
+      "text": "رَبِّ هَبْ لِى مِن لَّدُنكَ ذُرِّيَّةً طَيِّبَةً ۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ"
+     }
+    ],
+    "en": [
+     "My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Zakariyya, after seeing the provision Allah gave Maryam in her prayer chamber. He asked for good offspring. (Context: 3:37–41.)"
+    }
+   ]
+  },
+  {
+   "id": "D18",
+   "n": 18,
+   "group": "family",
+   "speaker": "Zakariyya",
+   "title": "Zakariyya",
+   "surah": "Al-Anbiya’",
+   "ref": "21:89",
+   "verses": [
+    {
+     "k": "21:89",
+     "ar": "وَزَكَرِيَّآ إِذْ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرْنِى فَرْدًا وَأَنتَ خَيْرُ ٱلْوَٰرِثِينَ",
+     "en": "And [mention] Zechariah, when he called to his Lord, \"My Lord, do not leave me alone [with no heir], while you are the best of inheritors.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "21:89",
+      "start": 36,
+      "end": 92,
+      "text": "رَبِّ لَا تَذَرْنِى فَرْدًا وَأَنتَ خَيْرُ ٱلْوَٰرِثِينَ"
+     }
+    ],
+    "en": [
+     "My Lord, do not leave me alone [with no heir], while you are the best of inheritors."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Zakariyya, asking not to be left without an heir. The next verse says Allah answered him and gave him Yahya. (Context: 21:89–90.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “My Lord, do not leave me alone” to the end."
+    }
+   ]
+  },
+  {
+   "id": "D19",
+   "n": 19,
+   "group": "family",
+   "speaker": "Ibrahim",
+   "title": "Ibrahim",
+   "surah": "As-Saffat",
+   "ref": "37:100",
+   "verses": [
+    {
+     "k": "37:100",
+     "ar": "رَبِّ هَبْ لِى مِنَ ٱلصَّـٰلِحِينَ",
+     "en": "My Lord, grant me [a child] from among the righteous.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "37:100",
+      "start": 0,
+      "end": 34,
+      "text": "رَبِّ هَبْ لِى مِنَ ٱلصَّـٰلِحِينَ"
+     }
+    ],
+    "en": [
+     "My Lord, grant me [a child] from among the righteous."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Ibrahim, after leaving his people. The next verse says Allah gave him good news of a forbearing boy. (Context: 37:99–101.)"
+    },
+    {
+     "label": "Translation note",
+     "text": "The quotation begins in 37:99, so this verse ends with a closing quote mark only. The translation is left as it is."
+    }
+   ]
+  },
+  {
+   "id": "D20",
+   "n": 20,
+   "group": "family",
+   "speaker": "Ibrahim",
+   "title": "Ibrahim",
+   "surah": "Ibrahim",
+   "ref": "14:35",
+   "verses": [
+    {
+     "k": "14:35",
+     "ar": "وَإِذْ قَالَ إِبْرَٰهِيمُ رَبِّ ٱجْعَلْ هَـٰذَا ٱلْبَلَدَ ءَامِنًا وَٱجْنُبْنِى وَبَنِىَّ أَن نَّعْبُدَ ٱلْأَصْنَامَ",
+     "en": "And [mention, O Muhammad], when Abraham said, \"My Lord, make this city [Makkah] secure and keep me and my sons away from worshipping idols."
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "14:35",
+      "start": 26,
+      "end": 116,
+      "text": "رَبِّ ٱجْعَلْ هَـٰذَا ٱلْبَلَدَ ءَامِنًا وَٱجْنُبْنِى وَبَنِىَّ أَن نَّعْبُدَ ٱلْأَصْنَامَ"
+     }
+    ],
+    "en": [
+     "My Lord, make this city [Makkah] secure and keep me and my sons away from worshipping idols."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Ibrahim, asking for Makkah to be secure and for him and his sons to be kept away from worshipping idols. (Context: 14:35–41.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “My Lord, make this city [Makkah] secure” to the end."
+    }
+   ]
+  },
+  {
+   "id": "D21",
+   "n": 21,
+   "group": "family",
+   "speaker": "Ibrahim",
+   "title": "Ibrahim",
+   "surah": "Ibrahim",
+   "ref": "14:37",
+   "verses": [
+    {
+     "k": "14:37",
+     "ar": "رَّبَّنَآ إِنِّىٓ أَسْكَنتُ مِن ذُرِّيَّتِى بِوَادٍ غَيْرِ ذِى زَرْعٍ عِندَ بَيْتِكَ ٱلْمُحَرَّمِ رَبَّنَا لِيُقِيمُوا۟ ٱلصَّلَوٰةَ فَٱجْعَلْ أَفْـِٔدَةً مِّنَ ٱلنَّاسِ تَهْوِىٓ إِلَيْهِمْ وَٱرْزُقْهُم مِّنَ ٱلثَّمَرَٰتِ لَعَلَّهُمْ يَشْكُرُونَ",
+     "en": "Our Lord, I have settled some of my descendants in an uncultivated valley near Your sacred House, our Lord, that they may establish prayer. So make hearts among the people incline toward them and provide for them from the fruits that they might be grateful."
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "14:37",
+      "start": 0,
+      "end": 245,
+      "text": "رَّبَّنَآ إِنِّىٓ أَسْكَنتُ مِن ذُرِّيَّتِى بِوَادٍ غَيْرِ ذِى زَرْعٍ عِندَ بَيْتِكَ ٱلْمُحَرَّمِ رَبَّنَا لِيُقِيمُوا۟ ٱلصَّلَوٰةَ فَٱجْعَلْ أَفْـِٔدَةً مِّنَ ٱلنَّاسِ تَهْوِىٓ إِلَيْهِمْ وَٱرْزُقْهُم مِّنَ ٱلثَّمَرَٰتِ لَعَلَّهُمْ يَشْكُرُونَ"
+     }
+    ],
+    "en": [
+     "Our Lord, I have settled some of my descendants in an uncultivated valley near Your sacred House, our Lord, that they may establish prayer. So make hearts among the people incline toward them and provide for them from the fruits that they might be grateful."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Ibrahim, having settled some of his family in an uncultivated valley by the Sacred House (Makkah). He asks that people’s hearts incline towards them and that they are given provision. (Context: 14:35–41.)"
+    }
+   ]
+  },
+  {
+   "id": "D22",
+   "n": 22,
+   "group": "family",
+   "speaker": "The believer who reaches forty",
+   "title": "The believer who reaches forty",
+   "surah": "Al-Ahqaf",
+   "ref": "46:15",
+   "verses": [
+    {
+     "k": "46:15",
+     "ar": "وَوَصَّيْنَا ٱلْإِنسَـٰنَ بِوَٰلِدَيْهِ إِحْسَـٰنًا ۖ حَمَلَتْهُ أُمُّهُۥ كُرْهًا وَوَضَعَتْهُ كُرْهًا ۖ وَحَمْلُهُۥ وَفِصَـٰلُهُۥ ثَلَـٰثُونَ شَهْرًا ۚ حَتَّىٰٓ إِذَا بَلَغَ أَشُدَّهُۥ وَبَلَغَ أَرْبَعِينَ سَنَةً قَالَ رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَـٰلِحًا تَرْضَىٰهُ وَأَصْلِحْ لِى فِى ذُرِّيَّتِىٓ ۖ إِنِّى تُبْتُ إِلَيْكَ وَإِنِّى مِنَ ٱلْمُسْلِمِينَ",
+     "en": "And We have enjoined upon man, to his parents, good treatment. His mother carried him with hardship and gave birth to him with hardship, and his gestation and weaning [period] is thirty months. [He grows] until, when he reaches maturity and reaches [the age of] forty years, he says, \"My Lord, enable me to be grateful for Your favor which You have bestowed upon me and upon my parents and to work righteousness of which You will approve and make righteous for me my offspring. Indeed, I have repented to You, and indeed, I am of the Muslims.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "46:15",
+      "start": 220,
+      "end": 434,
+      "text": "رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَـٰلِحًا تَرْضَىٰهُ وَأَصْلِحْ لِى فِى ذُرِّيَّتِىٓ ۖ إِنِّى تُبْتُ إِلَيْكَ وَإِنِّى مِنَ ٱلْمُسْلِمِينَ"
+     }
+    ],
+    "en": [
+     "My Lord, enable me to be grateful for Your favor which You have bestowed upon me and upon my parents and to work righteousness of which You will approve and make righteous for me my offspring. Indeed, I have repented to You, and indeed, I am of the Muslims."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "A person who reaches full strength and forty years, thanking Allah for His favours on him and his parents and asking for righteous offspring. (Context: 46:15–16.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “My Lord, enable me to be grateful” to the end."
+    }
+   ]
+  },
+  {
+   "id": "D23",
+   "n": 23,
+   "group": "family",
+   "speaker": "The wife of ‘Imran (mother of Maryam)",
+   "title": "The wife of ‘Imran (mother of Maryam)",
+   "surah": "Aal ‘Imran",
+   "ref": "3:36",
+   "verses": [
+    {
+     "k": "3:36",
+     "ar": "فَلَمَّا وَضَعَتْهَا قَالَتْ رَبِّ إِنِّى وَضَعْتُهَآ أُنثَىٰ وَٱللَّهُ أَعْلَمُ بِمَا وَضَعَتْ وَلَيْسَ ٱلذَّكَرُ كَٱلْأُنثَىٰ ۖ وَإِنِّى سَمَّيْتُهَا مَرْيَمَ وَإِنِّىٓ أُعِيذُهَا بِكَ وَذُرِّيَّتَهَا مِنَ ٱلشَّيْطَـٰنِ ٱلرَّجِيمِ",
+     "en": "But when she delivered her, she said, \"My Lord, I have delivered a female.\" And Allah was most knowing of what she delivered, \"And the male is not like the female. And I have named her Mary, and I seek refuge for her in You and [for] her descendants from Satan, the expelled [from the mercy of Allah].\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "3:36",
+      "start": 162,
+      "end": 233,
+      "text": "وَإِنِّىٓ أُعِيذُهَا بِكَ وَذُرِّيَّتَهَا مِنَ ٱلشَّيْطَـٰنِ ٱلرَّجِيمِ"
+     }
+    ],
+    "en": [
+     "and I seek refuge for her in You and [for] her descendants from Satan, the expelled [from the mercy of Allah]."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The wife of ‘Imran, after giving birth to Maryam, seeking refuge for her daughter and her descendants from Satan. (Context: 3:35–37.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "The last part: “and I seek refuge for her in You and [for] her descendants from Satan, the expelled [from the mercy of Allah].”"
+    },
+    {
+     "label": "Note",
+     "text": "The refuge part is suitable to say for a daughter. Its Arabic pronoun is feminine singular (“her”), so word for word it fits a girl. For children in general, the Prophet ﷺ sought refuge for al-Hasan and al-Husayn with words he said Ibrahim used for Isma’il and Ishaq (Bukhari 3371)."
+    }
+   ]
+  },
+  {
+   "id": "D24",
+   "n": 24,
+   "group": "parents",
+   "speaker": "Taught to the believers",
+   "title": "Taught to the believers",
+   "surah": "Al-Isra’",
+   "ref": "17:24",
+   "verses": [
+    {
+     "k": "17:24",
+     "ar": "وَٱخْفِضْ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحْمَةِ وَقُل رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًا",
+     "en": "And lower to them the wing of humility out of mercy and say, \"My Lord, have mercy upon them as they brought me up [when I was] small.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "17:24",
+      "start": 58,
+      "end": 104,
+      "text": "رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًا"
+     }
+    ],
+    "en": [
+     "My Lord, have mercy upon them as they brought me up [when I was] small."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Part of Allah’s command to honour one’s parents. (Context: 17:23–24.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "The last part: “My Lord, have mercy upon them as they brought me up [when I was] small.”"
+    }
+   ]
+  },
+  {
+   "id": "D25",
+   "n": 25,
+   "group": "parents",
+   "speaker": "Nuh",
+   "title": "Nuh",
+   "surah": "Nuh",
+   "ref": "71:28",
+   "verses": [
+    {
+     "k": "71:28",
+     "ar": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا تَبَارًۢا",
+     "en": "My Lord, forgive me and my parents and whoever enters my house a believer and the believing men and believing women. And do not increase the wrongdoers except in destruction.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "71:28",
+      "start": 0,
+      "end": 103,
+      "text": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ"
+     }
+    ],
+    "en": [
+     "My Lord, forgive me and my parents and whoever enters my house a believer and the believing men and believing women"
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Nuh, at the end of his long call to his people. (Context: 71:21–28.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "Up to “the believing men and believing women”. The rest of the verse is also a dua: Nuh’s prayer against the wrongdoers of his people."
+    },
+    {
+     "label": "Translation note",
+     "text": "The quotation begins in 71:26, so this verse ends with a closing quote mark only."
+    }
+   ]
+  },
+  {
+   "id": "D26",
+   "n": 26,
+   "group": "parents",
+   "speaker": "Ibrahim",
+   "title": "Ibrahim",
+   "surah": "Ibrahim",
+   "ref": "14:41",
+   "verses": [
+    {
+     "k": "14:41",
+     "ar": "رَبَّنَا ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ ٱلْحِسَابُ",
+     "en": "Our Lord, forgive me and my parents and the believers the Day the account is established.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "14:41",
+      "start": 0,
+      "end": 79,
+      "text": "رَبَّنَا ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ ٱلْحِسَابُ"
+     }
+    ],
+    "en": [
+     "Our Lord, forgive me and my parents and the believers the Day the account is established."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Ibrahim, ending his dua for Makkah and his family. (Context: 14:35–41.)"
+    },
+    {
+     "label": "Note",
+     "text": "Ibrahim had promised to ask forgiveness for his father. When it became clear his father was an enemy of Allah, he disassociated himself from him (9:113–114). D44 (60:4) states the same exception. This is a prayer for one’s believing parents and for the believers. For the context of Ibrahim’s father, see 9:113–114."
+    },
+    {
+     "label": "Translation note",
+     "text": "The quotation begins in 14:35, so this verse ends with a closing quote mark only."
+    }
+   ]
+  },
+  {
+   "id": "D27",
+   "n": 27,
+   "group": "guidance",
+   "speaker": "The believer in every prayer",
+   "title": "The believer in every prayer",
+   "surah": "Al-Fatihah",
+   "ref": "1:6–7",
+   "verses": [
+    {
+     "k": "1:6",
+     "ar": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+     "en": "Guide us to the straight path -"
+    },
+    {
+     "k": "1:7",
+     "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+     "en": "The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray."
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "1:6",
+      "start": 0,
+      "end": 34,
+      "text": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"
+     },
+     {
+      "k": "1:7",
+      "start": 0,
+      "end": 90,
+      "text": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ"
+     }
+    ],
+    "en": [
+     "Guide us to the straight path",
+     "The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Al-Fatihah, recited in every unit of prayer. (Context: 1:1–7.)"
+    }
+   ]
+  },
+  {
+   "id": "D28",
+   "n": 28,
+   "group": "guidance",
+   "speaker": "Those firm in knowledge",
+   "title": "Those firm in knowledge",
+   "surah": "Aal ‘Imran",
+   "ref": "3:8",
+   "verses": [
+    {
+     "k": "3:8",
+     "ar": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ ٱلْوَهَّابُ",
+     "en": "[Who say], \"Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower."
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "3:8",
+      "start": 0,
+      "end": 117,
+      "text": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ ٱلْوَهَّابُ"
+     }
+    ],
+    "en": [
+     "[Who say], \"Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Those firm in knowledge, who believe in all of the Book. (Context: 3:7–9.)"
+    }
+   ]
+  },
+  {
+   "id": "D29",
+   "n": 29,
+   "group": "guidance",
+   "speaker": "Musa",
+   "title": "Musa",
+   "surah": "Ta-Ha",
+   "ref": "20:25–28",
+   "verses": [
+    {
+     "k": "20:25",
+     "ar": "قَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى",
+     "en": "[Moses] said, \"My Lord, expand for me my breast [with assurance]"
+    },
+    {
+     "k": "20:26",
+     "ar": "وَيَسِّرْ لِىٓ أَمْرِى",
+     "en": "And ease for me my task"
+    },
+    {
+     "k": "20:27",
+     "ar": "وَٱحْلُلْ عُقْدَةً مِّن لِّسَانِى",
+     "en": "And untie the knot from my tongue"
+    },
+    {
+     "k": "20:28",
+     "ar": "يَفْقَهُوا۟ قَوْلِى",
+     "en": "That they may understand my speech."
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "20:25",
+      "start": 6,
+      "end": 31,
+      "text": "رَبِّ ٱشْرَحْ لِى صَدْرِى"
+     },
+     {
+      "k": "20:26",
+      "start": 0,
+      "end": 22,
+      "text": "وَيَسِّرْ لِىٓ أَمْرِى"
+     },
+     {
+      "k": "20:27",
+      "start": 0,
+      "end": 33,
+      "text": "وَٱحْلُلْ عُقْدَةً مِّن لِّسَانِى"
+     },
+     {
+      "k": "20:28",
+      "start": 0,
+      "end": 19,
+      "text": "يَفْقَهُوا۟ قَوْلِى"
+     }
+    ],
+    "en": [
+     "My Lord, expand for me my breast [with assurance]",
+     "And ease for me my task",
+     "And untie the knot from my tongue",
+     "That they may understand my speech."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Musa, when Allah sent him to Pharaoh. (Context: 20:24–36.)"
+    }
+   ]
+  },
+  {
+   "id": "D30",
+   "n": 30,
+   "group": "guidance",
+   "speaker": "The Prophet Muhammad ﷺ (taught to say)",
+   "title": "The Prophet Muhammad ﷺ (taught to say)",
+   "surah": "Ta-Ha",
+   "ref": "20:114",
+   "verses": [
+    {
+     "k": "20:114",
+     "ar": "فَتَعَـٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًا",
+     "en": "So high [above all] is Allah, the Sovereign, the Truth. And, [O Muhammad], do not hasten with [recitation of] the Qur'an before its revelation is completed to you, and say, \"My Lord, increase me in knowledge.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "20:114",
+      "start": 123,
+      "end": 145,
+      "text": "رَّبِّ زِدْنِى عِلْمًا"
+     }
+    ],
+    "en": [
+     "My Lord, increase me in knowledge."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The Prophet ﷺ is told to say this, in a verse about the revelation of the Quran. (Context: 20:113–114.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "The last part: “My Lord, increase me in knowledge.”"
+    }
+   ]
+  },
+  {
+   "id": "D31",
+   "n": 31,
+   "group": "guidance",
+   "speaker": "The young men of the cave",
+   "title": "The young men of the cave",
+   "surah": "Al-Kahf",
+   "ref": "18:10",
+   "verses": [
+    {
+     "k": "18:10",
+     "ar": "إِذْ أَوَى ٱلْفِتْيَةُ إِلَى ٱلْكَهْفِ فَقَالُوا۟ رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
+     "en": "[Mention] when the youths retreated to the cave and said, \"Our Lord, grant us from Yourself mercy and prepare for us from our affair right guidance.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "18:10",
+      "start": 50,
+      "end": 129,
+      "text": "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا"
+     }
+    ],
+    "en": [
+     "Our Lord, grant us from Yourself mercy and prepare for us from our affair right guidance."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The young men who took refuge in the cave to keep their faith. (Context: 18:9–16.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “Our Lord, grant us from Yourself mercy” to the end."
+    }
+   ]
+  },
+  {
+   "id": "D32",
+   "n": 32,
+   "group": "guidance",
+   "speaker": "The disciples of ‘Isa",
+   "title": "The disciples of ‘Isa",
+   "surah": "Aal ‘Imran",
+   "ref": "3:53",
+   "verses": [
+    {
+     "k": "3:53",
+     "ar": "رَبَّنَآ ءَامَنَّا بِمَآ أَنزَلْتَ وَٱتَّبَعْنَا ٱلرَّسُولَ فَٱكْتُبْنَا مَعَ ٱلشَّـٰهِدِينَ",
+     "en": "Our Lord, we have believed in what You revealed and have followed the messenger Jesus, so register us among the witnesses [to truth].\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "3:53",
+      "start": 0,
+      "end": 94,
+      "text": "رَبَّنَآ ءَامَنَّا بِمَآ أَنزَلْتَ وَٱتَّبَعْنَا ٱلرَّسُولَ فَٱكْتُبْنَا مَعَ ٱلشَّـٰهِدِينَ"
+     }
+    ],
+    "en": [
+     "Our Lord, we have believed in what You revealed and have followed the messenger Jesus, so register us among the witnesses [to truth]."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The disciples of ‘Isa, after declaring that they were Allah’s supporters. (Context: 3:52–53.)"
+    },
+    {
+     "label": "Translation note",
+     "text": "The Arabic says only “the messenger”; Saheeh International adds the name Jesus (‘Isa), which the context supports. The quotation begins in 3:52, so this verse ends with a closing quote mark only."
+    }
+   ]
+  },
+  {
+   "id": "D33",
+   "n": 33,
+   "group": "guidance",
+   "speaker": "Ibrahim",
+   "title": "Ibrahim",
+   "surah": "Ash-Shu’ara’",
+   "ref": "26:83–85",
+   "verses": [
+    {
+     "k": "26:83",
+     "ar": "رَبِّ هَبْ لِى حُكْمًا وَأَلْحِقْنِى بِٱلصَّـٰلِحِينَ",
+     "en": "[And he said], \"My Lord, grant me authority and join me with the righteous."
+    },
+    {
+     "k": "26:84",
+     "ar": "وَٱجْعَل لِّى لِسَانَ صِدْقٍ فِى ٱلْـَٔاخِرِينَ",
+     "en": "And grant me a reputation of honor among later generations."
+    },
+    {
+     "k": "26:85",
+     "ar": "وَٱجْعَلْنِى مِن وَرَثَةِ جَنَّةِ ٱلنَّعِيمِ",
+     "en": "And place me among the inheritors of the Garden of Pleasure."
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "26:83",
+      "start": 0,
+      "end": 53,
+      "text": "رَبِّ هَبْ لِى حُكْمًا وَأَلْحِقْنِى بِٱلصَّـٰلِحِينَ"
+     },
+     {
+      "k": "26:84",
+      "start": 0,
+      "end": 47,
+      "text": "وَٱجْعَل لِّى لِسَانَ صِدْقٍ فِى ٱلْـَٔاخِرِينَ"
+     },
+     {
+      "k": "26:85",
+      "start": 0,
+      "end": 44,
+      "text": "وَٱجْعَلْنِى مِن وَرَثَةِ جَنَّةِ ٱلنَّعِيمِ"
+     }
+    ],
+    "en": [
+     "[And he said], \"My Lord, grant me authority and join me with the righteous.",
+     "And grant me a reputation of honor among later generations.",
+     "And place me among the inheritors of the Garden of Pleasure."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Ibrahim, after explaining to his father and people who his Lord is. (Context: 26:69–89.)"
+    },
+    {
+     "label": "Left out",
+     "text": "Verse 26:86, “And forgive my father. Indeed, he has been of those astray.” Ibrahim later disassociated himself from his father once it was clear he was an enemy of Allah (9:113–114; see D26 and D44), so it is not given as a dua to say. The rule in 9:113 is about a parent who died upon shirk; praying for Muslim parents is commanded (17:24, D24). The dua continues in D61 (26:87–89)."
+    }
+   ]
+  },
+  {
+   "id": "D34",
+   "n": 34,
+   "group": "guidance",
+   "speaker": "The Prophet Muhammad ﷺ (taught to say)",
+   "title": "The Prophet Muhammad ﷺ (taught to say)",
+   "surah": "Al-Isra’",
+   "ref": "17:80",
+   "verses": [
+    {
+     "k": "17:80",
+     "ar": "وَقُل رَّبِّ أَدْخِلْنِى مُدْخَلَ صِدْقٍ وَأَخْرِجْنِى مُخْرَجَ صِدْقٍ وَٱجْعَل لِّى مِن لَّدُنكَ سُلْطَـٰنًا نَّصِيرًا",
+     "en": "And say, \"My Lord, cause me to enter a sound entrance and to exit a sound exit and grant me from Yourself a supporting authority.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "17:80",
+      "start": 6,
+      "end": 119,
+      "text": "رَّبِّ أَدْخِلْنِى مُدْخَلَ صِدْقٍ وَأَخْرِجْنِى مُخْرَجَ صِدْقٍ وَٱجْعَل لِّى مِن لَّدُنكَ سُلْطَـٰنًا نَّصِيرًا"
+     }
+    ],
+    "en": [
+     "My Lord, cause me to enter a sound entrance and to exit a sound exit and grant me from Yourself a supporting authority."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The Prophet ﷺ is told to say this. The best-known explanation, reported from Ibn Abbas and given by Ibn Kathir, links it to his leaving Makkah and entering Madinah at the hijrah. Other explanations exist, for example entering the grave and leaving it at the Resurrection, or entering Makkah at its conquest. (Context: 17:78–81.)"
+    },
+    {
+     "label": "Note",
+     "text": "The place names come from tafsir, not the verse."
+    }
+   ]
+  },
+  {
+   "id": "D35",
+   "n": 35,
+   "group": "patience",
+   "speaker": "The believers with Talut",
+   "title": "The believers with Talut",
+   "surah": "Al-Baqarah",
+   "ref": "2:250",
+   "verses": [
+    {
+     "k": "2:250",
+     "ar": "وَلَمَّا بَرَزُوا۟ لِجَالُوتَ وَجُنُودِهِۦ قَالُوا۟ رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+     "en": "And when they went forth to [face] Goliath and his soldiers, they said, \"Our Lord, pour upon us patience and plant firmly our feet and give us victory over the disbelieving people.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "2:250",
+      "start": 52,
+      "end": 154,
+      "text": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ"
+     }
+    ],
+    "en": [
+     "Our Lord, pour upon us patience and plant firmly our feet and give us victory over the disbelieving people."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The believers with Talut (Saul), as they went out to face Jalut (Goliath) and his army. (Context: 2:249–251.)"
+    }
+   ]
+  },
+  {
+   "id": "D36",
+   "n": 36,
+   "group": "patience",
+   "speaker": "Pharaoh’s magicians",
+   "title": "Pharaoh’s magicians",
+   "surah": "Al-A’raf",
+   "ref": "7:126",
+   "verses": [
+    {
+     "k": "7:126",
+     "ar": "وَمَا تَنقِمُ مِنَّآ إِلَّآ أَنْ ءَامَنَّا بِـَٔايَـٰتِ رَبِّنَا لَمَّا جَآءَتْنَا ۚ رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِمِينَ",
+     "en": "And you do not resent us except because we believed in the signs of our Lord when they came to us. Our Lord, pour upon us patience and let us die as Muslims [in submission to You].\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "7:126",
+      "start": 88,
+      "end": 149,
+      "text": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِمِينَ"
+     }
+    ],
+    "en": [
+     "Our Lord, pour upon us patience and let us die as Muslims [in submission to You]."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Pharaoh’s magicians, after they believed and Pharaoh threatened them with punishment. (Context: 7:120–126.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "The last part: “Our Lord, pour upon us patience and let us die as Muslims [in submission to You].”"
+    }
+   ]
+  },
+  {
+   "id": "D37",
+   "n": 37,
+   "group": "patience",
+   "speaker": "Ayyub",
+   "title": "Ayyub",
+   "surah": "Al-Anbiya’",
+   "ref": "21:83",
+   "verses": [
+    {
+     "k": "21:83",
+     "ar": "وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+     "en": "And [mention] Job, when he called to his Lord, \"Indeed, adversity has touched me, and you are the Most Merciful of the merciful.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "21:83",
+      "start": 0,
+      "end": 90,
+      "text": "وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ"
+     }
+    ],
+    "en": [
+     "And [mention] Job, when he called to his Lord, \"Indeed, adversity has touched me, and you are the Most Merciful of the merciful.\""
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Ayyub, in his affliction. The Quran says only that harm touched him (21:83) and speaks of hardship and torment (38:41); details of an illness and its length come from tafsir reports. The next verse says Allah answered him and removed his affliction. (Context: 21:83–84; 38:41–44.)"
+    }
+   ]
+  },
+  {
+   "id": "D38",
+   "n": 38,
+   "group": "patience",
+   "speaker": "Ya’qub",
+   "title": "Ya’qub",
+   "surah": "Yusuf",
+   "ref": "12:86",
+   "verses": [
+    {
+     "k": "12:86",
+     "ar": "قَالَ إِنَّمَآ أَشْكُوا۟ بَثِّى وَحُزْنِىٓ إِلَى ٱللَّهِ وَأَعْلَمُ مِنَ ٱللَّهِ مَا لَا تَعْلَمُونَ",
+     "en": "He said, \"I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know."
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "12:86",
+      "start": 0,
+      "end": 101,
+      "text": "قَالَ إِنَّمَآ أَشْكُوا۟ بَثِّى وَحُزْنِىٓ إِلَى ٱللَّهِ وَأَعْلَمُ مِنَ ٱللَّهِ مَا لَا تَعْلَمُونَ"
+     }
+    ],
+    "en": [
+     "He said, \"I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Ya’qub, separated from Yusuf and then from his brother, replying to his sons. He tells them he complains of his grief to Allah alone. (Context: 12:84–87.)"
+    },
+    {
+     "label": "Note",
+     "text": "A reflection on grief rather than words to say: Ya’qub is speaking to his sons, not asking Allah for something. It is a model for taking grief to Allah alone."
+    }
+   ]
+  },
+  {
+   "id": "D39",
+   "n": 39,
+   "group": "patience",
+   "speaker": "Nuh",
+   "title": "Nuh",
+   "surah": "Al-Qamar",
+   "ref": "54:10",
+   "verses": [
+    {
+     "k": "54:10",
+     "ar": "فَدَعَا رَبَّهُۥٓ أَنِّى مَغْلُوبٌ فَٱنتَصِرْ",
+     "en": "So he invoked his Lord, \"Indeed, I am overpowered, so help.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "54:10",
+      "start": 0,
+      "end": 45,
+      "text": "فَدَعَا رَبَّهُۥٓ أَنِّى مَغْلُوبٌ فَٱنتَصِرْ"
+     }
+    ],
+    "en": [
+     "So he invoked his Lord, \"Indeed, I am overpowered, so help.\""
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Nuh, after his people denied him, called him mad, and he was repelled (54:9). The next verses describe the flood. (Context: 54:9–12.)"
+    }
+   ]
+  },
+  {
+   "id": "D40",
+   "n": 40,
+   "group": "patience",
+   "speaker": "Musa",
+   "title": "Musa",
+   "surah": "Al-Qasas",
+   "ref": "28:21",
+   "verses": [
+    {
+     "k": "28:21",
+     "ar": "فَخَرَجَ مِنْهَا خَآئِفًا يَتَرَقَّبُ ۖ قَالَ رَبِّ نَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+     "en": "So he left it, fearful and anticipating [apprehension]. He said, \"My Lord, save me from the wrongdoing people.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "28:21",
+      "start": 47,
+      "end": 91,
+      "text": "رَبِّ نَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ"
+     }
+    ],
+    "en": [
+     "My Lord, save me from the wrongdoing people."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Musa, leaving the city in fear after being warned that the chiefs were plotting to kill him. (Context: 28:20–21.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "The last part: “My Lord, save me from the wrongdoing people.”"
+    }
+   ]
+  },
+  {
+   "id": "D41",
+   "n": 41,
+   "group": "patience",
+   "speaker": "Lut",
+   "title": "Lut",
+   "surah": "Al-‘Ankabut",
+   "ref": "29:30",
+   "verses": [
+    {
+     "k": "29:30",
+     "ar": "قَالَ رَبِّ ٱنصُرْنِى عَلَى ٱلْقَوْمِ ٱلْمُفْسِدِينَ",
+     "en": "He said, \"My Lord, support me against the corrupting people.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "29:30",
+      "start": 6,
+      "end": 52,
+      "text": "رَبِّ ٱنصُرْنِى عَلَى ٱلْقَوْمِ ٱلْمُفْسِدِينَ"
+     }
+    ],
+    "en": [
+     "My Lord, support me against the corrupting people."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Lut, after his people challenged him to bring Allah’s punishment. (Context: 29:28–35.)"
+    }
+   ]
+  },
+  {
+   "id": "D42",
+   "n": 42,
+   "group": "patience",
+   "speaker": "Lut",
+   "title": "Lut",
+   "surah": "Ash-Shu’ara’",
+   "ref": "26:169",
+   "verses": [
+    {
+     "k": "26:169",
+     "ar": "رَبِّ نَجِّنِى وَأَهْلِى مِمَّا يَعْمَلُونَ",
+     "en": "My Lord, save me and my family from [the consequence of] what they do.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "26:169",
+      "start": 0,
+      "end": 43,
+      "text": "رَبِّ نَجِّنِى وَأَهْلِى مِمَّا يَعْمَلُونَ"
+     }
+    ],
+    "en": [
+     "My Lord, save me and my family from [the consequence of] what they do."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Lut, asking to be saved with his family from what his people did. (Context: 26:160–175.)"
+    },
+    {
+     "label": "Translation note",
+     "text": "The quotation begins in 26:168, so this verse ends with a closing quote mark only."
+    }
+   ]
+  },
+  {
+   "id": "D43",
+   "n": 43,
+   "group": "patience",
+   "speaker": "The believers who answered Musa",
+   "title": "The believers who answered Musa",
+   "surah": "Yunus",
+   "ref": "10:85–86",
+   "verses": [
+    {
+     "k": "10:85",
+     "ar": "فَقَالُوا۟ عَلَى ٱللَّهِ تَوَكَّلْنَا رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلْقَوْمِ ٱلظَّـٰلِمِينَ",
+     "en": "So they said, \"Upon Allah do we rely. Our Lord, make us not [objects of] trial for the wrongdoing people"
+    },
+    {
+     "k": "10:86",
+     "ar": "وَنَجِّنَا بِرَحْمَتِكَ مِنَ ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+     "en": "And save us by Your mercy from the disbelieving people.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "10:85",
+      "start": 11,
+      "end": 98,
+      "text": "عَلَى ٱللَّهِ تَوَكَّلْنَا رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلْقَوْمِ ٱلظَّـٰلِمِينَ"
+     },
+     {
+      "k": "10:86",
+      "start": 0,
+      "end": 53,
+      "text": "وَنَجِّنَا بِرَحْمَتِكَ مِنَ ٱلْقَوْمِ ٱلْكَـٰفِرِينَ"
+     }
+    ],
+    "en": [
+     "Upon Allah do we rely. Our Lord, make us not [objects of] trial for the wrongdoing people",
+     "And save us by Your mercy from the disbelieving people."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The believers who answered Musa’s call to put their trust in Allah (10:84–85). Verse 10:83 says only some youths “among his people” believed, for fear of Pharaoh; commentators differ on whether “his people” means Musa’s people or Pharaoh’s. (Context: 10:83–86.)"
+    }
+   ]
+  },
+  {
+   "id": "D44",
+   "n": 44,
+   "group": "patience",
+   "speaker": "Ibrahim and those with him",
+   "title": "Ibrahim and those with him",
+   "surah": "Al-Mumtahanah",
+   "ref": "60:4–5",
+   "verses": [
+    {
+     "k": "60:4",
+     "ar": "قَدْ كَانَتْ لَكُمْ أُسْوَةٌ حَسَنَةٌ فِىٓ إِبْرَٰهِيمَ وَٱلَّذِينَ مَعَهُۥٓ إِذْ قَالُوا۟ لِقَوْمِهِمْ إِنَّا بُرَءَٰٓؤُا۟ مِنكُمْ وَمِمَّا تَعْبُدُونَ مِن دُونِ ٱللَّهِ كَفَرْنَا بِكُمْ وَبَدَا بَيْنَنَا وَبَيْنَكُمُ ٱلْعَدَٰوَةُ وَٱلْبَغْضَآءُ أَبَدًا حَتَّىٰ تُؤْمِنُوا۟ بِٱللَّهِ وَحْدَهُۥٓ إِلَّا قَوْلَ إِبْرَٰهِيمَ لِأَبِيهِ لَأَسْتَغْفِرَنَّ لَكَ وَمَآ أَمْلِكُ لَكَ مِنَ ٱللَّهِ مِن شَىْءٍ ۖ رَّبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ ٱلْمَصِيرُ",
+     "en": "There has already been for you an excellent pattern in Abraham and those with him, when they said to their people, \"Indeed, we are disassociated from you and from whatever you worship other than Allah. We have denied you, and there has appeared between us and you animosity and hatred forever until you believe in Allah alone\" except for the saying of Abraham to his father, \"I will surely ask forgiveness for you, but I have not [power to do] for you anything against Allah. Our Lord, upon You we have relied, and to You we have returned, and to You is the destination."
+    },
+    {
+     "k": "60:5",
+     "ar": "رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلَّذِينَ كَفَرُوا۟ وَٱغْفِرْ لَنَا رَبَّنَآ ۖ إِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+     "en": "Our Lord, make us not [objects of] torment for the disbelievers and forgive us, our Lord. Indeed, it is You who is the Exalted in Might, the Wise.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "60:4",
+      "start": 404,
+      "end": 478,
+      "text": "رَّبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ ٱلْمَصِيرُ"
+     },
+     {
+      "k": "60:5",
+      "start": 0,
+      "end": 119,
+      "text": "رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلَّذِينَ كَفَرُوا۟ وَٱغْفِرْ لَنَا رَبَّنَآ ۖ إِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْحَكِيمُ"
+     }
+    ],
+    "en": [
+     "Our Lord, upon You we have relied, and to You we have returned, and to You is the destination.",
+     "Our Lord, make us not [objects of] torment for the disbelievers and forgive us, our Lord. Indeed, it is You who is the Exalted in Might, the Wise."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Ibrahim and the believers with him, given as an example for the believers. (Context: 60:4–6.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "In 60:4, from “Our Lord, upon You we have relied” to the end; then all of 60:5."
+    },
+    {
+     "label": "Note",
+     "text": "The verse’s exception, Ibrahim’s promise to ask forgiveness for his father, is explained in D26."
+    }
+   ]
+  },
+  {
+   "id": "D45",
+   "n": 45,
+   "group": "patience",
+   "speaker": "Asiya, the wife of Pharaoh",
+   "title": "Asiya, the wife of Pharaoh",
+   "surah": "At-Tahrim",
+   "ref": "66:11",
+   "verses": [
+    {
+     "k": "66:11",
+     "ar": "وَضَرَبَ ٱللَّهُ مَثَلًا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+     "en": "And Allah presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "66:11",
+      "start": 82,
+      "end": 128,
+      "text": "رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًا فِى ٱلْجَنَّةِ"
+     }
+    ],
+    "en": [
+     "My Lord, build for me near You a house in Paradise"
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The wife of Pharaoh, given by Allah as an example for the believers. The Quran does not name her; the name Asiya comes from hadith (Bukhari 3411). (Context: 66:10–12.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “My Lord, build for me” to the end."
+    }
+   ]
+  },
+  {
+   "id": "D46",
+   "n": 46,
+   "group": "trust",
+   "speaker": "The Prophet ﷺ and the believers with him",
+   "title": "The Prophet ﷺ and the believers with him",
+   "surah": "Aal ‘Imran",
+   "ref": "3:173",
+   "verses": [
+    {
+     "k": "3:173",
+     "ar": "ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدْ جَمَعُوا۟ لَكُمْ فَٱخْشَوْهُمْ فَزَادَهُمْ إِيمَـٰنًا وَقَالُوا۟ حَسْبُنَا ٱللَّهُ وَنِعْمَ ٱلْوَكِيلُ",
+     "en": "Those to whom hypocrites said, \"Indeed, the people have gathered against you, so fear them.\" But it [merely] increased them in faith, and they said, \"Sufficient for us is Allah, and [He is] the best Disposer of affairs.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "3:173",
+      "start": 117,
+      "end": 154,
+      "text": "حَسْبُنَا ٱللَّهُ وَنِعْمَ ٱلْوَكِيلُ"
+     }
+    ],
+    "en": [
+     "Sufficient for us is Allah, and [He is] the best Disposer of affairs."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The Prophet ﷺ and the believers with him, after they were told that a great army had gathered against them; Ibn Kathir links this to the days after Uhud. Ibn Abbas reported that Ibrahim said these words when thrown into the fire, and Muhammad ﷺ said them when told this (Bukhari 4563). The next verse says they returned with favour from Allah. (Context: 3:172–174.)"
+    },
+    {
+     "label": "The words to say",
+     "text": "The last part: “Sufficient for us is Allah, and [He is] the best Disposer of affairs.” A declaration of trust (remembrance) rather than a request."
+    }
+   ]
+  },
+  {
+   "id": "D47",
+   "n": 47,
+   "group": "trust",
+   "speaker": "The Prophet Muhammad ﷺ (taught to say)",
+   "title": "The Prophet Muhammad ﷺ (taught to say)",
+   "surah": "At-Tawbah",
+   "ref": "9:129",
+   "verses": [
+    {
+     "k": "9:129",
+     "ar": "فَإِن تَوَلَّوْا۟ فَقُلْ حَسْبِىَ ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ ٱلْعَرْشِ ٱلْعَظِيمِ",
+     "en": "But if they turn away, [O Muhammad], say, \"Sufficient for me is Allah; there is no deity except Him. On Him I have relied, and He is the Lord of the Great Throne.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "9:129",
+      "start": 25,
+      "end": 126,
+      "text": "حَسْبِىَ ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ ٱلْعَرْشِ ٱلْعَظِيمِ"
+     }
+    ],
+    "en": [
+     "Sufficient for me is Allah; there is no deity except Him. On Him I have relied, and He is the Lord of the Great Throne."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The Prophet ﷺ is told to say this if people turn away; the last verse of At-Tawbah. (Context: 9:128–129.)"
+    },
+    {
+     "label": "Kind",
+     "text": "A declaration of trust and praise (remembrance) rather than a request."
+    }
+   ]
+  },
+  {
+   "id": "D48",
+   "n": 48,
+   "group": "trust",
+   "speaker": "The believer of Pharaoh’s family",
+   "title": "The believer of Pharaoh’s family",
+   "surah": "Ghafir",
+   "ref": "40:44",
+   "verses": [
+    {
+     "k": "40:44",
+     "ar": "فَسَتَذْكُرُونَ مَآ أَقُولُ لَكُمْ ۚ وَأُفَوِّضُ أَمْرِىٓ إِلَى ٱللَّهِ ۚ إِنَّ ٱللَّهَ بَصِيرٌۢ بِٱلْعِبَادِ",
+     "en": "And you will remember what I [now] say to you, and I entrust my affair to Allah. Indeed, Allah is Seeing of [His] servants.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "40:44",
+      "start": 38,
+      "end": 72,
+      "text": "وَأُفَوِّضُ أَمْرِىٓ إِلَى ٱللَّهِ"
+     }
+    ],
+    "en": [
+     "and I entrust my affair to Allah"
+    ]
+   },
+   "long": {
+    "ar": [
+     {
+      "k": "40:44",
+      "start": 38,
+      "end": 110,
+      "text": "وَأُفَوِّضُ أَمْرِىٓ إِلَى ٱللَّهِ ۚ إِنَّ ٱللَّهَ بَصِيرٌۢ بِٱلْعِبَادِ"
+     }
+    ],
+    "en": [
+     "and I entrust my affair to Allah. Indeed, Allah is Seeing of [His] servants."
+    ]
+   },
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "A believing man from Pharaoh’s family, at the end of his advice to his people. (Context: 40:28–45.)"
+    },
+    {
+     "label": "The words to say",
+     "text": "“and I entrust my affair to Allah.” A declaration of trust (remembrance) rather than a request. The words that follow, “Indeed, Allah is Seeing of [His] servants”, can be kept with it."
+    }
+   ]
+  },
+  {
+   "id": "D49",
+   "n": 49,
+   "group": "provision",
+   "speaker": "Taught to the believers",
+   "title": "Taught to the believers",
+   "surah": "Al-Baqarah",
+   "ref": "2:201",
+   "verses": [
+    {
+     "k": "2:201",
+     "ar": "وَمِنْهُم مَّن يَقُولُ رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةً وَفِى ٱلْـَٔاخِرَةِ حَسَنَةً وَقِنَا عَذَابَ ٱلنَّارِ",
+     "en": "But among them is he who says, \"Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "2:201",
+      "start": 23,
+      "end": 119,
+      "text": "رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةً وَفِى ٱلْـَٔاخِرَةِ حَسَنَةً وَقِنَا عَذَابَ ٱلنَّارِ"
+     }
+    ],
+    "en": [
+     "Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Allah contrasts those who ask only for this world with those who say this. The Prophet ﷺ said it between the Yemeni corner and the Black Stone (Abu Dawud 1892), and it was the dua he made most often (Bukhari 6389). (Context: 2:200–202.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “Our Lord, give us in this world” to the end."
+    },
+    {
+     "label": "Note",
+     "text": "The same dua is used in the tawaf step."
+    }
+   ]
+  },
+  {
+   "id": "D50",
+   "n": 50,
+   "group": "provision",
+   "speaker": "Musa",
+   "title": "Musa",
+   "surah": "Al-Qasas",
+   "ref": "28:24",
+   "verses": [
+    {
+     "k": "28:24",
+     "ar": "فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّى لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍ فَقِيرٌ",
+     "en": "So he watered [their flocks] for them; then he went back to the shade and said, \"My Lord, indeed I am, for whatever good You would send down to me, in need.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "28:24",
+      "start": 57,
+      "end": 114,
+      "text": "رَبِّ إِنِّى لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍ فَقِيرٌ"
+     }
+    ],
+    "en": [
+     "My Lord, indeed I am, for whatever good You would send down to me, in need."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Musa at Madyan, alone and in need, after watering the flocks of two women. (Context: 28:22–28.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "The last part: “My Lord, indeed I am, for whatever good You would send down to me, in need.”"
+    }
+   ]
+  },
+  {
+   "id": "D51",
+   "n": 51,
+   "group": "provision",
+   "speaker": "Ibrahim",
+   "title": "Ibrahim",
+   "surah": "Al-Baqarah",
+   "ref": "2:126",
+   "verses": [
+    {
+     "k": "2:126",
+     "ar": "وَإِذْ قَالَ إِبْرَٰهِـۧمُ رَبِّ ٱجْعَلْ هَـٰذَا بَلَدًا ءَامِنًا وَٱرْزُقْ أَهْلَهُۥ مِنَ ٱلثَّمَرَٰتِ مَنْ ءَامَنَ مِنْهُم بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ ۖ قَالَ وَمَن كَفَرَ فَأُمَتِّعُهُۥ قَلِيلًا ثُمَّ أَضْطَرُّهُۥٓ إِلَىٰ عَذَابِ ٱلنَّارِ ۖ وَبِئْسَ ٱلْمَصِيرُ",
+     "en": "And [mention] when Abraham said, \"My Lord, make this a secure city and provide its people with fruits - whoever of them believes in Allah and the Last Day.\" [Allah] said. \"And whoever disbelieves - I will grant him enjoyment for a little; then I will force him to the punishment of the Fire, and wretched is the destination.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "2:126",
+      "start": 27,
+      "end": 158,
+      "text": "رَبِّ ٱجْعَلْ هَـٰذَا بَلَدًا ءَامِنًا وَٱرْزُقْ أَهْلَهُۥ مِنَ ٱلثَّمَرَٰتِ مَنْ ءَامَنَ مِنْهُم بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ"
+     }
+    ],
+    "en": [
+     "My Lord, make this a secure city and provide its people with fruits - whoever of them believes in Allah and the Last Day"
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Ibrahim, praying for Makkah: for security and for provision for its believing people. The rest of the verse is Allah’s reply. (Context: 2:125–126.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “My Lord, make this a secure city” to “the Last Day.” The opening words (“when Abraham said”) and Allah’s reply after it are not part of the saved text."
+    }
+   ]
+  },
+  {
+   "id": "D52",
+   "n": 52,
+   "group": "provision",
+   "speaker": "Musa",
+   "title": "Musa",
+   "surah": "Al-A’raf",
+   "ref": "7:155–156",
+   "verses": [
+    {
+     "k": "7:155",
+     "ar": "وَٱخْتَارَ مُوسَىٰ قَوْمَهُۥ سَبْعِينَ رَجُلًا لِّمِيقَـٰتِنَا ۖ فَلَمَّآ أَخَذَتْهُمُ ٱلرَّجْفَةُ قَالَ رَبِّ لَوْ شِئْتَ أَهْلَكْتَهُم مِّن قَبْلُ وَإِيَّـٰىَ ۖ أَتُهْلِكُنَا بِمَا فَعَلَ ٱلسُّفَهَآءُ مِنَّآ ۖ إِنْ هِىَ إِلَّا فِتْنَتُكَ تُضِلُّ بِهَا مَن تَشَآءُ وَتَهْدِى مَن تَشَآءُ ۖ أَنتَ وَلِيُّنَا فَٱغْفِرْ لَنَا وَٱرْحَمْنَا ۖ وَأَنتَ خَيْرُ ٱلْغَـٰفِرِينَ",
+     "en": "And Moses chose from his people seventy men for Our appointment. And when the earthquake seized them, he said, \"My Lord, if You had willed, You could have destroyed them before and me [as well]. Would You destroy us for what the foolish among us have done? This is not but Your trial by which You send astray whom You will and guide whom You will. You are our Protector, so forgive us and have mercy upon us; and You are the best of forgivers."
+    },
+    {
+     "k": "7:156",
+     "ar": "وَٱكْتُبْ لَنَا فِى هَـٰذِهِ ٱلدُّنْيَا حَسَنَةً وَفِى ٱلْـَٔاخِرَةِ إِنَّا هُدْنَآ إِلَيْكَ ۚ قَالَ عَذَابِىٓ أُصِيبُ بِهِۦ مَنْ أَشَآءُ ۖ وَرَحْمَتِى وَسِعَتْ كُلَّ شَىْءٍ ۚ فَسَأَكْتُبُهَا لِلَّذِينَ يَتَّقُونَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَٱلَّذِينَ هُم بِـَٔايَـٰتِنَا يُؤْمِنُونَ",
+     "en": "And decree for us in this world [that which is] good and [also] in the Hereafter; indeed, we have turned back to You.\" [Allah] said, \"My punishment - I afflict with it whom I will, but My mercy encompasses all things.\" So I will decree it [especially] for those who fear Me and give zakah and those who believe in Our verses -"
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "7:155",
+      "start": 295,
+      "end": 372,
+      "text": "أَنتَ وَلِيُّنَا فَٱغْفِرْ لَنَا وَٱرْحَمْنَا ۖ وَأَنتَ خَيْرُ ٱلْغَـٰفِرِينَ"
+     },
+     {
+      "k": "7:156",
+      "start": 0,
+      "end": 93,
+      "text": "وَٱكْتُبْ لَنَا فِى هَـٰذِهِ ٱلدُّنْيَا حَسَنَةً وَفِى ٱلْـَٔاخِرَةِ إِنَّا هُدْنَآ إِلَيْكَ"
+     }
+    ],
+    "en": [
+     "You are our Protector, so forgive us and have mercy upon us; and You are the best of forgivers.",
+     "And decree for us in this world [that which is] good and [also] in the Hereafter; indeed, we have turned back to You"
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Musa, when he took seventy men of his people to the appointed meeting and they were seized by the earthquake. (Context: 7:155–156.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "In 7:155, from “You are our Protector”; in 7:156, up to “we have turned back to You”."
+    },
+    {
+     "label": "Note",
+     "text": "A selected passage from Musa’s longer prayer, which begins earlier in 7:155 at “My Lord”. The selection ends before Allah’s reply in 7:156."
+    }
+   ]
+  },
+  {
+   "id": "D53",
+   "n": 53,
+   "group": "gratitude",
+   "speaker": "Sulayman",
+   "title": "Sulayman",
+   "surah": "An-Naml",
+   "ref": "27:19",
+   "verses": [
+    {
+     "k": "27:19",
+     "ar": "فَتَبَسَّمَ ضَاحِكًا مِّن قَوْلِهَا وَقَالَ رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَـٰلِحًا تَرْضَىٰهُ وَأَدْخِلْنِى بِرَحْمَتِكَ فِى عِبَادِكَ ٱلصَّـٰلِحِينَ",
+     "en": "So [Solomon] smiled, amused at her speech, and said, \"My Lord, enable me to be grateful for Your favor which You have bestowed upon me and upon my parents and to do righteousness of which You approve. And admit me by Your mercy into [the ranks of] Your righteous servants.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "27:19",
+      "start": 44,
+      "end": 228,
+      "text": "رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَـٰلِحًا تَرْضَىٰهُ وَأَدْخِلْنِى بِرَحْمَتِكَ فِى عِبَادِكَ ٱلصَّـٰلِحِينَ"
+     }
+    ],
+    "en": [
+     "My Lord, enable me to be grateful for Your favor which You have bestowed upon me and upon my parents and to do righteousness of which You approve. And admit me by Your mercy into [the ranks of] Your righteous servants."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Sulayman, smiling at the words of an ant as his army passed through the valley of the ants. (Context: 27:17–19.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “My Lord, enable me to be grateful” to the end."
+    }
+   ]
+  },
+  {
+   "id": "D54",
+   "n": 54,
+   "group": "travel",
+   "speaker": "Taught to the believers",
+   "title": "Taught to the believers",
+   "surah": "Az-Zukhruf",
+   "ref": "43:13–14",
+   "verses": [
+    {
+     "k": "43:13",
+     "ar": "لِتَسْتَوُۥا۟ عَلَىٰ ظُهُورِهِۦ ثُمَّ تَذْكُرُوا۟ نِعْمَةَ رَبِّكُمْ إِذَا ٱسْتَوَيْتُمْ عَلَيْهِ وَتَقُولُوا۟ سُبْحَـٰنَ ٱلَّذِى سَخَّرَ لَنَا هَـٰذَا وَمَا كُنَّا لَهُۥ مُقْرِنِينَ",
+     "en": "That you may settle yourselves upon their backs and then remember the favor of your Lord when you have settled upon them and say. \"Exalted is He who has subjected this to us, and we could not have [otherwise] subdued it."
+    },
+    {
+     "k": "43:14",
+     "ar": "وَإِنَّآ إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ",
+     "en": "And indeed we, to our Lord, will [surely] return.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "43:13",
+      "start": 111,
+      "end": 182,
+      "text": "سُبْحَـٰنَ ٱلَّذِى سَخَّرَ لَنَا هَـٰذَا وَمَا كُنَّا لَهُۥ مُقْرِنِينَ"
+     },
+     {
+      "k": "43:14",
+      "start": 0,
+      "end": 40,
+      "text": "وَإِنَّآ إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ"
+     }
+    ],
+    "en": [
+     "Exalted is He who has subjected this to us, and we could not have [otherwise] subdued it.",
+     "And indeed we, to our Lord, will [surely] return."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Taught to the believers for when they ride an animal or vessel. The Prophet ﷺ said it when setting out on a journey (Muslim 1342). (Context: 43:12–14.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “Exalted is He who has subjected this to us” to the end."
+    },
+    {
+     "label": "Note",
+     "text": "This is the Quranic part of the longer travel dua (Muslim 1342), which starts with three takbirs and continues with further requests; the travel step keeps that full hadith wording."
+    }
+   ]
+  },
+  {
+   "id": "D55",
+   "n": 55,
+   "group": "travel",
+   "speaker": "Nuh",
+   "title": "Nuh",
+   "surah": "Al-Mu’minun",
+   "ref": "23:29",
+   "verses": [
+    {
+     "k": "23:29",
+     "ar": "وَقُل رَّبِّ أَنزِلْنِى مُنزَلًا مُّبَارَكًا وَأَنتَ خَيْرُ ٱلْمُنزِلِينَ",
+     "en": "And say, 'My Lord, let me land at a blessed landing place, and You are the best to accommodate [us].' \""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "23:29",
+      "start": 6,
+      "end": 73,
+      "text": "رَّبِّ أَنزِلْنِى مُنزَلًا مُّبَارَكًا وَأَنتَ خَيْرُ ٱلْمُنزِلِينَ"
+     }
+    ],
+    "en": [
+     "My Lord, let me land at a blessed landing place, and You are the best to accommodate [us]."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Nuh, taught these words by Allah in the account of the ark. (Context: 23:27–29.)"
+    },
+    {
+     "label": "Note",
+     "text": "In the account of the ark, Allah teaches Nuh to ask for a blessed landing. Commentators differ on whether it means the ark after boarding or dry land after leaving it. It is a general dua for a blessed place to stay; it is not a set Sunnah for arriving at a hotel."
+    },
+    {
+     "label": "Translation note",
+     "text": "The outer quotation, Allah’s words to Nuh, begins in 23:27, so this verse ends with a closing quote mark only."
+    }
+   ]
+  },
+  {
+   "id": "D56",
+   "n": 56,
+   "group": "protection",
+   "speaker": "The Prophet Muhammad ﷺ (taught to say)",
+   "title": "The Prophet Muhammad ﷺ (taught to say)",
+   "surah": "Al-Mu’minun",
+   "ref": "23:97–98",
+   "verses": [
+    {
+     "k": "23:97",
+     "ar": "وَقُل رَّبِّ أَعُوذُ بِكَ مِنْ هَمَزَٰتِ ٱلشَّيَـٰطِينِ",
+     "en": "And say, \"My Lord, I seek refuge in You from the incitements of the devils,"
+    },
+    {
+     "k": "23:98",
+     "ar": "وَأَعُوذُ بِكَ رَبِّ أَن يَحْضُرُونِ",
+     "en": "And I seek refuge in You, my Lord, lest they be present with me.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "23:97",
+      "start": 6,
+      "end": 55,
+      "text": "رَّبِّ أَعُوذُ بِكَ مِنْ هَمَزَٰتِ ٱلشَّيَـٰطِينِ"
+     },
+     {
+      "k": "23:98",
+      "start": 0,
+      "end": 36,
+      "text": "وَأَعُوذُ بِكَ رَبِّ أَن يَحْضُرُونِ"
+     }
+    ],
+    "en": [
+     "My Lord, I seek refuge in You from the incitements of the devils",
+     "And I seek refuge in You, my Lord, lest they be present with me."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The Prophet ﷺ is told to seek refuge with these words. (Context: 23:96–98.)"
+    }
+   ]
+  },
+  {
+   "id": "D57",
+   "n": 57,
+   "group": "protection",
+   "speaker": "Nuh",
+   "title": "Nuh",
+   "surah": "Hud",
+   "ref": "11:47",
+   "verses": [
+    {
+     "k": "11:47",
+     "ar": "قَالَ رَبِّ إِنِّىٓ أَعُوذُ بِكَ أَنْ أَسْـَٔلَكَ مَا لَيْسَ لِى بِهِۦ عِلْمٌ ۖ وَإِلَّا تَغْفِرْ لِى وَتَرْحَمْنِىٓ أَكُن مِّنَ ٱلْخَـٰسِرِينَ",
+     "en": "[Noah] said, \"My Lord, I seek refuge in You from asking that of which I have no knowledge. And unless You forgive me and have mercy upon me, I will be among the losers.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "11:47",
+      "start": 6,
+      "end": 143,
+      "text": "رَبِّ إِنِّىٓ أَعُوذُ بِكَ أَنْ أَسْـَٔلَكَ مَا لَيْسَ لِى بِهِۦ عِلْمٌ ۖ وَإِلَّا تَغْفِرْ لِى وَتَرْحَمْنِىٓ أَكُن مِّنَ ٱلْخَـٰسِرِينَ"
+     }
+    ],
+    "en": [
+     "My Lord, I seek refuge in You from asking that of which I have no knowledge. And unless You forgive me and have mercy upon me, I will be among the losers."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Nuh, after he asked Allah about his son who drowned, and Allah told him not to ask about what he has no knowledge of. (Context: 11:42–47.)"
+    }
+   ]
+  },
+  {
+   "id": "D58",
+   "n": 58,
+   "group": "hereafter",
+   "speaker": "People of understanding",
+   "title": "People of understanding",
+   "surah": "Aal ‘Imran",
+   "ref": "3:191–194",
+   "verses": [
+    {
+     "k": "3:191",
+     "ar": "ٱلَّذِينَ يَذْكُرُونَ ٱللَّهَ قِيَـٰمًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِى خَلْقِ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ رَبَّنَا مَا خَلَقْتَ هَـٰذَا بَـٰطِلًا سُبْحَـٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ",
+     "en": "Who remember Allah while standing or sitting or [lying] on their sides and give thought to the creation of the heavens and the earth, [saying], \"Our Lord, You did not create this aimlessly; exalted are You [above such a thing]; then protect us from the punishment of the Fire."
+    },
+    {
+     "k": "3:192",
+     "ar": "رَبَّنَآ إِنَّكَ مَن تُدْخِلِ ٱلنَّارَ فَقَدْ أَخْزَيْتَهُۥ ۖ وَمَا لِلظَّـٰلِمِينَ مِنْ أَنصَارٍ",
+     "en": "Our Lord, indeed whoever You admit to the Fire - You have disgraced him, and for the wrongdoers there are no helpers."
+    },
+    {
+     "k": "3:193",
+     "ar": "رَّبَّنَآ إِنَّنَا سَمِعْنَا مُنَادِيًا يُنَادِى لِلْإِيمَـٰنِ أَنْ ءَامِنُوا۟ بِرَبِّكُمْ فَـَٔامَنَّا ۚ رَبَّنَا فَٱغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلْأَبْرَارِ",
+     "en": "Our Lord, indeed we have heard a caller calling to faith, [saying], 'Believe in your Lord,' and we have believed. Our Lord, so forgive us our sins and remove from us our misdeeds and cause us to die with the righteous."
+    },
+    {
+     "k": "3:194",
+     "ar": "رَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ ٱلْقِيَـٰمَةِ ۗ إِنَّكَ لَا تُخْلِفُ ٱلْمِيعَادَ",
+     "en": "Our Lord, and grant us what You promised us through Your messengers and do not disgrace us on the Day of Resurrection. Indeed, You do not fail in [Your] promise.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "3:191",
+      "start": 127,
+      "end": 204,
+      "text": "رَبَّنَا مَا خَلَقْتَ هَـٰذَا بَـٰطِلًا سُبْحَـٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ"
+     },
+     {
+      "k": "3:192",
+      "start": 0,
+      "end": 98,
+      "text": "رَبَّنَآ إِنَّكَ مَن تُدْخِلِ ٱلنَّارَ فَقَدْ أَخْزَيْتَهُۥ ۖ وَمَا لِلظَّـٰلِمِينَ مِنْ أَنصَارٍ"
+     },
+     {
+      "k": "3:193",
+      "start": 0,
+      "end": 205,
+      "text": "رَّبَّنَآ إِنَّنَا سَمِعْنَا مُنَادِيًا يُنَادِى لِلْإِيمَـٰنِ أَنْ ءَامِنُوا۟ بِرَبِّكُمْ فَـَٔامَنَّا ۚ رَبَّنَا فَٱغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلْأَبْرَارِ"
+     },
+     {
+      "k": "3:194",
+      "start": 0,
+      "end": 123,
+      "text": "رَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ ٱلْقِيَـٰمَةِ ۗ إِنَّكَ لَا تُخْلِفُ ٱلْمِيعَادَ"
+     }
+    ],
+    "en": [
+     "Our Lord, You did not create this aimlessly; exalted are You [above such a thing]; then protect us from the punishment of the Fire.",
+     "Our Lord, indeed whoever You admit to the Fire - You have disgraced him, and for the wrongdoers there are no helpers.",
+     "Our Lord, indeed we have heard a caller calling to faith, [saying], 'Believe in your Lord,' and we have believed. Our Lord, so forgive us our sins and remove from us our misdeeds and cause us to die with the righteous.",
+     "Our Lord, and grant us what You promised us through Your messengers and do not disgrace us on the Day of Resurrection. Indeed, You do not fail in [Your] promise."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "People of understanding, who remember Allah standing, sitting and lying down and reflect on the creation of the heavens and earth. The next verse says their Lord answered them. (Context: 3:190–195.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "In 3:191, from “Our Lord, You did not create this aimlessly”; then all of 3:192–194."
+    }
+   ]
+  },
+  {
+   "id": "D59",
+   "n": 59,
+   "group": "hereafter",
+   "speaker": "The servants of the Most Merciful",
+   "title": "The servants of the Most Merciful",
+   "surah": "Al-Furqan",
+   "ref": "25:65–66",
+   "verses": [
+    {
+     "k": "25:65",
+     "ar": "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا ٱصْرِفْ عَنَّا عَذَابَ جَهَنَّمَ ۖ إِنَّ عَذَابَهَا كَانَ غَرَامًا",
+     "en": "And those who say, \"Our Lord, avert from us the punishment of Hell. Indeed, its punishment is ever adhering;"
+    },
+    {
+     "k": "25:66",
+     "ar": "إِنَّهَا سَآءَتْ مُسْتَقَرًّا وَمُقَامًا",
+     "en": "Indeed, it is evil as a settlement and residence.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "25:65",
+      "start": 23,
+      "end": 64,
+      "text": "رَبَّنَا ٱصْرِفْ عَنَّا عَذَابَ جَهَنَّمَ"
+     }
+    ],
+    "en": [
+     "Our Lord, avert from us the punishment of Hell"
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The “servants of the Most Merciful”, who spend the night in prostration and standing. (Context: 25:63–66.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "In 25:65, “Our Lord, avert from us the punishment of Hell”. In this translation the sentence and quotation run on into 25:66, so both verses are shown. Tafsirs differ on whether 25:66 is still their words or Allah’s comment."
+    }
+   ]
+  },
+  {
+   "id": "D60",
+   "n": 60,
+   "group": "hereafter",
+   "speaker": "Yusuf",
+   "title": "Yusuf",
+   "surah": "Yusuf",
+   "ref": "12:101",
+   "verses": [
+    {
+     "k": "12:101",
+     "ar": "رَبِّ قَدْ ءَاتَيْتَنِى مِنَ ٱلْمُلْكِ وَعَلَّمْتَنِى مِن تَأْوِيلِ ٱلْأَحَادِيثِ ۚ فَاطِرَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ أَنتَ وَلِىِّۦ فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ ۖ تَوَفَّنِى مُسْلِمًا وَأَلْحِقْنِى بِٱلصَّـٰلِحِينَ",
+     "en": "My Lord, You have given me [something] of sovereignty and taught me of the interpretation of dreams. Creator of the heavens and earth, You are my protector in this world and in the Hereafter. Cause me to die a Muslim and join me with the righteous.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "12:101",
+      "start": 84,
+      "end": 218,
+      "text": "فَاطِرَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ أَنتَ وَلِىِّۦ فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ ۖ تَوَفَّنِى مُسْلِمًا وَأَلْحِقْنِى بِٱلصَّـٰلِحِينَ"
+     }
+    ],
+    "en": [
+     "Creator of the heavens and earth, You are my protector in this world and in the Hereafter. Cause me to die a Muslim and join me with the righteous."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Yusuf, when Allah had reunited him with his parents and brothers. (Context: 12:99–101.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “Creator of the heavens and earth” to the end."
+    },
+    {
+     "label": "Note",
+     "text": "When using these words, ask Allah that when your time comes, you die as a Muslim. The Prophet ﷺ cautioned against wishing for death because of suffering (Bukhari 5671; Muslim 2680a)."
+    }
+   ]
+  },
+  {
+   "id": "D61",
+   "n": 61,
+   "group": "hereafter",
+   "speaker": "Ibrahim",
+   "title": "Ibrahim",
+   "surah": "Ash-Shu’ara’",
+   "ref": "26:87–89",
+   "verses": [
+    {
+     "k": "26:87",
+     "ar": "وَلَا تُخْزِنِى يَوْمَ يُبْعَثُونَ",
+     "en": "And do not disgrace me on the Day they are [all] resurrected -"
+    },
+    {
+     "k": "26:88",
+     "ar": "يَوْمَ لَا يَنفَعُ مَالٌ وَلَا بَنُونَ",
+     "en": "The Day when there will not benefit [anyone] wealth or children"
+    },
+    {
+     "k": "26:89",
+     "ar": "إِلَّا مَنْ أَتَى ٱللَّهَ بِقَلْبٍ سَلِيمٍ",
+     "en": "But only one who comes to Allah with a sound heart.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "26:87",
+      "start": 0,
+      "end": 34,
+      "text": "وَلَا تُخْزِنِى يَوْمَ يُبْعَثُونَ"
+     }
+    ],
+    "en": [
+     "And do not disgrace me on the Day they are [all] resurrected"
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Ibrahim: the last part of his dua in 26:83–89. Verse 26:86, his prayer for his father, comes between D33 and this card and is left out (see D33). (Context: 26:83–89.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "26:87. Verses 88–89 describe that Day."
+    }
+   ]
+  },
+  {
+   "id": "D62",
+   "n": 62,
+   "group": "hereafter",
+   "speaker": "The people of the heights (al-A’raf)",
+   "title": "The people of the heights (al-A’raf)",
+   "surah": "Al-A’raf",
+   "ref": "7:47",
+   "verses": [
+    {
+     "k": "7:47",
+     "ar": "وَإِذَا صُرِفَتْ أَبْصَـٰرُهُمْ تِلْقَآءَ أَصْحَـٰبِ ٱلنَّارِ قَالُوا۟ رَبَّنَا لَا تَجْعَلْنَا مَعَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+     "en": "And when their eyes are turned toward the companions of the Fire, they say, \"Our Lord, do not place us with the wrongdoing people.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "7:47",
+      "start": 72,
+      "end": 126,
+      "text": "رَبَّنَا لَا تَجْعَلْنَا مَعَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ"
+     }
+    ],
+    "en": [
+     "Our Lord, do not place us with the wrongdoing people."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The people on the heights between Paradise and the Fire, when their eyes are turned towards the people of the Fire. (Context: 7:46–49.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "The last part: “Our Lord, do not place us with the wrongdoing people.”"
+    }
+   ]
+  },
+  {
+   "id": "D63",
+   "n": 63,
+   "group": "historical",
+   "speaker": "‘Isa",
+   "title": "‘Isa",
+   "surah": "Al-Ma’idah",
+   "ref": "5:114",
+   "verses": [
+    {
+     "k": "5:114",
+     "ar": "قَالَ عِيسَى ٱبْنُ مَرْيَمَ ٱللَّهُمَّ رَبَّنَآ أَنزِلْ عَلَيْنَا مَآئِدَةً مِّنَ ٱلسَّمَآءِ تَكُونُ لَنَا عِيدًا لِّأَوَّلِنَا وَءَاخِرِنَا وَءَايَةً مِّنكَ ۖ وَٱرْزُقْنَا وَأَنتَ خَيْرُ ٱلرَّٰزِقِينَ",
+     "en": "Said Jesus, the son of Mary, \"O Allah, our Lord, send down to us a table [spread with food] from the heaven to be for us a festival for the first of us and the last of us and a sign from You. And provide for us, and You are the best of providers.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "5:114",
+      "start": 0,
+      "end": 204,
+      "text": "قَالَ عِيسَى ٱبْنُ مَرْيَمَ ٱللَّهُمَّ رَبَّنَآ أَنزِلْ عَلَيْنَا مَآئِدَةً مِّنَ ٱلسَّمَآءِ تَكُونُ لَنَا عِيدًا لِّأَوَّلِنَا وَءَاخِرِنَا وَءَايَةً مِّنكَ ۖ وَٱرْزُقْنَا وَأَنتَ خَيْرُ ٱلرَّٰزِقِينَ"
+     }
+    ],
+    "en": [
+     "Said Jesus, the son of Mary, \"O Allah, our Lord, send down to us a table [spread with food] from the heaven to be for us a festival for the first of us and the last of us and a sign from You. And provide for us, and You are the best of providers.\""
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "‘Isa, asking for a table spread with food from heaven after his disciples requested it. The next verse carries a warning to whoever disbelieves after it. (Context: 5:112–115.)"
+    },
+    {
+     "label": "Kind",
+     "text": "Historical prayer, shown for understanding as reading, not as a dua to repeat for oneself."
+    }
+   ]
+  },
+  {
+   "id": "D64",
+   "n": 64,
+   "group": "historical",
+   "speaker": "Sulayman",
+   "title": "Sulayman",
+   "surah": "Sad",
+   "ref": "38:35",
+   "verses": [
+    {
+     "k": "38:35",
+     "ar": "قَالَ رَبِّ ٱغْفِرْ لِى وَهَبْ لِى مُلْكًا لَّا يَنۢبَغِى لِأَحَدٍ مِّنۢ بَعْدِىٓ ۖ إِنَّكَ أَنتَ ٱلْوَهَّابُ",
+     "en": "He said, \"My Lord, forgive me and grant me a kingdom such as will not belong to anyone after me. Indeed, You are the Bestower.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "38:35",
+      "start": 0,
+      "end": 109,
+      "text": "قَالَ رَبِّ ٱغْفِرْ لِى وَهَبْ لِى مُلْكًا لَّا يَنۢبَغِى لِأَحَدٍ مِّنۢ بَعْدِىٓ ۖ إِنَّكَ أَنتَ ٱلْوَهَّابُ"
+     }
+    ],
+    "en": [
+     "He said, \"My Lord, forgive me and grant me a kingdom such as will not belong to anyone after me. Indeed, You are the Bestower.\""
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Sulayman, asking for forgiveness and a kingdom no one after him would have. Allah then subjected the wind and the jinn to him. (Context: 38:34–40.)"
+    },
+    {
+     "label": "Kind",
+     "text": "Historical prayer, specific to Sulayman (see Bukhari 461). Shown for understanding as reading only."
+    }
+   ]
+  },
+  {
+   "id": "D65",
+   "n": 65,
+   "group": "historical",
+   "speaker": "Shu’ayb",
+   "title": "Shu’ayb",
+   "surah": "Al-A’raf",
+   "ref": "7:89",
+   "verses": [
+    {
+     "k": "7:89",
+     "ar": "قَدِ ٱفْتَرَيْنَا عَلَى ٱللَّهِ كَذِبًا إِنْ عُدْنَا فِى مِلَّتِكُم بَعْدَ إِذْ نَجَّىٰنَا ٱللَّهُ مِنْهَا ۚ وَمَا يَكُونُ لَنَآ أَن نَّعُودَ فِيهَآ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّنَا ۚ وَسِعَ رَبُّنَا كُلَّ شَىْءٍ عِلْمًا ۚ عَلَى ٱللَّهِ تَوَكَّلْنَا ۚ رَبَّنَا ٱفْتَحْ بَيْنَنَا وَبَيْنَ قَوْمِنَا بِٱلْحَقِّ وَأَنتَ خَيْرُ ٱلْفَـٰتِحِينَ",
+     "en": "We would have invented against Allah a lie if we returned to your religion after Allah had saved us from it. And it is not for us to return to it except that Allah, our Lord, should will. Our Lord has encompassed all things in knowledge. Upon Allah we have relied. Our Lord, decide between us and our people in truth, and You are the best of those who give decision.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "7:89",
+      "start": 259,
+      "end": 345,
+      "text": "رَبَّنَا ٱفْتَحْ بَيْنَنَا وَبَيْنَ قَوْمِنَا بِٱلْحَقِّ وَأَنتَ خَيْرُ ٱلْفَـٰتِحِينَ"
+     }
+    ],
+    "en": [
+     "Our Lord, decide between us and our people in truth, and You are the best of those who give decision."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Shu’ayb, when his people threatened to expel him and the believers unless they returned to their religion. (Context: 7:88–89.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "The last part: “Our Lord, decide between us and our people in truth, and You are the best of those who give decision.”"
+    },
+    {
+     "label": "Note",
+     "text": "Historical setting: Shu’ayb and the believers threatened with expulsion. Its last plea, for a just judgement, can also be said by believers facing injustice, so it is not exclusive to him the way D64 is."
+    }
+   ]
+  },
+  {
+   "id": "D66",
+   "n": 66,
+   "group": "historical",
+   "speaker": "Yusuf",
+   "title": "Yusuf",
+   "surah": "Yusuf",
+   "ref": "12:33",
+   "verses": [
+    {
+     "k": "12:33",
+     "ar": "قَالَ رَبِّ ٱلسِّجْنُ أَحَبُّ إِلَىَّ مِمَّا يَدْعُونَنِىٓ إِلَيْهِ ۖ وَإِلَّا تَصْرِفْ عَنِّى كَيْدَهُنَّ أَصْبُ إِلَيْهِنَّ وَأَكُن مِّنَ ٱلْجَـٰهِلِينَ",
+     "en": "He said, \"My Lord, prison is more to my liking than that to which they invite me. And if You do not avert from me their plan, I might incline toward them and [thus] be of the ignorant.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "12:33",
+      "start": 0,
+      "end": 154,
+      "text": "قَالَ رَبِّ ٱلسِّجْنُ أَحَبُّ إِلَىَّ مِمَّا يَدْعُونَنِىٓ إِلَيْهِ ۖ وَإِلَّا تَصْرِفْ عَنِّى كَيْدَهُنَّ أَصْبُ إِلَيْهِنَّ وَأَكُن مِّنَ ٱلْجَـٰهِلِينَ"
+     }
+    ],
+    "en": [
+     "He said, \"My Lord, prison is more to my liking than that to which they invite me. And if You do not avert from me their plan, I might incline toward them and [thus] be of the ignorant.\""
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Yusuf, when the women of the city plotted against him; he preferred prison to what they called him to. (Context: 12:23–34.)"
+    },
+    {
+     "label": "Note",
+     "text": "A reflection on resisting temptation. Yusuf’s preference for prison belongs to his situation, and one should not ask for hardship. His plea that Allah turn their plan away from him is answered in 12:34."
+    }
+   ]
+  },
+  {
+   "id": "D67",
+   "n": 67,
+   "group": "protection",
+   "speaker": "Taught to the Prophet ﷺ",
+   "title": "Taught to the Prophet ﷺ",
+   "surah": "Al-Falaq",
+   "ref": "113:1–5",
+   "verses": [
+    {
+     "k": "113:1",
+     "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+     "en": "Say, \"I seek refuge in the Lord of daybreak"
+    },
+    {
+     "k": "113:2",
+     "ar": "مِن شَرِّ مَا خَلَقَ",
+     "en": "From the evil of that which He created"
+    },
+    {
+     "k": "113:3",
+     "ar": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+     "en": "And from the evil of darkness when it settles"
+    },
+    {
+     "k": "113:4",
+     "ar": "وَمِن شَرِّ ٱلنَّفَّـٰثَـٰتِ فِى ٱلْعُقَدِ",
+     "en": "And from the evil of the blowers in knots"
+    },
+    {
+     "k": "113:5",
+     "ar": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+     "en": "And from the evil of an envier when he envies.\""
+    }
+   ],
+   "basmalaEnd": 39,
+   "save": {
+    "ar": [
+     {
+      "k": "113:1",
+      "start": 0,
+      "end": 70,
+      "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ"
+     },
+     {
+      "k": "113:2",
+      "start": 0,
+      "end": 20,
+      "text": "مِن شَرِّ مَا خَلَقَ"
+     },
+     {
+      "k": "113:3",
+      "start": 0,
+      "end": 32,
+      "text": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ"
+     },
+     {
+      "k": "113:4",
+      "start": 0,
+      "end": 42,
+      "text": "وَمِن شَرِّ ٱلنَّفَّـٰثَـٰتِ فِى ٱلْعُقَدِ"
+     },
+     {
+      "k": "113:5",
+      "start": 0,
+      "end": 32,
+      "text": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"
+     }
+    ],
+    "en": [
+     "Say, \"I seek refuge in the Lord of daybreak",
+     "From the evil of that which He created",
+     "And from the evil of darkness when it settles",
+     "And from the evil of the blowers in knots",
+     "And from the evil of an envier when he envies."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The Prophet ﷺ is told to say this, seeking refuge in Allah. He recited Al-Falaq and An-Nas, with Al-Ikhlas, each night before sleeping (Bukhari 5017)."
+    },
+    {
+     "label": "The words to say",
+     "text": "The whole surah, including its opening “Say”, as it is recited as Quran."
+    }
+   ]
+  },
+  {
+   "id": "D68",
+   "n": 68,
+   "group": "protection",
+   "speaker": "Taught to the Prophet ﷺ",
+   "title": "Taught to the Prophet ﷺ",
+   "surah": "An-Nas",
+   "ref": "114:1–6",
+   "verses": [
+    {
+     "k": "114:1",
+     "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+     "en": "Say, \"I seek refuge in the Lord of mankind,"
+    },
+    {
+     "k": "114:2",
+     "ar": "مَلِكِ ٱلنَّاسِ",
+     "en": "The Sovereign of mankind."
+    },
+    {
+     "k": "114:3",
+     "ar": "إِلَـٰهِ ٱلنَّاسِ",
+     "en": "The God of mankind,"
+    },
+    {
+     "k": "114:4",
+     "ar": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ",
+     "en": "From the evil of the retreating whisperer -"
+    },
+    {
+     "k": "114:5",
+     "ar": "ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ",
+     "en": "Who whispers [evil] into the breasts of mankind -"
+    },
+    {
+     "k": "114:6",
+     "ar": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+     "en": "From among the jinn and mankind.\""
+    }
+   ],
+   "basmalaEnd": 39,
+   "save": {
+    "ar": [
+     {
+      "k": "114:1",
+      "start": 0,
+      "end": 69,
+      "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ"
+     },
+     {
+      "k": "114:2",
+      "start": 0,
+      "end": 15,
+      "text": "مَلِكِ ٱلنَّاسِ"
+     },
+     {
+      "k": "114:3",
+      "start": 0,
+      "end": 17,
+      "text": "إِلَـٰهِ ٱلنَّاسِ"
+     },
+     {
+      "k": "114:4",
+      "start": 0,
+      "end": 34,
+      "text": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ"
+     },
+     {
+      "k": "114:5",
+      "start": 0,
+      "end": 39,
+      "text": "ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ"
+     },
+     {
+      "k": "114:6",
+      "start": 0,
+      "end": 26,
+      "text": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ"
+     }
+    ],
+    "en": [
+     "Say, \"I seek refuge in the Lord of mankind",
+     "The Sovereign of mankind.",
+     "The God of mankind",
+     "From the evil of the retreating whisperer",
+     "Who whispers [evil] into the breasts of mankind",
+     "From among the jinn and mankind."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The Prophet ﷺ is told to say this, seeking refuge in Allah from the whisperer. Recited with Al-Falaq before sleeping (Bukhari 5017)."
+    },
+    {
+     "label": "The words to say",
+     "text": "The whole surah, including its opening “Say”."
+    }
+   ]
+  },
+  {
+   "id": "D69",
+   "n": 69,
+   "group": "protection",
+   "speaker": "The Prophet ﷺ (taught to say)",
+   "title": "The Prophet ﷺ (taught to say)",
+   "surah": "Al-Mu’minun",
+   "ref": "23:93–94",
+   "verses": [
+    {
+     "k": "23:93",
+     "ar": "قُل رَّبِّ إِمَّا تُرِيَنِّى مَا يُوعَدُونَ",
+     "en": "Say, [O Muhammad], \"My Lord, if You should show me that which they are promised,"
+    },
+    {
+     "k": "23:94",
+     "ar": "رَبِّ فَلَا تَجْعَلْنِى فِى ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+     "en": "My Lord, then do not place me among the wrongdoing people.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "23:93",
+      "start": 4,
+      "end": 43,
+      "text": "رَّبِّ إِمَّا تُرِيَنِّى مَا يُوعَدُونَ"
+     },
+     {
+      "k": "23:94",
+      "start": 0,
+      "end": 52,
+      "text": "رَبِّ فَلَا تَجْعَلْنِى فِى ٱلْقَوْمِ ٱلظَّـٰلِمِينَ"
+     }
+    ],
+    "en": [
+     "My Lord, if You should show me that which they are promised",
+     "My Lord, then do not place me among the wrongdoing people."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The Prophet ﷺ is told to say this about the punishment promised to those who rejected the truth: if he should see it come, not to be placed among the wrongdoers. (Context: 23:93–95.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “My Lord” in 23:93; the two verses go together."
+    }
+   ]
+  },
+  {
+   "id": "D70",
+   "n": 70,
+   "group": "forgiveness",
+   "speaker": "The Messenger and the believers (end of Al-Baqarah)",
+   "title": "Words of faith and forgiveness",
+   "surah": "Al-Baqarah",
+   "ref": "2:285",
+   "verses": [
+    {
+     "k": "2:285",
+     "ar": "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيْهِ مِن رَّبِّهِۦ وَٱلْمُؤْمِنُونَ ۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَـٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّن رُّسُلِهِۦ ۚ وَقَالُوا۟ سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ ٱلْمَصِيرُ",
+     "en": "The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers, [saying], \"We make no distinction between any of His messengers.\" And they say, \"We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "2:285",
+      "start": 200,
+      "end": 266,
+      "text": "سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ ٱلْمَصِيرُ"
+     }
+    ],
+    "en": [
+     "We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The Messenger and the believers, praised for their faith. With 2:286 (D11) these are the closing verses of Al-Baqarah. (Context: 2:285–286.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "“We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination.” “We hear and we obey” is a declaration, as in D46–D48; the request is “[We seek] Your forgiveness, our Lord.”"
+    }
+   ]
+  },
+  {
+   "id": "D71",
+   "n": 71,
+   "group": "guidance",
+   "speaker": "Those who wept on hearing the Quran",
+   "title": "Those who wept on hearing the Quran",
+   "surah": "Al-Ma’idah",
+   "ref": "5:83",
+   "verses": [
+    {
+     "k": "5:83",
+     "ar": "وَإِذَا سَمِعُوا۟ مَآ أُنزِلَ إِلَى ٱلرَّسُولِ تَرَىٰٓ أَعْيُنَهُمْ تَفِيضُ مِنَ ٱلدَّمْعِ مِمَّا عَرَفُوا۟ مِنَ ٱلْحَقِّ ۖ يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱكْتُبْنَا مَعَ ٱلشَّـٰهِدِينَ",
+     "en": "And when they hear what has been revealed to the Messenger, you see their eyes overflowing with tears because of what they have recognized of the truth. They say, \"Our Lord, we have believed, so register us among the witnesses."
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "5:83",
+      "start": 136,
+      "end": 188,
+      "text": "رَبَّنَآ ءَامَنَّا فَٱكْتُبْنَا مَعَ ٱلشَّـٰهِدِينَ"
+     }
+    ],
+    "en": [
+     "Our Lord, we have believed, so register us among the witnesses."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "People among those who said “We are Christians” (5:82): when they heard what was revealed to the Messenger, their eyes overflowed with tears at the truth they recognised. (Context: 5:82–85.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "The last part: “Our Lord, we have believed, so register us among the witnesses.” Their words continue in 5:84, which is why no closing quote mark appears here."
+    }
+   ]
+  },
+  {
+   "id": "D72",
+   "n": 72,
+   "group": "guidance",
+   "speaker": "The Prophet ﷺ (taught to say)",
+   "title": "The Prophet ﷺ (taught to say)",
+   "surah": "Az-Zumar",
+   "ref": "39:46",
+   "verses": [
+    {
+     "k": "39:46",
+     "ar": "قُلِ ٱللَّهُمَّ فَاطِرَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ عَـٰلِمَ ٱلْغَيْبِ وَٱلشَّهَـٰدَةِ أَنتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِى مَا كَانُوا۟ فِيهِ يَخْتَلِفُونَ",
+     "en": "Say, \"O Allah, Creator of the heavens and the earth, Knower of the unseen and the witnessed, You will judge between your servants concerning that over which they used to differ.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "39:46",
+      "start": 5,
+      "end": 154,
+      "text": "ٱللَّهُمَّ فَاطِرَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ عَـٰلِمَ ٱلْغَيْبِ وَٱلشَّهَـٰدَةِ أَنتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِى مَا كَانُوا۟ فِيهِ يَخْتَلِفُونَ"
+     }
+    ],
+    "en": [
+     "O Allah, Creator of the heavens and the earth, Knower of the unseen and the witnessed, You will judge between your servants concerning that over which they used to differ."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The Prophet ﷺ is told to say this. A related supplication with which he opened his night prayer asks Allah to guide him to the truth where people differ (Muslim 770). That request is in the hadith, not in this verse."
+    },
+    {
+     "label": "Kind",
+     "text": "Praise of Allah and an appeal to His judgement, rather than a direct request. The words to say: from “O Allah”."
+    }
+   ]
+  },
+  {
+   "id": "D73",
+   "n": 73,
+   "group": "family",
+   "speaker": "Zakariyya",
+   "title": "Zakariyya’s prayer",
+   "surah": "Maryam",
+   "ref": "19:4–6",
+   "verses": [
+    {
+     "k": "19:4",
+     "ar": "قَالَ رَبِّ إِنِّى وَهَنَ ٱلْعَظْمُ مِنِّى وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا وَلَمْ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيًّا",
+     "en": "He said, \"My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been in my supplication to You, my Lord, unhappy."
+    },
+    {
+     "k": "19:5",
+     "ar": "وَإِنِّى خِفْتُ ٱلْمَوَٰلِىَ مِن وَرَآءِى وَكَانَتِ ٱمْرَأَتِى عَاقِرًا فَهَبْ لِى مِن لَّدُنكَ وَلِيًّا",
+     "en": "And indeed, I fear the successors after me, and my wife has been barren, so give me from Yourself an heir"
+    },
+    {
+     "k": "19:6",
+     "ar": "يَرِثُنِى وَيَرِثُ مِنْ ءَالِ يَعْقُوبَ ۖ وَٱجْعَلْهُ رَبِّ رَضِيًّا",
+     "en": "Who will inherit me and inherit from the family of Jacob. And make him, my Lord, pleasing [to You].\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "19:4",
+      "start": 6,
+      "end": 114,
+      "text": "رَبِّ إِنِّى وَهَنَ ٱلْعَظْمُ مِنِّى وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا وَلَمْ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيًّا"
+     },
+     {
+      "k": "19:5",
+      "start": 0,
+      "end": 105,
+      "text": "وَإِنِّى خِفْتُ ٱلْمَوَٰلِىَ مِن وَرَآءِى وَكَانَتِ ٱمْرَأَتِى عَاقِرًا فَهَبْ لِى مِن لَّدُنكَ وَلِيًّا"
+     },
+     {
+      "k": "19:6",
+      "start": 0,
+      "end": 68,
+      "text": "يَرِثُنِى وَيَرِثُ مِنْ ءَالِ يَعْقُوبَ ۖ وَٱجْعَلْهُ رَبِّ رَضِيًّا"
+     }
+    ],
+    "en": [
+     "My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been in my supplication to You, my Lord, unhappy.",
+     "And indeed, I fear the successors after me, and my wife has been barren, so give me from Yourself an heir",
+     "Who will inherit me and inherit from the family of Jacob. And make him, my Lord, pleasing [to You]."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Zakariyya, calling to his Lord in private (19:3) in his old age. Allah answered him with the good news of Yahya (19:7). (Context: 19:2–9.)"
+    },
+    {
+     "label": "The dua part",
+     "text": "From “My Lord” in 19:4 to the end of 19:6. Shown for its whole setting; the parts about his own age, his wife and the family of Ya’qub describe his situation. For a short personal prayer for good children, see D17 (3:38)."
+    }
+   ]
+  },
+  {
+   "id": "D74",
+   "n": 74,
+   "group": "travel",
+   "speaker": "Nuh",
+   "title": "Nuh",
+   "surah": "Hud",
+   "ref": "11:41",
+   "verses": [
+    {
+     "k": "11:41",
+     "ar": "وَقَالَ ٱرْكَبُوا۟ فِيهَا بِسْمِ ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ إِنَّ رَبِّى لَغَفُورٌ رَّحِيمٌ",
+     "en": "And [Noah] said, \"Embark therein; in the name of Allah is its course and its anchorage. Indeed, my Lord is Forgiving and Merciful.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "11:41",
+      "start": 26,
+      "end": 67,
+      "text": "بِسْمِ ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ"
+     }
+    ],
+    "en": [
+     "in the name of Allah is its course and its anchorage"
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "Nuh, telling those with him to board the ark. (Context: 11:40–41.)"
+    },
+    {
+     "label": "Kind",
+     "text": "Remembrance, not a request. Nuh spoke these words about the ark’s course and anchorage. They are Nuh’s words, not a set Sunnah for boarding; for the authenticated travel dua, see D54."
+    }
+   ]
+  },
+  {
+   "id": "D75",
+   "n": 75,
+   "group": "trust",
+   "speaker": "The Prophet ﷺ (taught to say)",
+   "title": "The Prophet ﷺ (taught to say)",
+   "surah": "Aal ‘Imran",
+   "ref": "3:26–27",
+   "verses": [
+    {
+     "k": "3:26",
+     "ar": "قُلِ ٱللَّهُمَّ مَـٰلِكَ ٱلْمُلْكِ تُؤْتِى ٱلْمُلْكَ مَن تَشَآءُ وَتَنزِعُ ٱلْمُلْكَ مِمَّن تَشَآءُ وَتُعِزُّ مَن تَشَآءُ وَتُذِلُّ مَن تَشَآءُ ۖ بِيَدِكَ ٱلْخَيْرُ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+     "en": "Say, \"O Allah, Owner of Sovereignty, You give sovereignty to whom You will and You take sovereignty away from whom You will. You honor whom You will and You humble whom You will. In Your hand is [all] good. Indeed, You are over all things competent."
+    },
+    {
+     "k": "3:27",
+     "ar": "تُولِجُ ٱلَّيْلَ فِى ٱلنَّهَارِ وَتُولِجُ ٱلنَّهَارَ فِى ٱلَّيْلِ ۖ وَتُخْرِجُ ٱلْحَىَّ مِنَ ٱلْمَيِّتِ وَتُخْرِجُ ٱلْمَيِّتَ مِنَ ٱلْحَىِّ ۖ وَتَرْزُقُ مَن تَشَآءُ بِغَيْرِ حِسَابٍ",
+     "en": "You cause the night to enter the day, and You cause the day to enter the night; and You bring the living out of the dead, and You bring the dead out of the living. And You give provision to whom You will without account.\""
+    }
+   ],
+   "basmalaEnd": 0,
+   "save": {
+    "ar": [
+     {
+      "k": "3:26",
+      "start": 5,
+      "end": 206,
+      "text": "ٱللَّهُمَّ مَـٰلِكَ ٱلْمُلْكِ تُؤْتِى ٱلْمُلْكَ مَن تَشَآءُ وَتَنزِعُ ٱلْمُلْكَ مِمَّن تَشَآءُ وَتُعِزُّ مَن تَشَآءُ وَتُذِلُّ مَن تَشَآءُ ۖ بِيَدِكَ ٱلْخَيْرُ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ"
+     },
+     {
+      "k": "3:27",
+      "start": 0,
+      "end": 182,
+      "text": "تُولِجُ ٱلَّيْلَ فِى ٱلنَّهَارِ وَتُولِجُ ٱلنَّهَارَ فِى ٱلَّيْلِ ۖ وَتُخْرِجُ ٱلْحَىَّ مِنَ ٱلْمَيِّتِ وَتُخْرِجُ ٱلْمَيِّتَ مِنَ ٱلْحَىِّ ۖ وَتَرْزُقُ مَن تَشَآءُ بِغَيْرِ حِسَابٍ"
+     }
+    ],
+    "en": [
+     "O Allah, Owner of Sovereignty, You give sovereignty to whom You will and You take sovereignty away from whom You will. You honor whom You will and You humble whom You will. In Your hand is [all] good. Indeed, You are over all things competent.",
+     "You cause the night to enter the day, and You cause the day to enter the night; and You bring the living out of the dead, and You bring the dead out of the living. And You give provision to whom You will without account."
+    ]
+   },
+   "long": null,
+   "notes": [
+    {
+     "label": "Who made it",
+     "text": "The Prophet ﷺ is told to say this. (Context: 3:26–27.)"
+    },
+    {
+     "label": "Kind",
+     "text": "Praise of Allah’s sovereignty and power (remembrance) rather than a request. The words to say: from “O Allah” in 3:26 to the end of 3:27."
+    }
+   ]
+  }
+ ]
+}

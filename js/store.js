@@ -84,7 +84,18 @@ export function validateDuas(d, schemaLists) {
     if (!/^[a-z0-9_-]{1,60}$/.test(k) || !Array.isArray(arr) || arr.length > 20) fail('duas: notes');
     notes[k] = arr.map((v) => { if (!isStr(v) || v.length > MAX_TEXT) fail('duas: note value'); return v; });
   }
-  return { lists, notes };
+  const out = { lists, notes };
+  if (d.quran !== undefined) {
+    if (!Array.isArray(d.quran) || d.quran.length > 100) fail('duas: quran');
+    const seen = new Set();
+    out.quran = d.quran.filter((id) => {
+      if (typeof id !== 'string' || !/^D\d{1,3}$/.test(id)) fail('duas: quran id');
+      if (seen.has(id)) return false;
+      seen.add(id);
+      return true;
+    });
+  }
+  return out;
 }
 
 export const ITINERARY_SCHEMA = 'umrah-itinerary-v1';

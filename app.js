@@ -25,6 +25,8 @@ const app = {
   persist: 'unknown',
   pendingImport: null,
   contentAr: null,
+  quran: null,            // quran-duas.json (built from Tanzil; never edited by hand)
+  quranById: new Map(),
 };
 
 // Words for each counter. Read through L() so they follow the language setting.
@@ -134,6 +136,7 @@ function parentRoute(route) {
   if (kind === 'step') return 'section/umrah';
   if (kind === 'map') return 'maps';
   if (kind === 'counter') return id === 'voluntary' ? 'extra' : 'section/umrah';
+  if (kind === 'qdua') return app.qduasBy === 'who' ? 'qduas/who' : 'qduas';
   return 'home';
 }
 
@@ -157,6 +160,8 @@ function isValidRoute(r) {
   if (kind === 'section') return !!findSection(app.content, id);
   if (kind === 'screen' || kind === 'step') return !!findScreen(app.content, id);
   if (kind === 'counter') return ['tawaf', 'sai', 'voluntary'].includes(id);
+  if (kind === 'qduas') return !id || id === 'who';
+  if (kind === 'qdua') return app.quranById.has(id);
   return false;
 }
 
@@ -184,6 +189,8 @@ function render() {
     case 'counter': view = viewCounter(id); title = L(id).name; break;
     case 'extra': view = viewExtra(); title = t('Extra tawaf'); break;
     case 'duas': view = viewDuas(); title = t('My duas'); break;
+    case 'qduas': view = viewQuranDuas(id); title = t('Duas from the Quran'); break;
+    case 'qdua': view = viewQuranDua(id); title = t('Duas from the Quran'); break;
     case 'settings': view = viewSettings(); title = t('Settings'); break;
     case 'maps': view = viewMaps(); title = t('Maps & gates'); break;
     case 'map': view = viewMapPicture(id); title = t('My maps'); break;
@@ -354,6 +361,7 @@ function viewHome() {
     ['section/umrah', 'Perform Umrah', 'العمرة'],
     ['extra', 'Extra tawaf', 'طواف التطوع'],
     ['section/daily', 'Daily adhkar', 'الأذكار'],
+    ['qduas', 'Duas from the Quran', 'أدعية من القرآن'],
     ['maps', 'Maps & gates', 'الخرائط والأبواب'],
     ['duas', 'My duas', 'أدعيتي'],
     ['settings', 'Settings', 'الإعدادات'],
@@ -1012,6 +1020,7 @@ function exportBox() {
 // ---------------------------------------------------------------- my duas
 function viewDuas() {
   const wrap = h('div', null, header('My duas', 'أدعيتي', app.content.personal_lists_schema.note));
+  wrap.append(savedQuranBlock());
   for (const l of app.content.personal_lists_schema.lists) wrap.append(listEditor(l));
   const noteKeys = Object.keys(app.duas.notes).filter((k) => app.duas.notes[k].some(Boolean));
   if (noteKeys.length) {
@@ -1077,6 +1086,201 @@ function listEditor(l) {
     formHost.replaceChildren(form);
     form.querySelector('input,select').focus();
   }
+}
+
+// ---------------------------------------------------------------- duas from the Quran
+// Every Arabic word shown or copied here is taken from quran-duas.json, which the
+// release builds from the Tanzil file and checks byte for byte. Nothing is typed.
+// A saved dua is stored as its card id only, so the saved, shown and copied text
+// are always the same slice.
+function noteLabel(l) {
+  return ({
+    'Who made it': t('Who made it'), 'The dua part': t('The dua part'), 'The words to say': t('The words to say'),
+    Note: t('Note'), 'Note for personal use': t('Note for personal use'), Kind: t('Kind'),
+    'Translation note': t('Translation note'), 'Left out': t('Left out'),
+  })[l] || l;
+}
+const savedQuran = () => (Array.isArray(app.duas.quran) ? app.duas.quran : []);
+const isSavedQuran = (id) => savedQuran().includes(id);
+function setSavedQuran(id, on) {
+  const list = savedQuran().filter((x) => x !== id);
+  if (on) list.push(id);
+  app.duas.quran = list;
+  return saveDuas();
+}
+function partialCard(c) {
+  return c.save.ar.some((s) => { const v = c.verses.find((x) => x.k === s.k); return s.start > 0 || s.end < v.ar.length; });
+}
+// The reference of the saved part, e.g. "Al-Baqarah 2:201" or "Al-A’raf 7:155–156".
+function savedRef(c, part = c.save) {
+  const ks = part.ar.map((s) => s.k);
+  const [s1, a1] = ks[0].split(':');
+  const last = ks[ks.length - 1].split(':')[1];
+  return `${c.surah} ${s1}:${a1}${last !== a1 ? `–${last}` : ''}`;
+}
+// Arabic lines of a saved part. The basmala of Al-Falaq and An-Nas is its own line.
+function partArabic(c, part) {
+  const out = [];
+  part.ar.forEach((s) => {
+    if (c.basmalaEnd && s.start === 0 && s.k === c.verses[0].k) {
+      out.push(s.text.slice(0, c.basmalaEnd), s.text.slice(c.basmalaEnd + 1));
+    } else out.push(s.text);
+  });
+  return out;
+}
+function partEnglish(c, part) {
+  const en = part.en.slice();
+  if (c.basmalaEnd && part.ar[0].start === 0 && part.ar[0].k === c.verses[0].k) en.unshift(app.quran.basmalaEn);
+  return en;
+}
+function copyText(c, part) {
+  const lines = partArabic(c, part);
+  const en = isAr() ? [] : ['', partEnglish(c, part).join(' … ')];
+  return [...lines, ...en, '', `${c.title} · ${savedRef(c, part)}`].join('\n');
+}
+async function copyToClipboard(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    const ta = h('textarea', { readonly: true, class: 'offscreen' });
+    ta.value = text;
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch { ok = false; }
+    ta.remove();
+    return ok;
+  }
+}
+
+function quranMissing() {
+  return h('div', null, header('Duas from the Quran', 'أدعية من القرآن'),
+    say(t('The duas could not be loaded. Open the app once with an internet connection, then try again.'), 'page-note'));
+}
+
+function quranRow(c) {
+  return h('li', null, h('a', { class: 'row qd-row', href: `#/qdua/${c.id}` },
+    h('span', { class: 'row-en', dir: 'auto', lang: 'en', 'data-en': true }, `${num(c.n)} · ${c.title}`),
+    h('span', { class: 'muted', dir: 'ltr', lang: 'en', 'data-en': true }, savedRef(c))));
+}
+
+function viewQuranDuas(by) {
+  if (!app.quran) return quranMissing();
+  app.qduasBy = by === 'who' ? 'who' : 'need';
+  const wrap = h('div', null, header('Duas from the Quran', 'أدعية من القرآن'),
+    say(t('Each dua shows the words to say, with the full verse and who made the dua.'), 'page-note'));
+  if (isAr()) wrap.append(say(t('Names and notes are in English.'), 'page-note'));
+  wrap.append(h('nav', { class: 'seg', 'aria-label': t('Show duas') },
+    h('a', { class: `seg-btn${by === 'who' ? '' : ' on'}`, href: '#/qduas', 'aria-current': by === 'who' ? null : 'page' }, t('By need')),
+    h('a', { class: `seg-btn${by === 'who' ? ' on' : ''}`, href: '#/qduas/who', 'aria-current': by === 'who' ? 'page' : null }, t('By who made the dua'))));
+  const saved = savedQuran().map((id) => app.quranById.get(id)).filter(Boolean);
+  if (saved.length) wrap.append(h('h2', { class: 'h2' }, t('Saved in My duas')), h('ul', { class: 'list' }, ...saved.map(quranRow)));
+  if (by === 'who') {
+    for (const s of app.quran.speakers) {
+      wrap.append(h('h2', { class: 'h2', dir: 'auto', lang: 'en', 'data-en': true }, s.name),
+        h('ul', { class: 'list' }, ...s.cards.map((id) => app.quranById.get(id)).filter(Boolean).map(quranRow)));
+    }
+  } else {
+    for (const g of app.quran.groups) {
+      wrap.append(h('h2', { class: 'h2', dir: 'auto', lang: 'en', 'data-en': true }, g.name),
+        h('ul', { class: 'list' }, ...g.cards.map((id) => app.quranById.get(id)).filter(Boolean).map(quranRow)));
+    }
+  }
+  const src = app.quran.sources;
+  wrap.append(h('section', { class: 'qd-sources' },
+    h('h2', { class: 'h2' }, t('Sources')),
+    say(t('Arabic: Tanzil Quran Text (Uthmani, version 1.1), copied unchanged.')),
+    h('p', { class: 'ref', dir: 'ltr', lang: 'en', 'data-en': true }, 'tanzil.net'),
+    say(t('English meaning: Saheeh International, from Tanzil, for non-commercial use.')),
+    h('details', { class: 'more' }, h('summary', null, t('Tanzil copyright notice')),
+      h('pre', { class: 'notice', dir: 'ltr', lang: 'en', 'data-en': true }, src.ar.notice),
+      h('pre', { class: 'notice', dir: 'ltr', lang: 'en', 'data-en': true }, src.en.notice))));
+  return wrap;
+}
+
+function quranPartBlock(c, part, { label, copyLabel, saveBtn = false }) {
+  const box = h('section', { class: 'qd-box', 'aria-label': label });
+  box.append(h('p', { class: 'qd-kicker' }, label));
+  for (const line of partArabic(c, part)) box.append(ar(line, 'ar qd-ar'));
+  if (!isAr()) box.append(en(partEnglish(c, part).join(' … '), 'en qd-en'));
+  box.append(h('p', { class: 'ref', dir: 'ltr', lang: 'en', 'data-en': true }, savedRef(c, part)));
+  const row = h('div', { class: 'foot-row' });
+  if (saveBtn) {
+    const on = isSavedQuran(c.id);
+    row.append(btn(on ? t('Remove from My duas') : t('Save to My duas'), () => {
+      const ok = setSavedQuran(c.id, !on);
+      toast(ok === false ? t('Could not save on this phone.') : on ? t('Removed from My duas') : t('Saved in My duas'));
+      refresh();
+    }, on ? 'btn' : 'btn btn-primary', { id: 'qd-save', 'aria-pressed': on ? 'true' : 'false' }));
+  }
+  row.append(btn(copyLabel, async () => {
+    toast((await copyToClipboard(copyText(c, part))) ? t('Copied') : t('Copy failed. Select the text and copy it instead.'));
+  }, 'btn qd-copy'));
+  box.append(row);
+  return box;
+}
+
+// A verse with the saved words marked. The mark starts and ends between words.
+function verseWithMark(c, v, part) {
+  const seg = part.ar.find((s) => s.k === v.k);
+  const lines = [];
+  let text = v.ar;
+  let offset = 0;
+  if (c.basmalaEnd && v.k === c.verses[0].k) {
+    lines.push(ar(text.slice(0, c.basmalaEnd), 'ar qd-ar-full'));
+    offset = c.basmalaEnd + 1;
+    text = text.slice(offset);
+  }
+  const p = h('p', { class: 'ar qd-ar-full', lang: 'ar', dir: 'rtl' });
+  if (seg && partialCard(c)) {
+    const a = Math.max(seg.start - offset, 0);
+    const b = seg.end - offset;
+    p.append(text.slice(0, a), h('mark', { class: 'qd-mark' }, text.slice(a, b)), text.slice(b));
+  } else p.append(text);
+  p.append(h('span', { class: 'qd-vno', dir: 'ltr', lang: 'en' }, ` (${num(v.k)})`));
+  lines.push(p);
+  return lines;
+}
+
+function viewQuranDua(id) {
+  if (!app.quran) return quranMissing();
+  const c = app.quranById.get(id);
+  const partial = partialCard(c);
+  const wrap = h('div', null,
+    h('header', { class: 'page-head' },
+      h('h1', { class: 'h-en', dir: 'auto', lang: 'en', 'data-en': true }, c.title),
+      h('p', { class: 'page-note', dir: 'auto', lang: 'en', 'data-en': true }, `${num(c.n)} · ${c.speaker} · ${c.surah} ${c.ref}`)));
+  wrap.append(quranPartBlock(c, c.save, {
+    label: partial ? t('The dua (part of the verse)') : t('The dua'),
+    copyLabel: t('Copy'), saveBtn: true,
+  }));
+  if (c.long) wrap.append(quranPartBlock(c, c.long, { label: t('Longer form'), copyLabel: t('Copy the longer form') }));
+  if (c.notes.length) {
+    wrap.append(h('section', { class: 'qd-notes' },
+      ...c.notes.map((n) => h('p', { class: 'note', dir: 'ltr', lang: 'en' }, h('strong', { lang: isAr() ? 'ar' : 'en' }, `${noteLabel(n.label)}: `), h('span', { 'data-en': true }, n.text)))));
+  }
+  const full = h('details', { class: 'more qd-full' },
+    h('summary', null, c.verses.length > 1 ? t('Full verses') : t('Full verse')));
+  if (partial) full.append(say(t('The marked words are the saved dua.'), 'note'));
+  for (const v of c.verses) {
+    full.append(...verseWithMark(c, v, c.save));
+    if (!isAr()) {
+      if (c.basmalaEnd && v.k === c.verses[0].k) full.append(en(app.quran.basmalaEn, 'en'));
+      full.append(en(v.en, 'en'));
+    }
+  }
+  wrap.append(full);
+  return wrap;
+}
+
+function savedQuranBlock() {
+  const sec = h('section', { class: 'list-editor', id: 'saved-quran' }, h('h2', { class: 'h2' }, t('Duas saved from the Quran')));
+  const saved = app.quran ? savedQuran().map((id) => app.quranById.get(id)).filter(Boolean) : [];
+  if (saved.length) sec.append(h('ul', { class: 'list' }, ...saved.map(quranRow)));
+  else sec.append(say(t('None saved yet. Open a dua and tap Save to My duas.'), 'muted'));
+  sec.append(h('a', { class: 'link', href: '#/qduas' }, t('Browse duas from the Quran')));
+  return sec;
 }
 
 // ---------------------------------------------------------------- settings
@@ -1336,9 +1540,20 @@ async function loadContentAr() {
   } catch { return null; }
 }
 
+// Duas from the Quran. If the file cannot be read, only that section says so.
+async function loadQuranDuas() {
+  try {
+    const res = await fetch('./quran-duas.json');
+    if (!res.ok) return null;
+    const j = await res.json();
+    return j && j.schema === 'umrah-companion/quran-duas-v1' && Array.isArray(j.cards) ? j : null;
+  } catch { return null; }
+}
+
 async function boot() {
   try {
-    [app.content, app.contentAr] = await Promise.all([loadContent(), loadContentAr()]);
+    [app.content, app.contentAr, app.quran] = await Promise.all([loadContent(), loadContentAr(), loadQuranDuas()]);
+    if (app.quran) for (const c of app.quran.cards) app.quranById.set(c.id, c);
     setContentAr(app.contentAr);
   } catch (e) {
     $('#main').replaceChildren(h('div', { class: 'error-box' }, h('h1', { class: 'h-en' }, 'Content could not be loaded'),

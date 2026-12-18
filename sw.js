@@ -1,4 +1,4 @@
-const CACHE_VERSION = '2026-12-16-draft1-e6c6af2c3b';
+const CACHE_VERSION = '2026-12-16-draft1-794c12ca9d';
 // ^ Replaced automatically by scripts/release.mjs with a hash of every deployed file.
 
 const CACHE_PREFIX = 'umrah-companion-';
@@ -19,6 +19,7 @@ const ASSETS = [
   './js/maps-store.js',
   './content.json',
   './content.ar.json',
+  './quran-duas.json',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
