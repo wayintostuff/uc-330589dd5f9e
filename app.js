@@ -1243,6 +1243,26 @@ function verseWithMark(c, v, part) {
   return lines;
 }
 
+// The reading order follows the list the dua was opened from: by need (the default)
+// or by who made the dua. Previous / Next move through it without going back.
+function quranOrder() {
+  const lists = app.qduasBy === 'who' ? app.quran.speakers : app.quran.groups;
+  return lists.flatMap((x) => x.cards).filter((id) => app.quranById.has(id));
+}
+function quranNav(id, where) {
+  const order = quranOrder();
+  const i = order.indexOf(id);
+  const prev = i > 0 ? order[i - 1] : null;
+  const next = i < order.length - 1 ? order[i + 1] : null;
+  const link = (to, label, cls) => (to
+    ? h('a', { class: `btn ${cls}`, href: `#/qdua/${to}`, id: `qd-${cls === 'btn-primary' ? 'next' : 'prev'}-${where}` }, label)
+    : h('span', { class: 'btn qd-nav-off', 'aria-hidden': 'true' }, label));
+  return h('nav', { class: 'qd-nav', 'aria-label': t('Move between duas') },
+    link(prev, isAr() ? `${t('Previous dua')} ›` : `‹ ${t('Previous dua')}`, 'qd-prev'),
+    h('span', { class: 'qd-pos', dir: 'auto' }, `${num(i + 1)} / ${num(order.length)}`),
+    link(next, isAr() ? `‹ ${t('Next dua')}` : `${t('Next dua')} ›`, 'btn-primary'));
+}
+
 function viewQuranDua(id) {
   if (!app.quran) return quranMissing();
   const c = app.quranById.get(id);
@@ -1250,7 +1270,8 @@ function viewQuranDua(id) {
   const wrap = h('div', null,
     h('header', { class: 'page-head' },
       h('h1', { class: 'h-en', dir: 'auto', lang: 'en', 'data-en': true }, c.title),
-      h('p', { class: 'page-note', dir: 'auto', lang: 'en', 'data-en': true }, `${num(c.n)} · ${c.speaker} · ${c.surah} ${c.ref}`)));
+      h('p', { class: 'page-note', dir: 'auto', lang: 'en', 'data-en': true }, `${num(c.n)} · ${c.speaker} · ${c.surah} ${c.ref}`)),
+    quranNav(id, 'top'));
   wrap.append(quranPartBlock(c, c.save, {
     label: partial ? t('The dua (part of the verse)') : t('The dua'),
     copyLabel: t('Copy'), saveBtn: true,
@@ -1270,7 +1291,7 @@ function viewQuranDua(id) {
       full.append(en(v.en, 'en'));
     }
   }
-  wrap.append(full);
+  wrap.append(full, quranNav(id, 'bottom'));
   return wrap;
 }
 

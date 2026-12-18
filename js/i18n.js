@@ -228,6 +228,7 @@ export const AR = {
   'Zoom out': 'تصغير', 'Zoom in': 'تكبير', 'Pinch to zoom as well. Scroll the picture to move around.': 'يمكنك أيضًا التكبير بإصبعين، واسحب الصورة للتنقل فيها.',
   // duas from the Quran (interface only; the Quranic text comes from quran-duas.json)
   'Duas from the Quran': 'أدعية من القرآن',
+  'Move between duas': 'التنقّل بين الأدعية', 'Previous dua': 'الدعاء السابق', 'Next dua': 'الدعاء التالي',
   'Each dua shows the words to say, with the full verse and who made the dua.': 'يعرض كل دعاء ما يُقال، مع الآية كاملة ومن دعا به.',
   'Names and notes are in English.': 'الأسماء والملاحظات باللغة الإنجليزية.',
   'Show duas': 'عرض الأدعية', 'By need': 'حسب الحاجة', 'By who made the dua': 'حسب من دعا به',
