@@ -33,7 +33,8 @@
     "D10",
     "D11",
     "D70"
-   ]
+   ],
+   "nameAr": "المغفرة والتوبة"
   },
   {
    "id": "acceptance",
@@ -42,7 +43,8 @@
     "D12",
     "D13",
     "D14"
-   ]
+   ],
+   "nameAr": "قبول العبادة"
   },
   {
    "id": "family",
@@ -58,7 +60,8 @@
     "D22",
     "D23",
     "D73"
-   ]
+   ],
+   "nameAr": "الأزواج والذرية والأهل"
   },
   {
    "id": "parents",
@@ -67,7 +70,8 @@
     "D24",
     "D25",
     "D26"
-   ]
+   ],
+   "nameAr": "الوالدان"
   },
   {
    "id": "guidance",
@@ -83,7 +87,8 @@
     "D34",
     "D71",
     "D72"
-   ]
+   ],
+   "nameAr": "الهداية والعلم وثبات القلب"
   },
   {
    "id": "patience",
@@ -100,7 +105,8 @@
     "D43",
     "D44",
     "D45"
-   ]
+   ],
+   "nameAr": "الصبر والشدائد والنجاة"
   },
   {
    "id": "trust",
@@ -110,7 +116,8 @@
     "D47",
     "D48",
     "D75"
-   ]
+   ],
+   "nameAr": "التوكل على الله"
   },
   {
    "id": "provision",
@@ -120,14 +127,16 @@
     "D50",
     "D51",
     "D52"
-   ]
+   ],
+   "nameAr": "خير الدنيا والآخرة والرزق"
   },
   {
    "id": "gratitude",
    "name": "Gratitude",
    "cards": [
     "D53"
-   ]
+   ],
+   "nameAr": "الشكر"
   },
   {
    "id": "travel",
@@ -136,7 +145,8 @@
     "D54",
     "D55",
     "D74"
-   ]
+   ],
+   "nameAr": "السفر والوصول"
   },
   {
    "id": "protection",
@@ -147,7 +157,8 @@
     "D67",
     "D68",
     "D69"
-   ]
+   ],
+   "nameAr": "الوقاية من الشر"
   },
   {
    "id": "hereafter",
@@ -158,7 +169,8 @@
     "D60",
     "D61",
     "D62"
-   ]
+   ],
+   "nameAr": "الوقاية من النار وحسن الخاتمة والآخرة"
   },
   {
    "id": "historical",
@@ -168,7 +180,8 @@
     "D64",
     "D65",
     "D66"
-   ]
+   ],
+   "nameAr": "أدعية تاريخية"
   }
  ],
  "speakers": [
@@ -177,7 +190,8 @@
    "name": "Adam and his wife",
    "cards": [
     "D1"
-   ]
+   ],
+   "nameAr": "آدم وزوجه"
   },
   {
    "id": "nuh",
@@ -188,7 +202,8 @@
     "D55",
     "D57",
     "D74"
-   ]
+   ],
+   "nameAr": "نوح"
   },
   {
    "id": "ibrahim",
@@ -202,7 +217,8 @@
     "D33",
     "D51",
     "D61"
-   ]
+   ],
+   "nameAr": "إبراهيم"
   },
   {
    "id": "ibrahim-and-isma-il",
@@ -210,14 +226,16 @@
    "cards": [
     "D12",
     "D13"
-   ]
+   ],
+   "nameAr": "إبراهيم وإسماعيل"
   },
   {
    "id": "ibrahim-and-those-with-him",
    "name": "Ibrahim and those with him",
    "cards": [
     "D44"
-   ]
+   ],
+   "nameAr": "إبراهيم والذين معه"
   },
   {
    "id": "lut",
@@ -225,14 +243,16 @@
    "cards": [
     "D41",
     "D42"
-   ]
+   ],
+   "nameAr": "لوط"
   },
   {
    "id": "ya-qub-a-reflection-not-a-request",
    "name": "Ya’qub (a reflection, not a request)",
    "cards": [
     "D38"
-   ]
+   ],
+   "nameAr": "يعقوب (تأمل، لا طلب)"
   },
   {
    "id": "yusuf",
@@ -240,21 +260,24 @@
    "cards": [
     "D60",
     "D66"
-   ]
+   ],
+   "nameAr": "يوسف"
   },
   {
    "id": "ayyub",
    "name": "Ayyub",
    "cards": [
     "D37"
-   ]
+   ],
+   "nameAr": "أيوب"
   },
   {
    "id": "shu-ayb",
    "name": "Shu’ayb",
    "cards": [
     "D65"
-   ]
+   ],
+   "nameAr": "شعيب"
   },
   {
    "id": "musa",
@@ -266,7 +289,8 @@
     "D40",
     "D50",
     "D52"
-   ]
+   ],
+   "nameAr": "موسى"
   },
   {
    "id": "sulayman",
@@ -274,14 +298,16 @@
    "cards": [
     "D53",
     "D64"
-   ]
+   ],
+   "nameAr": "سليمان"
   },
   {
    "id": "yunus",
    "name": "Yunus",
    "cards": [
     "D2"
-   ]
+   ],
+   "nameAr": "يونس"
   },
   {
    "id": "zakariyya",
@@ -290,14 +316,16 @@
     "D17",
     "D18",
     "D73"
-   ]
+   ],
+   "nameAr": "زكريا"
   },
   {
    "id": "isa",
    "name": "‘Isa",
    "cards": [
     "D63"
-   ]
+   ],
+   "nameAr": "عيسى"
   },
   {
    "id": "the-prophet-muhammad-taught-to-say",
@@ -313,14 +341,16 @@
     "D69",
     "D72",
     "D75"
-   ]
+   ],
+   "nameAr": "النبي محمد ﷺ (أمر بقوله)"
   },
   {
    "id": "the-prophet-and-the-believers-with-him",
    "name": "The Prophet ﷺ and the believers with him",
    "cards": [
     "D46"
-   ]
+   ],
+   "nameAr": "النبي ﷺ والمؤمنون معه"
   },
   {
    "id": "the-messenger-and-the-believers-end-of-al-baqarah",
@@ -328,42 +358,48 @@
    "cards": [
     "D11",
     "D70"
-   ]
+   ],
+   "nameAr": "الرسول والمؤمنون (خاتمة سورة البقرة)"
   },
   {
    "id": "the-god-fearing-believers",
    "name": "The God-fearing believers",
    "cards": [
     "D5"
-   ]
+   ],
+   "nameAr": "المؤمنون المتقون"
   },
   {
    "id": "believers-who-fought-alongside-prophets",
    "name": "Believers who fought alongside prophets",
    "cards": [
     "D6"
-   ]
+   ],
+   "nameAr": "المؤمنون الذين قاتلوا مع الأنبياء"
   },
   {
    "id": "a-party-of-allah-s-servants",
    "name": "A party of Allah’s servants",
    "cards": [
     "D7"
-   ]
+   ],
+   "nameAr": "فريق من عباد الله"
   },
   {
    "id": "those-who-came-after-the-muhajirun-and-ansar",
    "name": "Those who came after the Muhajirun and Ansar",
    "cards": [
     "D9"
-   ]
+   ],
+   "nameAr": "الذين جاؤوا من بعد المهاجرين والأنصار"
   },
   {
    "id": "the-believers-on-the-day-of-judgement",
    "name": "The believers on the Day of Judgement",
    "cards": [
     "D10"
-   ]
+   ],
+   "nameAr": "المؤمنون يوم القيامة"
   },
   {
    "id": "the-servants-of-the-most-merciful",
@@ -371,28 +407,32 @@
    "cards": [
     "D15",
     "D59"
-   ]
+   ],
+   "nameAr": "عباد الرحمن"
   },
   {
    "id": "the-angels-who-carry-the-throne-and-those-around-it",
    "name": "The angels who carry the Throne and those around it",
    "cards": [
     "D16"
-   ]
+   ],
+   "nameAr": "الملائكة الذين يحملون العرش ومن حوله"
   },
   {
    "id": "the-believer-who-reaches-forty",
    "name": "The believer who reaches forty",
    "cards": [
     "D22"
-   ]
+   ],
+   "nameAr": "المؤمن إذا بلغ أربعين سنة"
   },
   {
    "id": "the-wife-of-imran-mother-of-maryam",
    "name": "The wife of ‘Imran (mother of Maryam)",
    "cards": [
     "D23"
-   ]
+   ],
+   "nameAr": "امرأة عمران (أم مريم)"
   },
   {
    "id": "taught-to-the-believers",
@@ -401,91 +441,104 @@
     "D24",
     "D49",
     "D54"
-   ]
+   ],
+   "nameAr": "مما علمه الله المؤمنين"
   },
   {
    "id": "the-believer-in-every-prayer",
    "name": "The believer in every prayer",
    "cards": [
     "D27"
-   ]
+   ],
+   "nameAr": "المؤمن في كل صلاة"
   },
   {
    "id": "those-firm-in-knowledge",
    "name": "Those firm in knowledge",
    "cards": [
     "D28"
-   ]
+   ],
+   "nameAr": "الراسخون في العلم"
   },
   {
    "id": "the-young-men-of-the-cave",
    "name": "The young men of the cave",
    "cards": [
     "D31"
-   ]
+   ],
+   "nameAr": "فتية الكهف"
   },
   {
    "id": "the-disciples-of-isa",
    "name": "The disciples of ‘Isa",
    "cards": [
     "D32"
-   ]
+   ],
+   "nameAr": "حواريو عيسى"
   },
   {
    "id": "the-believers-with-talut",
    "name": "The believers with Talut",
    "cards": [
     "D35"
-   ]
+   ],
+   "nameAr": "المؤمنون مع طالوت"
   },
   {
    "id": "pharaoh-s-magicians",
    "name": "Pharaoh’s magicians",
    "cards": [
     "D36"
-   ]
+   ],
+   "nameAr": "سحرة فرعون"
   },
   {
    "id": "the-believers-who-answered-musa",
    "name": "The believers who answered Musa",
    "cards": [
     "D43"
-   ]
+   ],
+   "nameAr": "المؤمنون الذين استجابوا لموسى"
   },
   {
    "id": "the-wife-of-pharaoh-named-asiya-in-hadith",
    "name": "The wife of Pharaoh (named Asiya in hadith)",
    "cards": [
     "D45"
-   ]
+   ],
+   "nameAr": "امرأة فرعون (سماها الحديث آسية)"
   },
   {
    "id": "the-believer-of-pharaoh-s-family",
    "name": "The believer of Pharaoh’s family",
    "cards": [
     "D48"
-   ]
+   ],
+   "nameAr": "مؤمن آل فرعون"
   },
   {
    "id": "people-of-understanding",
    "name": "People of understanding",
    "cards": [
     "D58"
-   ]
+   ],
+   "nameAr": "أولو الألباب"
   },
   {
    "id": "the-people-of-the-heights-al-a-raf",
    "name": "The people of the heights (al-A’raf)",
    "cards": [
     "D62"
-   ]
+   ],
+   "nameAr": "أصحاب الأعراف"
   },
   {
    "id": "those-who-wept-on-hearing-the-quran",
    "name": "Those who wept on hearing the Quran",
    "cards": [
     "D71"
-   ]
+   ],
+   "nameAr": "الذين بكوا عند سماع القرآن"
   }
  ],
  "cards": [
@@ -524,7 +577,15 @@
      "label": "Who made it",
      "text": "Adam and his wife, after they ate from the tree they had been forbidden. They admitted their wrong and asked for forgiveness and mercy. (Context: 7:19–25.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "آدم وزوجه",
+    "speaker": "آدم وزوجه",
+    "surah": "الأعراف",
+    "notes": [
+     "آدم وزوجه، بعد أن أكلا من الشجرة التي نهيا عنها، فاعترفا بذنبهما وسألا المغفرة والرحمة. (السياق: 7:19–25)"
+    ]
+   }
   },
   {
    "id": "D2",
@@ -565,7 +626,16 @@
      "label": "The dua part",
      "text": "From “There is no deity except You” to the end."
     }
-   ]
+   ],
+   "ar": {
+    "title": "يونس",
+    "speaker": "يونس",
+    "surah": "الأنبياء",
+    "notes": [
+     "يونس، في الظلمات بعد أن ابتلعه الحوت. وفي الآية التالية أن الله استجاب له ونجاه من الكرب: «وَكَذَٰلِكَ نُـۨجِى ٱلْمُؤْمِنِينَ». (السياق: 21:87–88؛ 37:139–148)",
+     "من «لَّآ إِلَـٰهَ» إلى آخر الآية."
+    ]
+   }
   },
   {
    "id": "D3",
@@ -606,7 +676,16 @@
      "label": "The dua part",
      "text": "From “My Lord” to “so forgive me”. What follows, “and He forgave him”, is Allah’s action, not Musa’s words."
     }
-   ]
+   ],
+   "ar": {
+    "title": "موسى",
+    "speaker": "موسى",
+    "surah": "القصص",
+    "notes": [
+     "موسى. تدخل في شجار بين رجل من قومه ورجل من عدوهم، فضرب العدو فمات؛ وتضيف ترجمة صحيح إنترناشيونال للآية 28:15 كلمة «دون قصد» بين معقوفين، بيانا أنه لم يرد قتله. فاعترف بظلمه لنفسه وسأل المغفرة، فغفر الله له. (السياق: 28:15–17)",
+     "من «رَبِّ إِنِّى» إلى «فَٱغْفِرْ لِى». وما بعده، «فَغَفَرَ لَهُۥٓ»، فعل الله تعالى، وليس من كلام موسى."
+    ]
+   }
   },
   {
    "id": "D4",
@@ -643,7 +722,15 @@
      "label": "Who made it",
      "text": "Musa, on returning to find his people worshipping the calf, after his anger with his brother Harun. He prays for himself and his brother. (Context: 7:148–151.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "موسى",
+    "speaker": "موسى",
+    "surah": "الأعراف",
+    "notes": [
+     "موسى، حين رجع فوجد قومه يعبدون العجل، بعد غضبه على أخيه هارون. يدعو لنفسه ولأخيه. (السياق: 7:148–151)"
+    ]
+   }
   },
   {
    "id": "D5",
@@ -680,7 +767,15 @@
      "label": "Who made it",
      "text": "Those who fear Allah, described as saying this, among the qualities of those promised gardens. (Context: 3:15–17.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "المؤمنون المتقون",
+    "speaker": "المؤمنون المتقون",
+    "surah": "آل عمران",
+    "notes": [
+     "الذين يتقون الله، ذكر الله أنهم يقولون هذا، ضمن صفات الموعودين بالجنات. (السياق: 3:15–17)"
+    ]
+   }
   },
   {
    "id": "D6",
@@ -717,7 +812,15 @@
      "label": "Who made it",
      "text": "Believers who fought alongside many prophets; in hardship these were their only words. The next verse says Allah gave them the reward of this world and the Hereafter. (Context: 3:146–148.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "المؤمنون الذين قاتلوا مع الأنبياء",
+    "speaker": "المؤمنون الذين قاتلوا مع الأنبياء",
+    "surah": "آل عمران",
+    "notes": [
+     "مؤمنون قاتلوا مع كثير من الأنبياء؛ وكانت هذه كلماتهم الوحيدة في الشدة. وفي الآية التالية أن الله أعطاهم ثواب الدنيا والآخرة. (السياق: 3:146–148)"
+    ]
+   }
   },
   {
    "id": "D7",
@@ -758,7 +861,16 @@
      "label": "The dua part",
      "text": "From “Our Lord, we have believed” to the end."
     }
-   ]
+   ],
+   "ar": {
+    "title": "فريق من عباد الله",
+    "speaker": "فريق من عباد الله",
+    "surah": "المؤمنون",
+    "notes": [
+     "يذكر الله أهل النار بأن فريقا من عباده كانوا يقولون هذا، وأنهم كانوا يسخرون منهم. (السياق: 23:108–111)",
+     "من «رَبَّنَآ ءَامَنَّا» إلى آخر الآية."
+    ]
+   }
   },
   {
    "id": "D8",
@@ -795,7 +907,15 @@
      "label": "Who made it",
      "text": "The Prophet ﷺ is told to say this; it is the last verse of the surah. (Context: 23:117–118.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "النبي محمد ﷺ (أمر بقوله)",
+    "speaker": "النبي محمد ﷺ (أمر بقوله)",
+    "surah": "المؤمنون",
+    "notes": [
+     "أمر النبي ﷺ أن يقول هذا؛ وهي آخر آية في السورة. (السياق: 23:117–118)"
+    ]
+   }
   },
   {
    "id": "D9",
@@ -836,7 +956,16 @@
      "label": "The dua part",
      "text": "From “Our Lord, forgive us” to the end."
     }
-   ]
+   ],
+   "ar": {
+    "title": "الذين جاؤوا من بعد المهاجرين والأنصار",
+    "speaker": "الذين جاؤوا من بعد المهاجرين والأنصار",
+    "surah": "الحشر",
+    "notes": [
+     "الذين جاؤوا من بعد المهاجرين والأنصار، يدعون بالمغفرة للمؤمنين الذين سبقوهم، وألا يكون في قلوبهم حقد. (السياق: 59:8–10)",
+     "من «رَبَّنَا ٱغْفِرْ» إلى آخر الآية."
+    ]
+   }
   },
   {
    "id": "D10",
@@ -877,7 +1006,16 @@
      "label": "The dua part",
      "text": "From “Our Lord, perfect for us our light” to the end."
     }
-   ]
+   ],
+   "ar": {
+    "title": "المؤمنون يوم القيامة",
+    "speaker": "المؤمنون يوم القيامة",
+    "surah": "التحريم",
+    "notes": [
+     "المؤمنون يوم القيامة، ونورهم يسير أمامهم وعن أيمانهم. (السياق: 66:8)",
+     "من «رَبَّنَآ أَتْمِمْ» إلى آخر الآية."
+    ]
+   }
   },
   {
    "id": "D11",
@@ -918,7 +1056,16 @@
      "label": "The dua part",
      "text": "From “Our Lord, do not impose blame upon us” to the end."
     }
-   ]
+   ],
+   "ar": {
+    "title": "الرسول والمؤمنون (خاتمة سورة البقرة)",
+    "speaker": "الرسول والمؤمنون (خاتمة سورة البقرة)",
+    "surah": "البقرة",
+    "notes": [
+     "خاتمة سورة البقرة، علمها الله المؤمنين. وفي الآية 2:285 قبلها أيضا: «غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ ٱلْمَصِيرُ». (السياق: 2:285–286)",
+     "من «رَبَّنَا لَا» إلى آخر الآية."
+    ]
+   }
   },
   {
    "id": "D12",
@@ -959,7 +1106,16 @@
      "label": "The dua part",
      "text": "From “Our Lord, accept [this] from us” to the end."
     }
-   ]
+   ],
+   "ar": {
+    "title": "إبراهيم وإسماعيل",
+    "speaker": "إبراهيم وإسماعيل",
+    "surah": "البقرة",
+    "notes": [
+     "إبراهيم وإسماعيل، وهما يرفعان أسس البيت، الكعبة. (السياق: 2:125–129)",
+     "من «رَبَّنَا تَقَبَّلْ» إلى آخر الآية."
+    ]
+   }
   },
   {
    "id": "D13",
@@ -1000,7 +1156,16 @@
      "label": "Note for personal use",
      "text": "In the Arabic, “Muslims” is dual: the two of them, Ibrahim and Isma’il. Said by a couple, it can mean the two of them. The Quranic wording stays unchanged."
     }
-   ]
+   ],
+   "ar": {
+    "title": "إبراهيم وإسماعيل",
+    "speaker": "إبراهيم وإسماعيل",
+    "surah": "البقرة",
+    "notes": [
+     "إبراهيم وإسماعيل عند الكعبة: أن يكونا مسلمين، ولذريتهما، وأن يريهما الله مناسكهما، وأن يتوب عليهما. (السياق: 2:125–129)",
+     "كلمة «مُسْلِمَيْنِ» في الآية بصيغة المثنى: هما الاثنان، إبراهيم وإسماعيل. فإذا قالها زوجان صح أن يقصدا بها نفسيهما. ولفظ القرآن يبقى كما هو دون تغيير."
+    ]
+   }
   },
   {
    "id": "D14",
@@ -1037,7 +1202,15 @@
      "label": "Who made it",
      "text": "Ibrahim, in the longer dua he made for Makkah and his family. (Context: 14:35–41.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "إبراهيم",
+    "speaker": "إبراهيم",
+    "surah": "إبراهيم",
+    "notes": [
+     "إبراهيم، في دعائه الطويل لمكة ولأهله. (السياق: 14:35–41)"
+    ]
+   }
   },
   {
    "id": "D15",
@@ -1074,7 +1247,15 @@
      "label": "Who made it",
      "text": "The “servants of the Most Merciful” (‘Ibad ar-Rahman), whose qualities are listed at the end of Al-Furqan. (Context: 25:63–76.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "عباد الرحمن",
+    "speaker": "عباد الرحمن",
+    "surah": "الفرقان",
+    "notes": [
+     "«عباد الرحمن»، الذين ذكرت صفاتهم في آخر سورة الفرقان. (السياق: 25:63–76)"
+    ]
+   }
   },
   {
    "id": "D16",
@@ -1143,7 +1324,17 @@
      "label": "Note",
      "text": "The dua begins in 40:7, at “Our Lord”. The angels pray for believers who repent and follow Allah’s way, and for their righteous families. You can join in this prayer for believers, including your family; the words stay as the angels said them."
     }
-   ]
+   ],
+   "ar": {
+    "title": "الملائكة الذين يحملون العرش ومن حوله",
+    "speaker": "الملائكة الذين يحملون العرش ومن حوله",
+    "surah": "غافر",
+    "notes": [
+     "الملائكة الذين يحملون العرش ومن حوله، يستغفرون للمؤمنين: أن يدخل الله الجنة التائبين المتبعين سبيله، ومعهم الصالحون من آبائهم وأزواجهم وذرياتهم، وأن يحفظهم من الشر. (السياق: 40:7–9)",
+     "في الآية 40:7 من «رَبَّنَا وَسِعْتَ»، ثم الآيتان 40:8–9 كاملتين.",
+     "يبدأ الدعاء في الآية 40:7 عند «رَبَّنَا وَسِعْتَ». تدعو الملائكة للمؤمنين التائبين المتبعين سبيل الله ولأهليهم الصالحين. ولك أن تشاركهم هذا الدعاء للمؤمنين ومنهم أهلك، مع بقاء الألفاظ كما قالتها الملائكة."
+    ]
+   }
   },
   {
    "id": "D17",
@@ -1180,7 +1371,15 @@
      "label": "Who made it",
      "text": "Zakariyya, after seeing the provision Allah gave Maryam in her prayer chamber. He asked for good offspring. (Context: 3:37–41.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "زكريا",
+    "speaker": "زكريا",
+    "surah": "آل عمران",
+    "notes": [
+     "زكريا، بعد أن رأى الرزق الذي أعطاه الله مريم في محرابها، فسأل ذرية صالحة. (السياق: 3:37–41)"
+    ]
+   }
   },
   {
    "id": "D18",
@@ -1221,7 +1420,16 @@
      "label": "The dua part",
      "text": "From “My Lord, do not leave me alone” to the end."
     }
-   ]
+   ],
+   "ar": {
+    "title": "زكريا",
+    "speaker": "زكريا",
+    "surah": "الأنبياء",
+    "notes": [
+     "زكريا، يسأل ألا يبقى بلا وارث. وفي الآية التالية أن الله استجاب له ورزقه يحيى. (السياق: 21:89–90)",
+     "من «رَبِّ لَا» إلى آخر الآية."
+    ]
+   }
   },
   {
    "id": "D19",
@@ -1262,7 +1470,16 @@
      "label": "Translation note",
      "text": "The quotation begins in 37:99, so this verse ends with a closing quote mark only. The translation is left as it is."
     }
-   ]
+   ],
+   "ar": {
+    "title": "إبراهيم",
+    "speaker": "إبراهيم",
+    "surah": "الصافات",
+    "notes": [
+     "إبراهيم، بعد أن ترك قومه. وفي الآية التالية أن الله بشره بابن حليم. (السياق: 37:99–101)",
+     null
+    ]
+   }
   },
   {
    "id": "D20",
@@ -1303,7 +1520,16 @@
      "label": "The dua part",
      "text": "From “My Lord, make this city [Makkah] secure” to the end."
     }
-   ]
+   ],
+   "ar": {
+    "title": "إبراهيم",
+    "speaker": "إبراهيم",
+    "surah": "إبراهيم",
+    "notes": [
+     "إبراهيم، يسأل أن تكون مكة آمنة، وأن يبعده الله هو وأبناءه عن عبادة الأصنام. (السياق: 14:35–41)",
+     "من «رَبِّ ٱجْعَلْ» إلى آخر الآية."
+    ]
+   }
   },
   {
    "id": "D21",
@@ -1340,7 +1566,15 @@
      "label": "Who made it",
      "text": "Ibrahim, having settled some of his family in an uncultivated valley by the Sacred House (Makkah). He asks that people’s hearts incline towards them and that they are given provision. (Context: 14:35–41.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "إبراهيم",
+    "speaker": "إبراهيم",
+    "surah": "إبراهيم",
+    "notes": [
+     "إبراهيم، بعد أن أسكن بعض أهله في واد لا زرع فيه قرب البيت الحرام (مكة). يسأل أن تميل قلوب الناس إليهم وأن يرزقوا. (السياق: 14:35–41)"
+    ]
+   }
   },
   {
    "id": "D22",
@@ -1381,7 +1615,16 @@
      "label": "The dua part",
      "text": "From “My Lord, enable me to be grateful” to the end."
     }
-   ]
+   ],
+   "ar": {
+    "title": "المؤمن إذا بلغ أربعين سنة",
+    "speaker": "المؤمن إذا بلغ أربعين سنة",
+    "surah": "الأحقاف",
+    "notes": [
+     "إنسان بلغ تمام قوته وأربعين سنة، يشكر الله على نعمه عليه وعلى والديه، ويسأل ذرية صالحة. (السياق: 46:15–16)",
+     "من «رَبِّ أَوْزِعْنِىٓ» إلى آخر الآية."
+    ]
+   }
   },
   {
    "id": "D23",
@@ -1426,7 +1669,17 @@
      "label": "Note",
      "text": "The refuge part is suitable to say for a daughter. Its Arabic pronoun is feminine singular (“her”), so word for word it fits a girl. For children in general, the Prophet ﷺ sought refuge for al-Hasan and al-Husayn with words he said Ibrahim used for Isma’il and Ishaq (Bukhari 3371)."
     }
-   ]
+   ],
+   "ar": {
+    "title": "امرأة عمران (أم مريم)",
+    "speaker": "امرأة عمران (أم مريم)",
+    "surah": "آل عمران",
+    "notes": [
+     "امرأة عمران، بعد أن ولدت مريم، تستعيذ لابنتها ولذريتها من الشيطان. (السياق: 3:35–37)",
+     "آخر الآية: من «وَإِنِّىٓ أُعِيذُهَا» إلى نهايتها.",
+     "جزء الاستعاذة يناسب أن يقال للبنت، فالضمير فيه مؤنث مفرد، فهو بلفظه يناسب الأنثى. وللأولاد عموما: كان النبي ﷺ يعيذ الحسن والحسين بكلمات أخبر أن إبراهيم كان يعيذ بها إسماعيل وإسحاق (البخاري 3371)."
+    ]
+   }
   },
   {
    "id": "D24",
@@ -1467,7 +1720,16 @@
      "label": "The dua part",
      "text": "The last part: “My Lord, have mercy upon them as they brought me up [when I was] small.”"
     }
-   ]
+   ],
+   "ar": {
+    "title": "مما علمه الله المؤمنين",
+    "speaker": "مما علمه الله المؤمنين",
+    "surah": "الإسراء",
+    "notes": [
+     "جزء من أمر الله ببر الوالدين. (السياق: 17:23–24)",
+     "آخر الآية: من «رَّبِّ ٱرْحَمْهُمَا» إلى نهايتها."
+    ]
+   }
   },
   {
    "id": "D25",
@@ -1512,7 +1774,17 @@
      "label": "Translation note",
      "text": "The quotation begins in 71:26, so this verse ends with a closing quote mark only."
     }
-   ]
+   ],
+   "ar": {
+    "title": "نوح",
+    "speaker": "نوح",
+    "surah": "نوح",
+    "notes": [
+     "نوح، في ختام دعوته الطويلة لقومه. (السياق: 71:21–28)",
+     "إلى «وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ». وبقية الآية دعاء أيضا: دعاء نوح على الظالمين من قومه.",
+     null
+    ]
+   }
   },
   {
    "id": "D26",
@@ -1557,7 +1829,17 @@
      "label": "Translation note",
      "text": "The quotation begins in 14:35, so this verse ends with a closing quote mark only."
     }
-   ]
+   ],
+   "ar": {
+    "title": "إبراهيم",
+    "speaker": "إبراهيم",
+    "surah": "إبراهيم",
+    "notes": [
+     "إبراهيم، في ختام دعائه لمكة ولأهله. (السياق: 14:35–41)",
+     "كان إبراهيم قد وعد أباه أن يستغفر له، فلما تبين له أن أباه عدو لله تبرأ منه (9:113–114). ويذكر الدعاء 44 (60:4) الاستثناء نفسه. فهذا دعاء للوالدين المؤمنين وللمؤمنين. ولسياق خبر أبي إبراهيم انظر 9:113–114.",
+     null
+    ]
+   }
   },
   {
    "id": "D27",
@@ -1606,7 +1888,15 @@
      "label": "Who made it",
      "text": "Al-Fatihah, recited in every unit of prayer. (Context: 1:1–7.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "المؤمن في كل صلاة",
+    "speaker": "المؤمن في كل صلاة",
+    "surah": "الفاتحة",
+    "notes": [
+     "سورة الفاتحة، تقرأ في كل ركعة. (السياق: 1:1–7)"
+    ]
+   }
   },
   {
    "id": "D28",
@@ -1643,7 +1933,15 @@
      "label": "Who made it",
      "text": "Those firm in knowledge, who believe in all of the Book. (Context: 3:7–9.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "الراسخون في العلم",
+    "speaker": "الراسخون في العلم",
+    "surah": "آل عمران",
+    "notes": [
+     "الراسخون في العلم، الذين يؤمنون بالكتاب كله. (السياق: 3:7–9)"
+    ]
+   }
   },
   {
    "id": "D29",
@@ -1716,7 +2014,15 @@
      "label": "Who made it",
      "text": "Musa, when Allah sent him to Pharaoh. (Context: 20:24–36.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "موسى",
+    "speaker": "موسى",
+    "surah": "طه",
+    "notes": [
+     "موسى، حين أرسله الله إلى فرعون. (السياق: 20:24–36)"
+    ]
+   }
   },
   {
    "id": "D30",
@@ -1757,7 +2063,16 @@
      "label": "The dua part",
      "text": "The last part: “My Lord, increase me in knowledge.”"
     }
-   ]
+   ],
+   "ar": {
+    "title": "النبي محمد ﷺ (أمر بقوله)",
+    "speaker": "النبي محمد ﷺ (أمر بقوله)",
+    "surah": "طه",
+    "notes": [
+     "أمر النبي ﷺ أن يقول هذا، في آية عن نزول القرآن. (السياق: 20:113–114)",
+     "آخر الآية: من «رَّبِّ زِدْنِى» إلى نهايتها."
+    ]
+   }
   },
   {
    "id": "D31",
@@ -1798,7 +2113,16 @@
      "label": "The dua part",
      "text": "From “Our Lord, grant us from Yourself mercy” to the end."
     }
-   ]
+   ],
+   "ar": {
+    "title": "فتية الكهف",
+    "speaker": "فتية الكهف",
+    "surah": "الكهف",
+    "notes": [
+     "الفتية الذين لجؤوا إلى الكهف ليحفظوا إيمانهم. (السياق: 18:9–16)",
+     "من «رَبَّنَآ ءَاتِنَا» إلى آخر الآية."
+    ]
+   }
   },
   {
    "id": "D32",
@@ -1839,7 +2163,16 @@
      "label": "Translation note",
      "text": "The Arabic says only “the messenger”; Saheeh International adds the name Jesus (‘Isa), which the context supports. The quotation begins in 3:52, so this verse ends with a closing quote mark only."
     }
-   ]
+   ],
+   "ar": {
+    "title": "حواريو عيسى",
+    "speaker": "حواريو عيسى",
+    "surah": "آل عمران",
+    "notes": [
+     "حواريو عيسى، بعد أن أعلنوا أنهم أنصار الله. (السياق: 3:52–53)",
+     null
+    ]
+   }
   },
   {
    "id": "D33",
@@ -1904,7 +2237,16 @@
      "label": "Left out",
      "text": "Verse 26:86, “And forgive my father. Indeed, he has been of those astray.” Ibrahim later disassociated himself from his father once it was clear he was an enemy of Allah (9:113–114; see D26 and D44), so it is not given as a dua to say. The rule in 9:113 is about a parent who died upon shirk; praying for Muslim parents is commanded (17:24, D24). The dua continues in D61 (26:87–89)."
     }
-   ]
+   ],
+   "ar": {
+    "title": "إبراهيم",
+    "speaker": "إبراهيم",
+    "surah": "الشعراء",
+    "notes": [
+     "إبراهيم، بعد أن بين لأبيه وقومه من هو ربه. (السياق: 26:69–89)",
+     "الآية 26:86: «وَٱغْفِرْ لِأَبِىٓ إِنَّهُۥ كَانَ مِنَ ٱلضَّآلِّينَ». تبرأ إبراهيم بعد ذلك من أبيه لما تبين له أنه عدو لله (9:113–114؛ انظر الدعاء 26 والدعاء 44)، فلا تعرض دعاء يقال. والحكم في 9:113 في الوالد الذي مات على الشرك؛ أما الدعاء للوالدين المسلمين فمأمور به (17:24، الدعاء 24). ويتصل الدعاء في الدعاء 61 (26:87–89)."
+    ]
+   }
   },
   {
    "id": "D34",
@@ -1945,7 +2287,16 @@
      "label": "Note",
      "text": "The place names come from tafsir, not the verse."
     }
-   ]
+   ],
+   "ar": {
+    "title": "النبي محمد ﷺ (أمر بقوله)",
+    "speaker": "النبي محمد ﷺ (أمر بقوله)",
+    "surah": "الإسراء",
+    "notes": [
+     "أمر النبي ﷺ أن يقول هذا. وأشهر التفسيرات، المروي عن ابن عباس والذي ذكره ابن كثير، أنه في خروجه من مكة ودخوله المدينة في الهجرة. وهناك تفسيرات أخرى، كدخول القبر والخروج منه يوم البعث، أو دخول مكة يوم الفتح. (السياق: 17:78–81)",
+     "أسماء الأماكن من كتب التفسير، لا من الآية."
+    ]
+   }
   },
   {
    "id": "D35",
@@ -1982,7 +2333,15 @@
      "label": "Who made it",
      "text": "The believers with Talut (Saul), as they went out to face Jalut (Goliath) and his army. (Context: 2:249–251.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "المؤمنون مع طالوت",
+    "speaker": "المؤمنون مع طالوت",
+    "surah": "البقرة",
+    "notes": [
+     "المؤمنون مع طالوت، حين خرجوا لملاقاة جالوت وجيشه. (السياق: 2:249–251)"
+    ]
+   }
   },
   {
    "id": "D36",
@@ -2023,7 +2382,16 @@
      "label": "The dua part",
      "text": "The last part: “Our Lord, pour upon us patience and let us die as Muslims [in submission to You].”"
     }
-   ]
+   ],
+   "ar": {
+    "title": "سحرة فرعون",
+    "speaker": "سحرة فرعون",
+    "surah": "الأعراف",
+    "notes": [
+     "سحرة فرعون، بعد أن آمنوا وهددهم فرعون بالعذاب. (السياق: 7:120–126)",
+     "آخر الآية: من «رَبَّنَآ أَفْرِغْ» إلى نهايتها."
+    ]
+   }
   },
   {
    "id": "D37",
@@ -2060,7 +2428,15 @@
      "label": "Who made it",
      "text": "Ayyub, in his affliction. The Quran says only that harm touched him (21:83) and speaks of hardship and torment (38:41); details of an illness and its length come from tafsir reports. The next verse says Allah answered him and removed his affliction. (Context: 21:83–84; 38:41–44.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "أيوب",
+    "speaker": "أيوب",
+    "surah": "الأنبياء",
+    "notes": [
+     "أيوب، في بلائه. لا يذكر القرآن إلا أنه أصابه الضر (21:83)، ويذكر المشقة والعذاب (38:41)؛ أما تفاصيل المرض ومدته فمن روايات التفسير. وفي الآية التالية أن الله استجاب له ورفع عنه بلاءه. (السياق: 21:83–84؛ 38:41–44)"
+    ]
+   }
   },
   {
    "id": "D38",
@@ -2101,7 +2477,16 @@
      "label": "Note",
      "text": "A reflection on grief rather than words to say: Ya’qub is speaking to his sons, not asking Allah for something. It is a model for taking grief to Allah alone."
     }
-   ]
+   ],
+   "ar": {
+    "title": "يعقوب",
+    "speaker": "يعقوب",
+    "surah": "يوسف",
+    "notes": [
+     "يعقوب، بعد فراق يوسف ثم أخيه، يرد على أبنائه. يخبرهم أنه يشكو حزنه إلى الله وحده. (السياق: 12:84–87)",
+     "تأمل في الحزن، لا كلمات تقال: يعقوب يخاطب أبناءه، ولا يسأل الله شيئا. وهو قدوة في رفع الحزن إلى الله وحده."
+    ]
+   }
   },
   {
    "id": "D39",
@@ -2138,7 +2523,15 @@
      "label": "Who made it",
      "text": "Nuh, after his people denied him, called him mad, and he was repelled (54:9). The next verses describe the flood. (Context: 54:9–12.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "نوح",
+    "speaker": "نوح",
+    "surah": "القمر",
+    "notes": [
+     "نوح، بعد أن كذبه قومه ورموه بالجنون وصدوه (54:9). وتصف الآيات التالية الطوفان. (السياق: 54:9–12)"
+    ]
+   }
   },
   {
    "id": "D40",
@@ -2179,7 +2572,16 @@
      "label": "The dua part",
      "text": "The last part: “My Lord, save me from the wrongdoing people.”"
     }
-   ]
+   ],
+   "ar": {
+    "title": "موسى",
+    "speaker": "موسى",
+    "surah": "القصص",
+    "notes": [
+     "موسى، يخرج من المدينة خائفا بعد أن أخبر أن كبار القوم يتآمرون على قتله. (السياق: 28:20–21)",
+     "آخر الآية: من «رَبِّ نَجِّنِى» إلى نهايتها."
+    ]
+   }
   },
   {
    "id": "D41",
@@ -2216,7 +2618,15 @@
      "label": "Who made it",
      "text": "Lut, after his people challenged him to bring Allah’s punishment. (Context: 29:28–35.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "لوط",
+    "speaker": "لوط",
+    "surah": "العنكبوت",
+    "notes": [
+     "لوط، بعد أن تحداه قومه أن يأتيهم بعذاب الله. (السياق: 29:28–35)"
+    ]
+   }
   },
   {
    "id": "D42",
@@ -2257,7 +2667,16 @@
      "label": "Translation note",
      "text": "The quotation begins in 26:168, so this verse ends with a closing quote mark only."
     }
-   ]
+   ],
+   "ar": {
+    "title": "لوط",
+    "speaker": "لوط",
+    "surah": "الشعراء",
+    "notes": [
+     "لوط، يسأل أن ينجيه الله هو وأهله مما يعمل قومه. (السياق: 26:160–175)",
+     null
+    ]
+   }
   },
   {
    "id": "D43",
@@ -2306,7 +2725,15 @@
      "label": "Who made it",
      "text": "The believers who answered Musa’s call to put their trust in Allah (10:84–85). Verse 10:83 says only some youths “among his people” believed, for fear of Pharaoh; commentators differ on whether “his people” means Musa’s people or Pharaoh’s. (Context: 10:83–86.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "المؤمنون الذين استجابوا لموسى",
+    "speaker": "المؤمنون الذين استجابوا لموسى",
+    "surah": "يونس",
+    "notes": [
+     "المؤمنون الذين استجابوا لدعوة موسى إلى التوكل على الله (10:84–85). وتذكر الآية 10:83 أن الذين آمنوا شباب قليلون «مِّن قَوْمِهِۦ»، خوفا من فرعون؛ واختلف المفسرون في المقصود بقومه: أهم قوم موسى أم قوم فرعون. (السياق: 10:83–86)"
+    ]
+   }
   },
   {
    "id": "D44",
@@ -2363,7 +2790,17 @@
      "label": "Note",
      "text": "The verse’s exception, Ibrahim’s promise to ask forgiveness for his father, is explained in D26."
     }
-   ]
+   ],
+   "ar": {
+    "title": "إبراهيم والذين معه",
+    "speaker": "إبراهيم والذين معه",
+    "surah": "الممتحنة",
+    "notes": [
+     "إبراهيم والذين آمنوا معه، جعلهم الله قدوة للمؤمنين. (السياق: 60:4–6)",
+     "في الآية 60:4 من «رَّبَّنَا عَلَيْكَ» إلى آخرها، ثم الآية 60:5 كاملة.",
+     "الاستثناء في الآية، وهو وعد إبراهيم أن يستغفر لأبيه، مشروح في الدعاء 26."
+    ]
+   }
   },
   {
    "id": "D45",
@@ -2404,7 +2841,16 @@
      "label": "The dua part",
      "text": "From “My Lord, build for me” to the end."
     }
-   ]
+   ],
+   "ar": {
+    "title": "آسية امرأة فرعون",
+    "speaker": "آسية امرأة فرعون",
+    "surah": "التحريم",
+    "notes": [
+     "امرأة فرعون، ضربها الله مثلا للمؤمنين. لا يسميها القرآن؛ واسم آسية من الحديث (البخاري 3411). (السياق: 66:10–12)",
+     "من «رَبِّ ٱبْنِ» إلى آخر الآية."
+    ]
+   }
   },
   {
    "id": "D46",
@@ -2445,7 +2891,16 @@
      "label": "The words to say",
      "text": "The last part: “Sufficient for us is Allah, and [He is] the best Disposer of affairs.” A declaration of trust (remembrance) rather than a request."
     }
-   ]
+   ],
+   "ar": {
+    "title": "النبي ﷺ والمؤمنون معه",
+    "speaker": "النبي ﷺ والمؤمنون معه",
+    "surah": "آل عمران",
+    "notes": [
+     "النبي ﷺ والمؤمنون معه، بعد أن قيل لهم إن جيشا عظيما قد اجتمع لقتالهم؛ ويربطه ابن كثير بالأيام التي تلت أحدا. وروى ابن عباس أن إبراهيم قالها حين ألقي في النار، وقالها محمد ﷺ حين قيل له ذلك (البخاري 4563). وفي الآية التالية أنهم رجعوا بفضل من الله. (السياق: 3:172–174)",
+     "آخر الآية: من «حَسْبُنَا ٱللَّهُ» إلى نهايتها. وهي إعلان توكل (ذكر) لا طلب."
+    ]
+   }
   },
   {
    "id": "D47",
@@ -2486,7 +2941,16 @@
      "label": "Kind",
      "text": "A declaration of trust and praise (remembrance) rather than a request."
     }
-   ]
+   ],
+   "ar": {
+    "title": "النبي محمد ﷺ (أمر بقوله)",
+    "speaker": "النبي محمد ﷺ (أمر بقوله)",
+    "surah": "التوبة",
+    "notes": [
+     "أمر النبي ﷺ أن يقول هذا إن أعرض الناس؛ وهي آخر آية في سورة التوبة. (السياق: 9:128–129)",
+     "إعلان توكل وثناء (ذكر) لا طلب."
+    ]
+   }
   },
   {
    "id": "D48",
@@ -2539,7 +3003,16 @@
      "label": "The words to say",
      "text": "“and I entrust my affair to Allah.” A declaration of trust (remembrance) rather than a request. The words that follow, “Indeed, Allah is Seeing of [His] servants”, can be kept with it."
     }
-   ]
+   ],
+   "ar": {
+    "title": "مؤمن آل فرعون",
+    "speaker": "مؤمن آل فرعون",
+    "surah": "غافر",
+    "notes": [
+     "رجل مؤمن من آل فرعون، في ختام نصيحته لقومه. (السياق: 40:28–45)",
+     "«وَأُفَوِّضُ أَمْرِىٓ إِلَى ٱللَّهِ». إعلان توكل (ذكر) لا طلب. ويمكن أن يضم إليه ما بعده: «إِنَّ ٱللَّهَ بَصِيرٌۢ بِٱلْعِبَادِ»."
+    ]
+   }
   },
   {
    "id": "D49",
@@ -2584,7 +3057,17 @@
      "label": "Note",
      "text": "The same dua is used in the tawaf step."
     }
-   ]
+   ],
+   "ar": {
+    "title": "مما علمه الله المؤمنين",
+    "speaker": "مما علمه الله المؤمنين",
+    "surah": "البقرة",
+    "notes": [
+     "يقابل الله بين من لا يسأل إلا الدنيا ومن يقول هذا. وكان النبي ﷺ يقوله بين الركن اليماني والحجر الأسود (أبو داود 1892)، وكان أكثر دعائه (البخاري 6389). (السياق: 2:200–202)",
+     "من «رَبَّنَآ ءَاتِنَا» إلى آخر الآية.",
+     "الدعاء نفسه مستعمل في خطوة الطواف."
+    ]
+   }
   },
   {
    "id": "D50",
@@ -2625,7 +3108,16 @@
      "label": "The dua part",
      "text": "The last part: “My Lord, indeed I am, for whatever good You would send down to me, in need.”"
     }
-   ]
+   ],
+   "ar": {
+    "title": "موسى",
+    "speaker": "موسى",
+    "surah": "القصص",
+    "notes": [
+     "موسى في مدين، وحيدا محتاجا، بعد أن سقى غنم المرأتين. (السياق: 28:22–28)",
+     "آخر الآية: من «رَبِّ إِنِّى» إلى نهايتها."
+    ]
+   }
   },
   {
    "id": "D51",
@@ -2666,7 +3158,16 @@
      "label": "The dua part",
      "text": "From “My Lord, make this a secure city” to “the Last Day.” The opening words (“when Abraham said”) and Allah’s reply after it are not part of the saved text."
     }
-   ]
+   ],
+   "ar": {
+    "title": "إبراهيم",
+    "speaker": "إبراهيم",
+    "surah": "البقرة",
+    "notes": [
+     "إبراهيم، يدعو لمكة بالأمن وبالرزق لأهلها المؤمنين. وبقية الآية جواب الله. (السياق: 2:125–126)",
+     "من «رَبِّ ٱجْعَلْ» إلى «وَٱلْيَوْمِ ٱلْـَٔاخِرِ». والكلمات الأولى («وَإِذْ قَالَ إِبْرَٰهِـۧمُ») وجواب الله بعدها ليست من النص المحفوظ."
+    ]
+   }
   },
   {
    "id": "D52",
@@ -2723,7 +3224,17 @@
      "label": "Note",
      "text": "A selected passage from Musa’s longer prayer, which begins earlier in 7:155 at “My Lord”. The selection ends before Allah’s reply in 7:156."
     }
-   ]
+   ],
+   "ar": {
+    "title": "موسى",
+    "speaker": "موسى",
+    "surah": "الأعراف",
+    "notes": [
+     "موسى، حين أخذ سبعين رجلا من قومه إلى الموعد فأصابتهم الزلزلة. (السياق: 7:155–156)",
+     "في الآية 7:155 من «أَنتَ وَلِيُّنَا»، وفي الآية 7:156 إلى «هُدْنَآ إِلَيْكَ».",
+     "مقطع مختار من دعاء موسى الأطول، الذي يبدأ قبل ذلك في الآية 7:155 عند «رَبِّ». وينتهي المقطع قبل جواب الله في الآية 7:156."
+    ]
+   }
   },
   {
    "id": "D53",
@@ -2764,7 +3275,16 @@
      "label": "The dua part",
      "text": "From “My Lord, enable me to be grateful” to the end."
     }
-   ]
+   ],
+   "ar": {
+    "title": "سليمان",
+    "speaker": "سليمان",
+    "surah": "النمل",
+    "notes": [
+     "سليمان، تبسم من قول نملة وجيشه يمر بوادي النمل. (السياق: 27:17–19)",
+     "من «رَبِّ أَوْزِعْنِىٓ» إلى آخر الآية."
+    ]
+   }
   },
   {
    "id": "D54",
@@ -2821,7 +3341,17 @@
      "label": "Note",
      "text": "This is the Quranic part of the longer travel dua (Muslim 1342), which starts with three takbirs and continues with further requests; the travel step keeps that full hadith wording."
     }
-   ]
+   ],
+   "ar": {
+    "title": "مما علمه الله المؤمنين",
+    "speaker": "مما علمه الله المؤمنين",
+    "surah": "الزخرف",
+    "notes": [
+     "علمه الله المؤمنين ليقولوه إذا ركبوا دابة أو سفينة. وكان النبي ﷺ يقوله إذا خرج إلى سفر (مسلم 1342). (السياق: 43:12–14)",
+     "من «سُبْحَـٰنَ ٱلَّذِى» إلى آخر الآية.",
+     "هذا هو الجزء القرآني من دعاء السفر الأطول (مسلم 1342)، الذي يبدأ بثلاث تكبيرات ويستمر بأدعية أخرى؛ وتحتفظ خطوة السفر بلفظ الحديث كاملا."
+    ]
+   }
   },
   {
    "id": "D55",
@@ -2866,7 +3396,17 @@
      "label": "Translation note",
      "text": "The outer quotation, Allah’s words to Nuh, begins in 23:27, so this verse ends with a closing quote mark only."
     }
-   ]
+   ],
+   "ar": {
+    "title": "نوح",
+    "speaker": "نوح",
+    "surah": "المؤمنون",
+    "notes": [
+     "نوح، علمه الله هذه الكلمات في قصة السفينة. (السياق: 23:27–29)",
+     "في قصة السفينة يعلم الله نوحا أن يسأل منزلا مباركا. واختلف المفسرون: هل المقصود السفينة بعد الركوب أم اليابسة بعد النزول. وهو دعاء عام بمكان مبارك للإقامة، وليس سنة ثابتة عند الوصول إلى الفندق.",
+     null
+    ]
+   }
   },
   {
    "id": "D56",
@@ -2915,7 +3455,15 @@
      "label": "Who made it",
      "text": "The Prophet ﷺ is told to seek refuge with these words. (Context: 23:96–98.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "النبي محمد ﷺ (أمر بقوله)",
+    "speaker": "النبي محمد ﷺ (أمر بقوله)",
+    "surah": "المؤمنون",
+    "notes": [
+     "أمر النبي ﷺ أن يستعيذ بهذه الكلمات. (السياق: 23:96–98)"
+    ]
+   }
   },
   {
    "id": "D57",
@@ -2952,7 +3500,15 @@
      "label": "Who made it",
      "text": "Nuh, after he asked Allah about his son who drowned, and Allah told him not to ask about what he has no knowledge of. (Context: 11:42–47.)"
     }
-   ]
+   ],
+   "ar": {
+    "title": "نوح",
+    "speaker": "نوح",
+    "surah": "هود",
+    "notes": [
+     "نوح، بعد أن سأل الله عن ابنه الذي غرق، فنهاه الله عن السؤال فيما لا يعلم. (السياق: 11:42–47)"
+    ]
+   }
   },
   {
    "id": "D58",
@@ -3029,7 +3585,16 @@
      "label": "The dua part",
      "text": "In 3:191, from “Our Lord, You did not create this aimlessly”; then all of 3:192–194."
     }
-   ]
+   ],
+   "ar": {
+    "title": "أولو الألباب",
+    "speaker": "أولو الألباب",
+    "surah": "آل عمران",
+    "notes": [
+     "أولو الألباب، يذكرون الله قائمين وجالسين ومضطجعين، ويتأملون في خلق السماوات والأرض. وفي الآية التالية أن ربهم استجاب لهم. (السياق: 3:190–195)",
+     "في الآية 3:191 من «رَبَّنَا مَا»، ثم الآيات 3:192–194 كاملة."
+    ]
+   }
   },
   {
    "id": "D59",
@@ -3075,7 +3640,16 @@
      "label": "The dua part",
      "text": "In 25:65, “Our Lord, avert from us the punishment of Hell”. In this translation the sentence and quotation run on into 25:66, so both verses are shown. Tafsirs differ on whether 25:66 is still their words or Allah’s comment."
     }
-   ]
+   ],
+   "ar": {
+    "title": "عباد الرحمن",
+    "speaker": "عباد الرحمن",
+    "surah": "الفرقان",
+    "notes": [
+     "«عباد الرحمن»، الذين يقضون الليل ساجدين وقائمين. (السياق: 25:63–66)",
+     "في الآية 25:65: من «رَبَّنَا ٱصْرِفْ» إلى آخرها. وفي الترجمة الإنجليزية تمتد الجملة والاقتباس إلى الآية 25:66، فعرضت الآيتان معا. واختلف المفسرون: هل الآية 25:66 من كلامهم أم تعقيب من الله."
+    ]
+   }
   },
   {
    "id": "D60",
@@ -3120,7 +3694,17 @@
      "label": "Note",
      "text": "When using these words, ask Allah that when your time comes, you die as a Muslim. The Prophet ﷺ cautioned against wishing for death because of suffering (Bukhari 5671; Muslim 2680a)."
     }
-   ]
+   ],
+   "ar": {
+    "title": "يوسف",
+    "speaker": "يوسف",
+    "surah": "يوسف",
+    "notes": [
+     "يوسف، حين جمع الله شمله بأبويه وإخوته. (السياق: 12:99–101)",
+     "من «فَاطِرَ ٱلسَّمَـٰوَٰتِ» إلى آخر الآية.",
+     "إذا دعوت بهذه الكلمات فاسأل الله أن تموت مسلما حين يأتي أجلك. وقد نهى النبي ﷺ عن تمني الموت بسبب ما يصيب الإنسان من بلاء (البخاري 5671؛ مسلم 2680a)."
+    ]
+   }
   },
   {
    "id": "D61",
@@ -3171,7 +3755,16 @@
      "label": "The dua part",
      "text": "26:87. Verses 88–89 describe that Day."
     }
-   ]
+   ],
+   "ar": {
+    "title": "إبراهيم",
+    "speaker": "إبراهيم",
+    "surah": "الشعراء",
+    "notes": [
+     "إبراهيم: الجزء الأخير من دعائه في 26:83–89. والآية 26:86، دعاؤه لأبيه، تقع بين الدعاء 33 وهذا الدعاء، وقد تركت (انظر الدعاء 33). (السياق: 26:83–89)",
+     "الآية 26:87. والآيتان 88–89 تصفان ذلك اليوم."
+    ]
+   }
   },
   {
    "id": "D62",
@@ -3212,7 +3805,16 @@
      "label": "The dua part",
      "text": "The last part: “Our Lord, do not place us with the wrongdoing people.”"
     }
-   ]
+   ],
+   "ar": {
+    "title": "أصحاب الأعراف",
+    "speaker": "أصحاب الأعراف",
+    "surah": "الأعراف",
+    "notes": [
+     "أصحاب الأعراف بين الجنة والنار، حين تتجه أبصارهم نحو أهل النار. (السياق: 7:46–49)",
+     "آخر الآية: من «رَبَّنَا لَا» إلى نهايتها."
+    ]
+   }
   },
   {
    "id": "D63",
@@ -3253,7 +3855,16 @@
      "label": "Kind",
      "text": "Historical prayer, shown for understanding as reading, not as a dua to repeat for oneself."
     }
-   ]
+   ],
+   "ar": {
+    "title": "عيسى",
+    "speaker": "عيسى",
+    "surah": "المائدة",
+    "notes": [
+     "عيسى، يسأل مائدة من السماء بعد أن طلبها الحواريون. وفي الآية التالية تحذير لمن كفر بعدها. (السياق: 5:112–115)",
+     "دعاء تاريخي، يعرض للفهم والقراءة، لا ليكرره المرء لنفسه."
+    ]
+   }
   },
   {
    "id": "D64",
@@ -3294,7 +3905,16 @@
      "label": "Kind",
      "text": "Historical prayer, specific to Sulayman (see Bukhari 461). Shown for understanding as reading only."
     }
-   ]
+   ],
+   "ar": {
+    "title": "سليمان",
+    "speaker": "سليمان",
+    "surah": "ص",
+    "notes": [
+     "سليمان، يسأل المغفرة وملكا لا يكون لأحد بعده. ثم سخر الله له الريح والجن. (السياق: 38:34–40)",
+     "دعاء تاريخي خاص بسليمان (انظر البخاري 461). يعرض للفهم والقراءة فقط."
+    ]
+   }
   },
   {
    "id": "D65",
@@ -3339,7 +3959,17 @@
      "label": "Note",
      "text": "Historical setting: Shu’ayb and the believers threatened with expulsion. Its last plea, for a just judgement, can also be said by believers facing injustice, so it is not exclusive to him the way D64 is."
     }
-   ]
+   ],
+   "ar": {
+    "title": "شعيب",
+    "speaker": "شعيب",
+    "surah": "الأعراف",
+    "notes": [
+     "شعيب، حين هدده قومه بإخراجه هو والمؤمنين إن لم يعودوا إلى دينهم. (السياق: 7:88–89)",
+     "آخر الآية: من «رَبَّنَا ٱفْتَحْ» إلى نهايتها.",
+     "السياق التاريخي: شعيب والمؤمنون مهددون بالإخراج. وطلبه الأخير، الحكم بالعدل، يمكن أن يقوله المؤمنون إذا وقع عليهم ظلم، فليس خاصا به كما هو الحال في الدعاء 64."
+    ]
+   }
   },
   {
    "id": "D66",
@@ -3380,7 +4010,16 @@
      "label": "Note",
      "text": "A reflection on resisting temptation. Yusuf’s preference for prison belongs to his situation, and one should not ask for hardship. His plea that Allah turn their plan away from him is answered in 12:34."
     }
-   ]
+   ],
+   "ar": {
+    "title": "يوسف",
+    "speaker": "يوسف",
+    "surah": "يوسف",
+    "notes": [
+     "يوسف، حين دبرت له نساء المدينة مكيدة؛ فاختار السجن على ما دعونه إليه. (السياق: 12:23–34)",
+     "تأمل في مقاومة الفتنة. وتفضيل يوسف للسجن خاص بحاله، ولا ينبغي للمرء أن يسأل البلاء. وقد استجاب الله دعاءه بأن يصرف عنه كيدهن في 12:34."
+    ]
+   }
   },
   {
    "id": "D67",
@@ -3469,7 +4108,16 @@
      "label": "The words to say",
      "text": "The whole surah, including its opening “Say”, as it is recited as Quran."
     }
-   ]
+   ],
+   "ar": {
+    "title": "مما علمه الله نبيه ﷺ",
+    "speaker": "مما علمه الله نبيه ﷺ",
+    "surah": "الفلق",
+    "notes": [
+     "أمر النبي ﷺ أن يقول هذا مستعيذا بالله. وكان يقرأ الفلق والناس مع الإخلاص كل ليلة قبل النوم (البخاري 5017).",
+     "السورة كاملة، ومعها «قُلْ» في أولها، كما تتلى قرآنا."
+    ]
+   }
   },
   {
    "id": "D68",
@@ -3570,7 +4218,16 @@
      "label": "The words to say",
      "text": "The whole surah, including its opening “Say”."
     }
-   ]
+   ],
+   "ar": {
+    "title": "مما علمه الله نبيه ﷺ",
+    "speaker": "مما علمه الله نبيه ﷺ",
+    "surah": "الناس",
+    "notes": [
+     "أمر النبي ﷺ أن يقول هذا مستعيذا بالله من الوسواس. ويقرأ مع الفلق قبل النوم (البخاري 5017).",
+     "السورة كاملة، ومعها «قُلْ» في أولها."
+    ]
+   }
   },
   {
    "id": "D69",
@@ -3623,7 +4280,16 @@
      "label": "The dua part",
      "text": "From “My Lord” in 23:93; the two verses go together."
     }
-   ]
+   ],
+   "ar": {
+    "title": "النبي ﷺ (أمر بقوله)",
+    "speaker": "النبي ﷺ (أمر بقوله)",
+    "surah": "المؤمنون",
+    "notes": [
+     "أمر النبي ﷺ أن يقول هذا في العذاب الموعود لمن كذبوا بالحق: إن رآه نزل ألا يجعله الله مع الظالمين. (السياق: 23:93–95)",
+     "من «رَّبِّ» في الآية 23:93؛ والآيتان متصلتان."
+    ]
+   }
   },
   {
    "id": "D70",
@@ -3664,7 +4330,16 @@
      "label": "The dua part",
      "text": "“We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination.” “We hear and we obey” is a declaration, as in D46–D48; the request is “[We seek] Your forgiveness, our Lord.”"
     }
-   ]
+   ],
+   "ar": {
+    "title": "كلمات الإيمان والمغفرة",
+    "speaker": "الرسول والمؤمنون (خاتمة سورة البقرة)",
+    "surah": "البقرة",
+    "notes": [
+     "الرسول والمؤمنون، أثنى الله على إيمانهم. ومع الآية 2:286 (الدعاء 11) هما خاتمة سورة البقرة. (السياق: 2:285–286)",
+     "«سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ ٱلْمَصِيرُ». و«سَمِعْنَا وَأَطَعْنَا» إعلان، كما في الأدعية 46–48؛ والطلب هو «غُفْرَانَكَ رَبَّنَا»."
+    ]
+   }
   },
   {
    "id": "D71",
@@ -3705,7 +4380,16 @@
      "label": "The dua part",
      "text": "The last part: “Our Lord, we have believed, so register us among the witnesses.” Their words continue in 5:84, which is why no closing quote mark appears here."
     }
-   ]
+   ],
+   "ar": {
+    "title": "الذين بكوا عند سماع القرآن",
+    "speaker": "الذين بكوا عند سماع القرآن",
+    "surah": "المائدة",
+    "notes": [
+     "أناس من الذين قالوا «إِنَّا نَصَـٰرَىٰ» (5:82): لما سمعوا ما أنزل إلى الرسول سالت دموعهم لما عرفوه من الحق. (السياق: 5:82–85)",
+     "آخر الآية: من «رَبَّنَآ ءَامَنَّا» إلى نهايتها. ويتصل كلامهم في الآية 5:84."
+    ]
+   }
   },
   {
    "id": "D72",
@@ -3746,7 +4430,16 @@
      "label": "Kind",
      "text": "Praise of Allah and an appeal to His judgement, rather than a direct request. The words to say: from “O Allah”."
     }
-   ]
+   ],
+   "ar": {
+    "title": "النبي ﷺ (أمر بقوله)",
+    "speaker": "النبي ﷺ (أمر بقوله)",
+    "surah": "الزمر",
+    "notes": [
+     "أمر النبي ﷺ أن يقول هذا. وفي دعاء قريب منه كان يستفتح به صلاة الليل يسأل الله الهداية إلى الحق فيما اختلف فيه الناس (مسلم 770). وهذا الطلب في الحديث، لا في هذه الآية.",
+     "ثناء على الله واحتكام إلى حكمه، لا طلب مباشر. وما يقال: من «ٱللَّهُمَّ»."
+    ]
+   }
   },
   {
    "id": "D73",
@@ -3811,7 +4504,16 @@
      "label": "The dua part",
      "text": "From “My Lord” in 19:4 to the end of 19:6. Shown for its whole setting; the parts about his own age, his wife and the family of Ya’qub describe his situation. For a short personal prayer for good children, see D17 (3:38)."
     }
-   ]
+   ],
+   "ar": {
+    "title": "دعاء زكريا",
+    "speaker": "زكريا",
+    "surah": "مريم",
+    "notes": [
+     "زكريا، ينادي ربه سرا (19:3) في كبره. فبشره الله بيحيى (19:7). (السياق: 19:2–9)",
+     "من «رَبِّ إِنِّى» في الآية 19:4 إلى آخر الآية 19:6. يعرض بسياقه كاملا؛ وما فيه عن كبر سنه وامرأته وآل يعقوب وصف لحاله. ولدعاء شخصي قصير بالذرية الصالحة، انظر الدعاء 17 (3:38)."
+    ]
+   }
   },
   {
    "id": "D74",
@@ -3852,7 +4554,16 @@
      "label": "Kind",
      "text": "Remembrance, not a request. Nuh spoke these words about the ark’s course and anchorage. They are Nuh’s words, not a set Sunnah for boarding; for the authenticated travel dua, see D54."
     }
-   ]
+   ],
+   "ar": {
+    "title": "نوح",
+    "speaker": "نوح",
+    "surah": "هود",
+    "notes": [
+     "نوح، يأمر من معه بركوب السفينة. (السياق: 11:40–41)",
+     "ذكر لا طلب. قال نوح هذه الكلمات في مجرى السفينة ومرساها. وهي كلمات نوح، وليست سنة ثابتة للركوب؛ ولدعاء السفر الثابت انظر الدعاء 54."
+    ]
+   }
   },
   {
    "id": "D75",
@@ -3905,7 +4616,16 @@
      "label": "Kind",
      "text": "Praise of Allah’s sovereignty and power (remembrance) rather than a request. The words to say: from “O Allah” in 3:26 to the end of 3:27."
     }
-   ]
+   ],
+   "ar": {
+    "title": "النبي ﷺ (أمر بقوله)",
+    "speaker": "النبي ﷺ (أمر بقوله)",
+    "surah": "آل عمران",
+    "notes": [
+     "أمر النبي ﷺ أن يقول هذا. (السياق: 3:26–27)",
+     "ثناء على ملك الله وقدرته (ذكر) لا طلب. وما يقال: من «ٱللَّهُمَّ» في الآية 3:26 إلى آخر الآية 3:27."
+    ]
+   }
   }
  ]
 }

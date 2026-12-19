@@ -329,7 +329,7 @@ function viewHome() {
   wrap.append(langSwitch('home-lang'));
   wrap.append(h('header', { class: 'home-head' },
     ar('لَبَّيْكَ اللَّهُمَّ عُمْرَةً', 'h-ar hero-ar'),
-    isAr() ? null : h('h1', { class: 'h-en' }, 'Umrah & Madinah companion'),
+    h('h1', { class: 'h-en', dir: 'auto' }, t('Umrah & Madinah companion')),
     cx(app.content.trip, 'page-note')));
 
   // Next step card
@@ -366,7 +366,9 @@ function viewHome() {
     ['duas', 'My duas', 'أدعيتي'],
     ['settings', 'Settings', 'الإعدادات'],
   ];
-  wrap.append(h('nav', { class: 'tiles', 'aria-label': t('Main navigation') },
+  // The tiles keep the same places in both languages (left-to-right grid), so
+  // "bottom left" is the same tile on an English phone and an Arabic phone.
+  wrap.append(h('nav', { class: 'tiles', dir: 'ltr', 'aria-label': t('Main navigation') },
     ...tiles.map(([r, te, ta]) => h('a', { class: 'tile', href: `#/${r}` },
       isAr() ? h('span', { class: 'tile-en tile-main-ar', lang: 'ar', dir: 'rtl' }, ta)
         : [h('span', { class: 'tile-en' }, te), h('span', { class: 'tile-ar', lang: 'ar', dir: 'rtl' }, ta)]))));
@@ -1100,6 +1102,10 @@ function noteLabel(l) {
     'Translation note': t('Translation note'), 'Left out': t('Left out'),
   })[l] || l;
 }
+const qTitle = (c) => (isAr() ? c.ar.title : c.title);
+const qSpeaker = (c) => (isAr() ? c.ar.speaker : c.speaker);
+const qSurah = (c) => (isAr() ? c.ar.surah : c.surah);
+const qName = (x) => (isAr() ? x.nameAr : x.name);
 const savedQuran = () => (Array.isArray(app.duas.quran) ? app.duas.quran : []);
 const isSavedQuran = (id) => savedQuran().includes(id);
 function setSavedQuran(id, on) {
@@ -1116,7 +1122,7 @@ function savedRef(c, part = c.save) {
   const ks = part.ar.map((s) => s.k);
   const [s1, a1] = ks[0].split(':');
   const last = ks[ks.length - 1].split(':')[1];
-  return `${c.surah} ${s1}:${a1}${last !== a1 ? `–${last}` : ''}`;
+  return `${qSurah(c)} ${num(`${s1}:${a1}${last !== a1 ? `–${last}` : ''}`)}`;
 }
 // Arabic lines of a saved part. The basmala of Al-Falaq and An-Nas is its own line.
 function partArabic(c, part) {
@@ -1136,7 +1142,7 @@ function partEnglish(c, part) {
 function copyText(c, part) {
   const lines = partArabic(c, part);
   const en = isAr() ? [] : ['', partEnglish(c, part).join(' … ')];
-  return [...lines, ...en, '', `${c.title} · ${savedRef(c, part)}`].join('\n');
+  return [...lines, ...en, '', `${qTitle(c)} · ${savedRef(c, part)}`].join('\n');
 }
 async function copyToClipboard(text) {
   try {
@@ -1161,8 +1167,8 @@ function quranMissing() {
 
 function quranRow(c) {
   return h('li', null, h('a', { class: 'row qd-row', href: `#/qdua/${c.id}` },
-    h('span', { class: 'row-en', dir: 'auto', lang: 'en', 'data-en': true }, `${num(c.n)} · ${c.title}`),
-    h('span', { class: 'muted', dir: 'ltr', lang: 'en', 'data-en': true }, savedRef(c))));
+    h('span', { class: 'row-en', dir: 'auto' }, `${num(c.n)} · ${qTitle(c)}`),
+    h('span', { class: 'muted', dir: 'auto' }, savedRef(c))));
 }
 
 function viewQuranDuas(by) {
@@ -1170,7 +1176,6 @@ function viewQuranDuas(by) {
   app.qduasBy = by === 'who' ? 'who' : 'need';
   const wrap = h('div', null, header('Duas from the Quran', 'أدعية من القرآن'),
     say(t('Each dua shows the words to say, with the full verse and who made the dua.'), 'page-note'));
-  if (isAr()) wrap.append(say(t('Names and notes are in English.'), 'page-note'));
   wrap.append(h('nav', { class: 'seg', 'aria-label': t('Show duas') },
     h('a', { class: `seg-btn${by === 'who' ? '' : ' on'}`, href: '#/qduas', 'aria-current': by === 'who' ? null : 'page' }, t('By need')),
     h('a', { class: `seg-btn${by === 'who' ? ' on' : ''}`, href: '#/qduas/who', 'aria-current': by === 'who' ? 'page' : null }, t('By who made the dua'))));
@@ -1178,12 +1183,12 @@ function viewQuranDuas(by) {
   if (saved.length) wrap.append(h('h2', { class: 'h2' }, t('Saved in My duas')), h('ul', { class: 'list' }, ...saved.map(quranRow)));
   if (by === 'who') {
     for (const s of app.quran.speakers) {
-      wrap.append(h('h2', { class: 'h2', dir: 'auto', lang: 'en', 'data-en': true }, s.name),
+      wrap.append(h('h2', { class: 'h2', dir: 'auto' }, qName(s)),
         h('ul', { class: 'list' }, ...s.cards.map((id) => app.quranById.get(id)).filter(Boolean).map(quranRow)));
     }
   } else {
     for (const g of app.quran.groups) {
-      wrap.append(h('h2', { class: 'h2', dir: 'auto', lang: 'en', 'data-en': true }, g.name),
+      wrap.append(h('h2', { class: 'h2', dir: 'auto' }, qName(g)),
         h('ul', { class: 'list' }, ...g.cards.map((id) => app.quranById.get(id)).filter(Boolean).map(quranRow)));
     }
   }
@@ -1192,6 +1197,7 @@ function viewQuranDuas(by) {
     h('h2', { class: 'h2' }, t('Sources')),
     say(t('Arabic: Tanzil Quran Text (Uthmani, version 1.1), copied unchanged.')),
     h('p', { class: 'ref', dir: 'ltr', lang: 'en', 'data-en': true }, 'tanzil.net'),
+    isAr() ? say(t('The copyright notices below are in English, as Tanzil publishes them.'), 'note') : null,
     say(t('English meaning: Saheeh International, from Tanzil, for non-commercial use.')),
     h('details', { class: 'more' }, h('summary', null, t('Tanzil copyright notice')),
       h('pre', { class: 'notice', dir: 'ltr', lang: 'en', 'data-en': true }, src.ar.notice),
@@ -1204,7 +1210,7 @@ function quranPartBlock(c, part, { label, copyLabel, saveBtn = false }) {
   box.append(h('p', { class: 'qd-kicker' }, label));
   for (const line of partArabic(c, part)) box.append(ar(line, 'ar qd-ar'));
   if (!isAr()) box.append(en(partEnglish(c, part).join(' … '), 'en qd-en'));
-  box.append(h('p', { class: 'ref', dir: 'ltr', lang: 'en', 'data-en': true }, savedRef(c, part)));
+  box.append(h('p', { class: 'ref', dir: 'auto' }, savedRef(c, part)));
   const row = h('div', { class: 'foot-row' });
   if (saveBtn) {
     const on = isSavedQuran(c.id);
@@ -1259,7 +1265,7 @@ function quranNav(id, where) {
     : h('span', { class: 'btn qd-nav-off', 'aria-hidden': 'true' }, label));
   return h('nav', { class: 'qd-nav', 'aria-label': t('Move between duas') },
     link(prev, isAr() ? `${t('Previous dua')} ›` : `‹ ${t('Previous dua')}`, 'qd-prev'),
-    h('span', { class: 'qd-pos', dir: 'auto' }, `${num(i + 1)} / ${num(order.length)}`),
+    h('span', { class: 'qd-pos', dir: 'auto' }, t('{i} of {n}', { i: num(i + 1), n: num(order.length) })),
     link(next, isAr() ? `‹ ${t('Next dua')}` : `${t('Next dua')} ›`, 'btn-primary'));
 }
 
@@ -1269,17 +1275,20 @@ function viewQuranDua(id) {
   const partial = partialCard(c);
   const wrap = h('div', null,
     h('header', { class: 'page-head' },
-      h('h1', { class: 'h-en', dir: 'auto', lang: 'en', 'data-en': true }, c.title),
-      h('p', { class: 'page-note', dir: 'auto', lang: 'en', 'data-en': true }, `${num(c.n)} · ${c.speaker} · ${c.surah} ${c.ref}`)),
+      h('h1', { class: 'h-en', dir: 'auto' }, qTitle(c)),
+      h('p', { class: 'page-note', dir: 'auto' }, `${num(c.n)} · ${qSpeaker(c)} · ${qSurah(c)} ${num(c.ref)}`)),
     quranNav(id, 'top'));
   wrap.append(quranPartBlock(c, c.save, {
     label: partial ? t('The dua (part of the verse)') : t('The dua'),
     copyLabel: t('Copy'), saveBtn: true,
   }));
   if (c.long) wrap.append(quranPartBlock(c, c.long, { label: t('Longer form'), copyLabel: t('Copy the longer form') }));
-  if (c.notes.length) {
+  // In the Arabic view a note about the English translation only (null) is left out.
+  const notes = c.notes.map((n, i) => ({ label: n.label, text: isAr() ? c.ar.notes[i] : n.text })).filter((n) => n.text);
+  if (notes.length) {
     wrap.append(h('section', { class: 'qd-notes' },
-      ...c.notes.map((n) => h('p', { class: 'note', dir: 'ltr', lang: 'en' }, h('strong', { lang: isAr() ? 'ar' : 'en' }, `${noteLabel(n.label)}: `), h('span', { 'data-en': true }, n.text)))));
+      ...notes.map((n) => h('p', { class: 'note', dir: isAr() ? 'rtl' : 'ltr', lang: isAr() ? 'ar' : 'en' },
+        h('strong', null, `${noteLabel(n.label)}: `), isAr() ? num(n.text) : n.text))));
   }
   const full = h('details', { class: 'more qd-full' },
     h('summary', null, c.verses.length > 1 ? t('Full verses') : t('Full verse')));
