@@ -898,20 +898,32 @@ function viewJourney() {
     wrap.append(importBox({ defaultCats: ['itinerary', 'duas'] }));
     return wrap;
   }
-  // The itinerary is your own data and is shown as you wrote it.
-  wrap.append(h('h2', { class: 'h2' }, t('Bookings')),
-    h('dl', { class: 'bookings' }, ...it.bookings.flatMap((b) => [h('dt', { dir: 'auto' }, b.label), h('dd', { dir: 'auto' }, b.value)])));
-  wrap.append(h('h2', { class: 'h2' }, t('Day by day')));
-  for (const d of it.days) {
-    wrap.append(h('section', { class: 'day' },
-      h('h3', { class: 'h3', dir: 'auto' }, d.day, d.city ? h('span', { class: 'muted' }, ` · ${d.city}`) : null),
+  // The itinerary is your own data and is shown as you wrote it. Days and bookings fold:
+  // today's day opens by itself (the first day before the trip), the rest open on a tap.
+  const todayIdx = journeyTodayIndex(it.days);
+  wrap.append(h('h2', { class: 'h2' }, t('Day by day')),
+    say(t('Tap a day to open it.'), 'note'));
+  it.days.forEach((d, i) => {
+    const today = i === todayIdx.today;
+    wrap.append(h('details', { class: today ? 'day day-card day-today' : 'day day-card', id: `day-${i + 1}`, open: i === todayIdx.open },
+      h('summary', { dir: 'auto' },
+        h('span', { class: 'day-name' }, d.day),
+        d.city ? h('span', { class: 'muted day-city' }, d.city) : null,
+        today ? h('span', { class: 'day-badge' }, t('Today')) : null),
       h('ul', { class: 'timeline' }, ...d.items.map(([tm, txt]) => h('li', null, h('span', { class: 'time', dir: 'ltr' }, tm), h('span', { class: 'what', dir: 'auto' }, txt))))));
-  }
+  });
+  wrap.append(h('h2', { class: 'h2' }, t('Bookings')),
+    say(t('Tap a booking to see the details.'), 'note'),
+    h('div', { class: 'bookings' }, ...it.bookings.map((b, i) => h('details', { class: 'booking-card', id: `booking-${i + 1}` },
+      h('summary', { dir: 'auto' }, b.label),
+      // Display only: " | " separates entries and " · " separates details; the stored text is unchanged.
+      ...String(b.value).split(' | ').map((part) => h('p', { class: 'booking-part', dir: 'auto' },
+        ...part.split(' · ').flatMap((line, j) => (j ? [h('br'), line] : [line]))))))));
   const mp = app.duas.lists.meeting_points || [];
-  wrap.append(h('h2', { class: 'h2' }, t('Meeting points')),
+  wrap.append(...[h('h2', { class: 'h2' }, t('Meeting points')),
     mp.length ? h('ul', { class: 'plist-items' }, ...mp.map((e) => h('li', { dir: 'auto' }, [e.values.place, e.values.when].filter(Boolean).join(' — ')))) : null,
     it.meeting_points_note ? h('p', { class: 'note', dir: 'auto' }, it.meeting_points_note) : null,
-    h('a', { class: 'link', href: '#/duas' }, t('Edit meeting points in My duas')));
+    h('a', { class: 'link', href: '#/duas' }, t('Edit meeting points in My duas'))].filter(Boolean));
   wrap.append(h('details', { class: 'more' }, h('summary', null, t('Replace or remove the itinerary')),
     importBox({ defaultCats: ['itinerary'] }),
     btn(t('Remove itinerary from this phone'), async () => {
@@ -919,6 +931,20 @@ function viewJourney() {
       app.itinerary = null; saveItinerary(); refresh();
     }, 'btn btn-danger')));
   return wrap;
+}
+
+// Which day to open: the one whose label has today's date ("Tue 22 Dec"); before the
+// trip, or if no label has a date, the first day. Labels are the user's own text.
+function journeyTodayIndex(days, now = new Date()) {
+  const months = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+  const when = (label) => {
+    const m = /(\d{1,2})\s+([A-Za-z]{3})/.exec(String(label));
+    const mo = m ? months.indexOf(m[2].toLowerCase()) : -1;
+    return mo < 0 ? null : mo * 100 + Number(m[1]);
+  };
+  const key = now.getMonth() * 100 + now.getDate();
+  const today = days.findIndex((d) => when(d.day) === key);
+  return { today, open: today >= 0 ? today : 0 };
 }
 
 // ---------------------------------------------------------------- import / export UI

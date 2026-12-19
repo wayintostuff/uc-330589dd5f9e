@@ -1,4 +1,4 @@
-const CACHE_VERSION = '2026-12-16-draft1-17d214190b';
+const CACHE_VERSION = '2026-12-16-draft1-dca6c7cf12';
 // ^ Replaced automatically by scripts/release.mjs with a hash of every deployed file.
 
 const CACHE_PREFIX = 'umrah-companion-';

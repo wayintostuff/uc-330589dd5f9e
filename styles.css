@@ -235,8 +235,16 @@ textarea { font-family: ui-monospace, Menlo, monospace; font-size: 14px; word-br
 
 /* ---------- journey ---------- */
 .bookings { margin: 0; }
-.bookings dt { font-weight: 700; color: var(--green); margin-top: 10px; }
-.bookings dd { margin: 2px 0 0; overflow-wrap: anywhere; }
+.day-card, .booking-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 0 12px; margin: 8px 0; }
+.day-card > summary, .booking-card > summary { flex-wrap: wrap; column-gap: 8px; row-gap: 0; padding: 6px 0; }
+.day-card[open] > summary, .booking-card[open] > summary { border-bottom: 1px solid var(--line); }
+.day-name { color: var(--green); font-weight: 700; }
+.day-city { font-weight: 600; }
+.day-today { border-color: var(--green); border-width: 2px; }
+.day-badge { background: var(--green); color: var(--surface); border-radius: 999px; padding: 1px 10px; font-size: 13px; font-weight: 700; }
+.day-card .timeline li:last-child { border-bottom: 0; }
+.booking-part { margin: 8px 0; overflow-wrap: anywhere; line-height: 1.5; }
+.booking-part + .booking-part { border-top: 1px solid var(--line); padding-top: 8px; }
 .timeline { list-style: none; padding: 0; margin: 0; }
 .timeline li { display: flex; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); }
 .time { flex: 0 0 6.5em; font-variant-numeric: tabular-nums; font-weight: 700; color: var(--gold); }

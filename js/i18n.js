@@ -136,6 +136,7 @@ export const AR = {
   'Your bookings and day plan are not in the app. Import them on this phone from the private itinerary file (itinerary.private.json) or from an export code sent from the other phone.': 'حجوزاتك وخطة أيامك ليست في التطبيق. استوردها على هذا الهاتف من ملف الرحلة الخاص (itinerary.private.json) أو من رمز تصدير مُرسل من الهاتف الآخر.',
   'Import inside the installed Home Screen app: it has its own storage, separate from Safari.': 'استورد داخل التطبيق المثبّت على الشاشة الرئيسية، فله تخزين خاص منفصل عن سفاري.',
   Bookings: 'الحجوزات', 'Day by day': 'يومًا بيوم', 'Meeting points': 'أماكن الالتقاء',
+  Today: 'اليوم', 'Tap a day to open it.': 'اضغط على اليوم لفتحه.', 'Tap a booking to see the details.': 'اضغط على الحجز لرؤية التفاصيل.',
   'Edit meeting points in My duas': 'تعديل أماكن الالتقاء في «أدعيتي»',
   'Replace or remove the itinerary': 'استبدال الرحلة أو حذفها',
   'Remove itinerary from this phone': 'حذف الرحلة من هذا الهاتف', 'Remove itinerary?': 'حذف الرحلة؟',
